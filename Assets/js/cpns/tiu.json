@@ -2553,7 +2553,7 @@
       },
       {
         "id": "CPNS_TIU_00171",
-        "teks": "$$1, 3, 5, 7, \\dots$$",
+        "teks": "$1, 3, 5, 7, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2564,11 +2564,11 @@
           "$13$"
         ],
         "jawaban": 2,
-        "pembahasan": "Deret ini merupakan barisan bilangan ganjil yang selalu bertambah 2 pada setiap suku berikutnya ($1+2=3$, $3+2=5$, $5+2=7$). Dengan demikian, suku selanjutnya adalah $7 + 2 = 9$."
+        "pembahasan": "Deret ini merupakan barisan bilangan ganjil yang selalu bertambah 2 pada setiap suku berikutnya ($1+2=3$, $3+2=5$, $5+2=7$).\nDengan demikian, suku selanjutnya adalah $7 + 2 = 9$."
       },
       {
         "id": "CPNS_TIU_00172",
-        "teks": "$$1, 3, 9, 27, \\dots$$",
+        "teks": "$1, 3, 9, 27, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2579,11 +2579,11 @@
           "$81$"
         ],
         "jawaban": 4,
-        "pembahasan": "Setiap suku pada barisan geometri ini diperoleh dengan mengalikan suku sebelumnya dengan bilangan $3$ ($1 \\times 3 = 3$, $3 \\times 3 = 9$, $9 \\times 3 = 27$). Oleh karena itu, angka berikutnya adalah $27 \\times 3 = 81$."
+        "pembahasan": "Setiap suku pada barisan geometri ini diperoleh dengan mengalikan suku sebelumnya dengan bilangan $3$ ($1 \\times 3 = 3$, $3 \\times 3 = 9$, $9 \\times 3 = 27$).\nOleh karena itu, angka berikutnya adalah $27 \\times 3 = 81$."
       },
       {
         "id": "CPNS_TIU_00173",
-        "teks": "$$4, 9, 16, 25, \\dots$$",
+        "teks": "$4, 9, 16, 25, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2594,7 +2594,7 @@
           "$64$"
         ],
         "jawaban": 0,
-        "pembahasan": "Barisan ini terdiri atas bilangan kuadrat berurutan, yaitu $2^2 = 4$, $3^2 = 9$, $4^2 = 16$, dan $5^2 = 25$. Maka suku selanjutnya adalah $6^2 = 36$."
+        "pembahasan": "Barisan ini terdiri atas bilangan kuadrat berurutan, yaitu $2^2 = 4$, $3^2 = 9$, $4^2 = 16$, dan $5^2 = 25$.\nMaka suku selanjutnya adalah $6^2 = 36$."
       },
       {
         "id": "CPNS_TIU_00174",
@@ -2609,11 +2609,11 @@
           "16"
         ],
         "jawaban": 0,
-        "pembahasan": "Pola pada deret ini adalah membagi setiap suku dengan $2$ untuk mendapatkan suku berikutnya ($1.024 \\div 2 = 512$, $512 \\div 2 = 256$). Jadi, bilangan yang hilang adalah $256 \\div 2 = 128$."
+        "pembahasan": "Pola pada deret ini adalah membagi setiap suku dengan $2$ untuk mendapatkan suku berikutnya ($1.024 \\div 2 = 512$, $512 \\div 2 = 256$).\nJadi, bilangan yang hilang adalah $256 \\div 2 = 128$."
       },
       {
         "id": "CPNS_TIU_00175",
-        "teks": "$$1, 1, 2, 3, 5, 8, 13, \\dots$$",
+        "teks": "$1, 1, 2, 3, 5, 8, 13, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2624,11 +2624,11 @@
           "$24$"
         ],
         "jawaban": 1,
-        "pembahasan": "Deret ini mengikuti pola bilangan Fibonacci, di mana setiap suku merupakan hasil penjumlahan dua suku sebelumnya ($1+1=2$, $1+2=3$, $2+3=5$, $3+5=8$, $5+8=13$). Dengan demikian, suku berikutnya adalah $8 + 13 = 21$."
+        "pembahasan": "Deret ini mengikuti pola bilangan Fibonacci, di mana setiap suku merupakan hasil penjumlahan dua suku sebelumnya ($1+1=2$, $1+2=3$, $2+3=5$, $3+5=8$, $5+8=13$).\nDengan demikian, suku berikutnya adalah $8 + 13 = 21$."
       },
       {
         "id": "CPNS_TIU_00176",
-        "teks": "$$3, 4, 7, 19, 13, 39, 21, 64, \\dots$$",
+        "teks": "$3, 4, 7, 19, 13, 39, 21, 64, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2639,11 +2639,11 @@
           "$40$"
         ],
         "jawaban": 3,
-        "pembahasan": "Deret ini terdiri atas dua sub-barisan yang berselang-seling. Sub-barisan posisi ganjil ($3, 7, 13, 21, \\dots$) memiliki selisih bertambah bertingkat $+4, +6, +8, +10$, sehingga suku setelah $21$ adalah $21 + 10 = 31$. Sementara itu, sub-barisan posisi genap ($4, 19, 39, 64$) memiliki selisih $+15, +20, +25$."
+        "pembahasan": "Deret ini terdiri atas dua sub-barisan yang berselang-seling.\nSub-barisan posisi ganjil ($3, 7, 13, 21, \\dots$) memiliki selisih bertambah bertingkat $+4, +6, +8, +10$, sehingga suku setelah $21$ adalah $21 + 10 = 31$.\nSementara itu, sub-barisan posisi genap ($4, 19, 39, 64$) memiliki selisih $+15, +20, +25$."
       },
       {
         "id": "CPNS_TIU_00177",
-        "teks": "$$32, 31, 30, 20, 19, 18, 17, \\dots$$",
+        "teks": "$32, 31, 30, 20, 19, 18, 17, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2654,11 +2654,11 @@
           "$5$"
         ],
         "jawaban": 2,
-        "pembahasan": "Deret ini terbagi menjadi kelompok angka menurun berurutan dengan selisih $-1$, lalu melompat turun sebesar $-10$ ke kelompok berikutnya. Kelompok pertama adalah $32, 31, 30$ (3 suku), kelompok kedua melompat ke $20$ lalu turun menjadi $20, 19, 18, 17$ (4 suku), sehingga suku berikutnya melompat turun $-10$ menjadi $17 - 10 = 7$."
+        "pembahasan": "Deret ini terbagi menjadi kelompok angka menurun berurutan dengan selisih $-1$, lalu melompat turun sebesar $-10$ ke kelompok berikutnya.\nKelompok pertama adalah $32, 31, 30$ (3 suku), kelompok kedua melompat ke $20$ lalu turun menjadi $20, 19, 18, 17$ (4 suku), sehingga suku berikutnya melompat turun $-10$ menjadi $17 - 10 = 7$."
       },
       {
         "id": "CPNS_TIU_00178",
-        "teks": "$$98, 80, 64, 50, \\dots$$",
+        "teks": "$98, 80, 64, 50, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2669,11 +2669,11 @@
           "$38$"
         ],
         "jawaban": 4,
-        "pembahasan": "Selisih antarsuku pada barisan ini berkurang secara teratur sebesar $2$, yaitu $-18, -16, -14$ ($98-18=80$, $80-16=64$, $64-14=50$). Maka pengurangan berikutnya adalah $-12$, sehingga diperoleh $50 - 12 = 38$."
+        "pembahasan": "Selisih antarsuku pada barisan ini berkurang secara teratur sebesar $2$, yaitu $-18, -16, -14$ ($98-18=80$, $80-16=64$, $64-14=50$).\nMaka pengurangan berikutnya adalah $-12$, sehingga diperoleh $50 - 12 = 38$."
       },
       {
         "id": "CPNS_TIU_00179",
-        "teks": "$$7, 6, 12, 11, 17, 18, 22, \\dots$$",
+        "teks": "$7, 6, 12, 11, 17, 18, 22, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2684,11 +2684,11 @@
           "$29$"
         ],
         "jawaban": 2,
-        "pembahasan": "Terdapat dua pola larik yang berselang-seling. Larik ganjil ($7, 12, 17, 22$) selalu bertambah $+5$, sedangkan larik genap ($6, 11, 18, \\dots$) memiliki pertambahan bertingkat $+5, +7, +9$. Dengan demikian, suku setelah $18$ adalah $18 + 9 = 27$."
+        "pembahasan": "Terdapat dua pola larik yang berselang-seling.\nLarik ganjil ($7, 12, 17, 22$) selalu bertambah $+5$, sedangkan larik genap ($6, 11, 18, \\dots$) memiliki pertambahan bertingkat $+5, +7, +9$.\nDengan demikian, suku setelah $18$ adalah $18 + 9 = 27$."
       },
       {
         "id": "CPNS_TIU_00180",
-        "teks": "$$3, 5, 9, 15, 23, \\dots$$",
+        "teks": "$3, 5, 9, 15, 23, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2699,11 +2699,11 @@
           "$33$"
         ],
         "jawaban": 4,
-        "pembahasan": "Pertambahan antarsuku pada deret ini merupakan bilangan genap berurutan, yaitu $+2, +4, +6, +8$ ($3+2=5$, $5+4=9$, $9+6=15$, $15+8=23$). Suku selanjutnya bertambah $+10$, sehingga hasilnya $23 + 10 = 33$."
+        "pembahasan": "Pertambahan antarsuku pada deret ini merupakan bilangan genap berurutan, yaitu $+2, +4, +6, +8$ ($3+2=5$, $5+4=9$, $9+6=15$, $15+8=23$).\nSuku selanjutnya bertambah $+10$, sehingga hasilnya $23 + 10 = 33$."
       },
       {
         "id": "CPNS_TIU_00181",
-        "teks": "$$3, 9, 12, 26, 29, 51, 54, \\dots$$",
+        "teks": "$3, 9, 12, 26, 29, 51, 54, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2714,11 +2714,11 @@
           "$80$"
         ],
         "jawaban": 0,
-        "pembahasan": "Pola perubahan pada barisan ini bergantian antara penjumlahan dengan $3$ dan penjumlahan dengan kelipatan bilangan bertambah $8$: $+6, +3, +14, +3, +22, +3$. Selisih penjumlahan pertama meningkat sebesar $8$ ($6 \\to 14 \\to 22 \\to 30$), sehingga suku berikutnya adalah $54 + 30 = 84$."
+        "pembahasan": "Pola perubahan pada barisan ini bergantian antara penjumlahan dengan $3$ dan penjumlahan dengan kelipatan bilangan bertambah $8$: $+6, +3, +14, +3, +22, +3$.\nSelisih penjumlahan pertama meningkat sebesar $8$ ($6 \\to 14 \\to 22 \\to 30$), sehingga suku berikutnya adalah $54 + 30 = 84$."
       },
       {
         "id": "CPNS_TIU_00182",
-        "teks": "$$4, 6, 10, 16, 24, \\dots$$",
+        "teks": "$4, 6, 10, 16, 24, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2729,11 +2729,11 @@
           "$38$"
         ],
         "jawaban": 2,
-        "pembahasan": "Setiap suku bertambah dengan bilangan genap berurutan mulai dari $+2$, yaitu $+2, +4, +6, +8$ ($4+2=6$, $6+4=10$, $10+6=16$, $16+8=24$). Suku berikutnya bertambah $+10$, yakni $24 + 10 = 34$."
+        "pembahasan": "Setiap suku bertambah dengan bilangan genap berurutan mulai dari $+2$, yaitu $+2, +4, +6, +8$ ($4+2=6$, $6+4=10$, $10+6=16$, $16+8=24$).\nSuku berikutnya bertambah $+10$, yakni $24 + 10 = 34$."
       },
       {
         "id": "CPNS_TIU_00183",
-        "teks": "$$30, 36, 24, 48, 0, \\dots$$",
+        "teks": "$30, 36, 24, 48, 0, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2744,11 +2744,11 @@
           "$98$"
         ],
         "jawaban": 3,
-        "pembahasan": "Pola operasi pada deret ini berganti tanda positif dan negatif dengan nilai yang selalu dikali dua: $+6, -12, +24, -48$ ($30+6=36$, $36-12=24$, $24+24=48$, $48-48=0$). Operasi berikutnya adalah $+96$, sehingga diperoleh $0 + 96 = 96$."
+        "pembahasan": "Pola operasi pada deret ini berganti tanda positif dan negatif dengan nilai yang selalu dikali dua: $+6, -12, +24, -48$ ($30+6=36$, $36-12=24$, $24+24=48$, $48-48=0$).\nOperasi berikutnya adalah $+96$, sehingga diperoleh $0 + 96 = 96$."
       },
       {
         "id": "CPNS_TIU_00184",
-        "teks": "$$9, 25, 23, 57, 19, \\dots$$",
+        "teks": "$9, 25, 23, 57, 19, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2759,11 +2759,11 @@
           "$125$"
         ],
         "jawaban": 4,
-        "pembahasan": "Pola operasi pada deret ini bergantian antara penjumlahan dan pengurangan dengan angka yang berlipat dua setiap langkahnya: $+16, -2, +34, -38$, di mana selisih antarlompatan meningkat sebesar kelipatan 18 ($+16$ ke $+34$ selisih $18$; $-2$ ke $-38$ selisih $36$; berikutnya $+34 + 72 = +106$). Dengan demikian, suku setelah $19$ adalah $19 + 106 = 125$."
+        "pembahasan": "- Pola operasi pada deret ini bergantian antara penjumlahan dan pengurangan dengan angka yang berlipat dua setiap langkahnya: $+16, -2, +34, -38$, di mana selisih antarlompatan meningkat sebesar kelipatan 18 ($+16$ ke $+34$ selisih $18$\n- $-2$ ke $-38$ selisih $36$\n- Berikutnya $+34 + 72 = +106$). Dengan demikian, suku setelah $19$ adalah $19 + 106 = 125$."
       },
       {
         "id": "CPNS_TIU_00185",
-        "teks": "$$3, 5, 12, 15, 22, 25, \\dots$$",
+        "teks": "$3, 5, 12, 15, 22, 25, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2774,11 +2774,11 @@
           "$38$"
         ],
         "jawaban": 1,
-        "pembahasan": "Deret ini menggunakan pola dua langkah berulang, yakni $+2$ diikuti $+7$ atau jika dilihat per dua larik: suku ganjil ($3, 12, 22, \\dots$) bertambah $+9$ lalu $+10$, sedangkan suku genap ($5, 15, 25$) selalu bertambah $+10$. Pada kunci pembahasan, pola pasangan bergantian $+2, +7, +3, +7, +3, +7$, sehingga setelah $25$ ditambah $7$ menghasilkan $32$."
+        "pembahasan": "Deret ini menggunakan pola dua langkah berulang, yakni $+2$ diikuti $+7$ atau jika dilihat per dua larik: suku ganjil ($3, 12, 22, \\dots$) bertambah $+9$ lalu $+10$, sedangkan suku genap ($5, 15, 25$) selalu bertambah $+10$.\nPada kunci pembahasan, pola pasangan bergantian $+2, +7, +3, +7, +3, +7$, sehingga setelah $25$ ditambah $7$ menghasilkan $32$."
       },
       {
         "id": "CPNS_TIU_00186",
-        "teks": "$$3, 2, 9, 13, 16, 25, 24, \\dots$$",
+        "teks": "$3, 2, 9, 13, 16, 25, 24, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2789,11 +2789,11 @@
           "$32$"
         ],
         "jawaban": 2,
-        "pembahasan": "Barisan ini memiliki dua sub-deret berselang-seling. Sub-deret ganjil ($3, 9, 16, 24$) bertambah bertingkat $+6, +7, +8$, sedangkan sub-deret genap ($2, 13, 25, \\dots$) bertambah bertingkat $+11, +12, +13$. Maka suku setelah $25$ adalah $25 + 14 = 39$."
+        "pembahasan": "Barisan ini memiliki dua sub-deret berselang-seling. Sub-deret ganjil ($3, 9, 16, 24$) bertambah bertingkat $+6, +7, +8$, sedangkan sub-deret genap ($2, 13, 25, \\dots$) bertambah bertingkat $+11, +12, +13$.\nMaka suku setelah $25$ adalah $25 + 14 = 39$."
       },
       {
         "id": "CPNS_TIU_00187",
-        "teks": "$$14, 28, 42, 56, \\dots$$",
+        "teks": "$14, 28, 42, 56, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2804,11 +2804,11 @@
           "$74$"
         ],
         "jawaban": 2,
-        "pembahasan": "Barisan aritmetika ini merupakan kelipatan $14$, di mana setiap suku selalu bertambah $+14$ ($14+14=28$, $28+14=42$, $42+14=56$). Jadi, angka berikutnya adalah $56 + 14 = 70$."
+        "pembahasan": "Barisan aritmetika ini merupakan kelipatan $14$, di mana setiap suku selalu bertambah $+14$ ($14+14=28$, $28+14=42$, $42+14=56$).\nJadi, angka berikutnya adalah $56 + 14 = 70$."
       },
       {
         "id": "CPNS_TIU_00188",
-        "teks": "$$2, 2, 5, 6, 8, 10, 11, \\dots$$",
+        "teks": "$2, 2, 5, 6, 8, 10, 11, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2819,11 +2819,11 @@
           "$16$"
         ],
         "jawaban": 2,
-        "pembahasan": "Terdapat dua sub-barisan berselang-seling: posisi ganjil ($2, 5, 8, 11$) selalu bertambah $+3$, sedangkan posisi genap ($2, 6, 10, \\dots$) selalu bertambah $+4$. Oleh karena itu, suku berikutnya adalah $10 + 4 = 14$."
+        "pembahasan": "Terdapat dua sub-barisan berselang-seling: posisi ganjil ($2, 5, 8, 11$) selalu bertambah $+3$, sedangkan posisi genap ($2, 6, 10, \\dots$) selalu bertambah $+4$.\nOleh karena itu, suku berikutnya adalah $10 + 4 = 14$."
       },
       {
         "id": "CPNS_TIU_00189",
-        "teks": "$$8, 4, 16, 8, 24, 11, \\dots$$",
+        "teks": "$8, 4, 16, 8, 24, 11, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2834,11 +2834,11 @@
           "$24$"
         ],
         "jawaban": 0,
-        "pembahasan": "Sub-barisan posisi ganjil ($8, 16, 24, \\dots$) merupakan kelipatan $8$ yang selalu bertambah $+8$. Sementara itu, posisi genap ($4, 8, 11$) bertambah $+4$ lalu $+3$. Suku yang ditanyakan berada di posisi ganjil setelah $24$, yaitu $24 + 8 = 32$."
+        "pembahasan": "Sub-barisan posisi ganjil ($8, 16, 24, \\dots$) merupakan kelipatan $8$ yang selalu bertambah $+8$.\nSementara itu, posisi genap ($4, 8, 11$) bertambah $+4$ lalu $+3$. Suku yang ditanyakan berada di posisi ganjil setelah $24$, yaitu $24 + 8 = 32$."
       },
       {
         "id": "CPNS_TIU_00190",
-        "teks": "$$3, 4, 6, 7, 10, 10, 15, \\dots$$",
+        "teks": "$3, 4, 6, 7, 10, 10, 15, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2849,11 +2849,11 @@
           "$14$"
         ],
         "jawaban": 3,
-        "pembahasan": "Larik posisi ganjil ($3, 6, 10, 15$) bertambah bertingkat $+3, +4, +5$, sedangkan larik posisi genap ($4, 7, 10, \\dots$) selalu bertambah tetap sebesar $+3$. Dengan demikian, suku berikutnya adalah $10 + 3 = 13$."
+        "pembahasan": "Larik posisi ganjil ($3, 6, 10, 15$) bertambah bertingkat $+3, +4, +5$, sedangkan larik posisi genap ($4, 7, 10, \\dots$) selalu bertambah tetap sebesar $+3$.\nDengan demikian, suku berikutnya adalah $10 + 3 = 13$."
       },
       {
         "id": "CPNS_TIU_00191",
-        "teks": "$$1, 2, 5, 10, 17, \\dots$$",
+        "teks": "$1, 2, 5, 10, 17, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2864,11 +2864,11 @@
           "$29$"
         ],
         "jawaban": 1,
-        "pembahasan": "Selisih antarsuku pada barisan ini adalah bilangan ganjil berurutan mulai dari $+1$, yaitu $+1, +3, +5, +7$ ($1+1=2$, $2+3=5$, $5+5=10$, $10+7=17$). Suku berikutnya bertambah $+9$, sehingga diperoleh $17 + 9 = 26$."
+        "pembahasan": "Selisih antarsuku pada barisan ini adalah bilangan ganjil berurutan mulai dari $+1$, yaitu $+1, +3, +5, +7$ ($1+1=2$, $2+3=5$, $5+5=10$, $10+7=17$).\nSuku berikutnya bertambah $+9$, sehingga diperoleh $17 + 9 = 26$."
       },
       {
         "id": "CPNS_TIU_00192",
-        "teks": "$$1, 2, 5, 7, 9, 12, 13, 17, \\dots$$",
+        "teks": "$1, 2, 5, 7, 9, 12, 13, 17, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2879,11 +2879,11 @@
           "$18$"
         ],
         "jawaban": 3,
-        "pembahasan": "Deret ini terbagi menjadi dua larik berselang-seling. Larik ganjil ($1, 5, 9, 13, \\dots$) selalu bertambah $+4$, sedangkan larik genap ($2, 7, 12, 17$) selalu bertambah $+5$. Suku yang dicari berada di posisi ganjil setelah $13$, yaitu $13 + 4 = 17$."
+        "pembahasan": "Deret ini terbagi menjadi dua larik berselang-seling.\nLarik ganjil ($1, 5, 9, 13, \\dots$) selalu bertambah $+4$, sedangkan larik genap ($2, 7, 12, 17$) selalu bertambah $+5$. Suku yang dicari berada di posisi ganjil setelah $13$, yaitu $13 + 4 = 17$."
       },
       {
         "id": "CPNS_TIU_00193",
-        "teks": "$$1, 3, 4, 6, 9, 12, 16, 24, 25, 48, \\dots$$",
+        "teks": "$1, 3, 4, 6, 9, 12, 16, 24, 25, 48, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2894,11 +2894,11 @@
           "$96$"
         ],
         "jawaban": 0,
-        "pembahasan": "Sub-barisan posisi ganjil ($1, 4, 9, 16, 25, \\dots$) adalah barisan bilangan kuadrat ($1^2, 2^2, 3^2, 4^2, 5^2$), sehingga suku berikutnya adalah $6^2 = 36$. Adapun sub-barisan posisi genap ($3, 6, 12, 24, 48$) selalu dikali $2$."
+        "pembahasan": "Sub-barisan posisi ganjil ($1, 4, 9, 16, 25, \\dots$) adalah barisan bilangan kuadrat ($1^2, 2^2, 3^2, 4^2, 5^2$), sehingga suku berikutnya adalah $6^2 = 36$.\nAdapun sub-barisan posisi genap ($3, 6, 12, 24, 48$) selalu dikali $2$."
       },
       {
         "id": "CPNS_TIU_00194",
-        "teks": "$$2, 4, 6, 12, 14, 28, 30, 60, 62, \\dots$$",
+        "teks": "$2, 4, 6, 12, 14, 28, 30, 60, 62, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2909,11 +2909,11 @@
           "$122$"
         ],
         "jawaban": 0,
-        "pembahasan": "Pola operasi pada barisan ini bergantian antara dikali $2$ dan ditambah $2$: $2 \\times 2 = 4$, $4 + 2 = 6$, $6 \\times 2 = 12$, $12 + 2 = 14$, $14 \\times 2 = 28$, $28 + 2 = 30$, $30 \\times 2 = 60$, $60 + 2 = 62$. Langkah berikutnya adalah dikali $2$, yaitu $62 \\times 2 = 124$."
+        "pembahasan": "Pola operasi pada barisan ini bergantian antara dikali $2$ dan ditambah $2$: $2 \\times 2 = 4$, $4 + 2 = 6$, $6 \\times 2 = 12$, $12 + 2 = 14$, $14 \\times 2 = 28$, $28 + 2 = 30$, $30 \\times 2 = 60$, $60 + 2 = 62$.\nLangkah berikutnya adalah dikali $2$, yaitu $62 \\times 2 = 124$."
       },
       {
         "id": "CPNS_TIU_00195",
-        "teks": "$$101, 212, 344, \\dots$$",
+        "teks": "$101, 212, 344, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2924,11 +2924,11 @@
           "$466$"
         ],
         "jawaban": 2,
-        "pembahasan": "Selisih antara suku pertama dan kedua adalah $212 - 101 = 111$, sedangkan selisih antara suku kedua dan ketiga adalah $344 - 212 = 132$. Kenaikan selisih tersebut adalah $+21$ ($111 + 21 = 132$), sehingga selisih berikutnya menjadi $132 + 22 = 154$ (atau berdasarkan pola beda bertingkat $+111, +132, +154$), menghasilkan $344 + 154 = 498$."
+        "pembahasan": "Selisih antara suku pertama dan kedua adalah $212 - 101 = 111$, sedangkan selisih antara suku kedua dan ketiga adalah $344 - 212 = 132$.\nKenaikan selisih tersebut adalah $+21$ ($111 + 21 = 132$), sehingga selisih berikutnya menjadi $132 + 22 = 154$ (atau berdasarkan pola beda bertingkat $+111, +132, +154$), menghasilkan $344 + 154 = 498$."
       },
       {
         "id": "CPNS_TIU_00196",
-        "teks": "$$4, 9, 15, 23, 33, 45, 59, 75, 91, \\dots$$",
+        "teks": "$4, 9, 15, 23, 33, 45, 59, 75, 91, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2939,11 +2939,11 @@
           "$113$"
         ],
         "jawaban": 0,
-        "pembahasan": "Pola beda antarsuku berturut-turut adalah $+5, +6, +8, +10, +12, +14, +16, +16$. Setelah mencapai beda $+16$ dua kali, kenaikan berikutnya adalah $+18$, sehingga suku setelah $91$ adalah $91 + 18 = 109$."
+        "pembahasan": "Pola beda antarsuku berturut-turut adalah $+5, +6, +8, +10, +12, +14, +16, +16$.\nSetelah mencapai beda $+16$ dua kali, kenaikan berikutnya adalah $+18$, sehingga suku setelah $91$ adalah $91 + 18 = 109$."
       },
       {
         "id": "CPNS_TIU_00197",
-        "teks": "$$1, 2, 3, 6, 7, 8, 16, 17, 18, 36, 37, 38, \\dots$$",
+        "teks": "$1, 2, 3, 6, 7, 8, 16, 17, 18, 36, 37, 38, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2954,11 +2954,11 @@
           "$40$"
         ],
         "jawaban": 0,
-        "pembahasan": "Deret ini tersusun dalam kelompok tiga bilangan berurutan ($+1, +1$), lalu suku ketiga dikali $2$ untuk memulai kelompok berikutnya: $(1, 2, 3) \\xrightarrow{\\times 2} (6, 7, 8) \\xrightarrow{\\times 2} (16, 17, 18) \\xrightarrow{\\times 2} (36, 37, 38)$. Dengan demikian, suku berikutnya adalah $38 \\times 2 = 76$."
+        "pembahasan": "Deret ini tersusun dalam kelompok tiga bilangan berurutan ($+1, +1$), lalu suku ketiga dikali $2$ untuk memulai kelompok berikutnya: $(1, 2, 3) \\xrightarrow{\\times 2} (6, 7, 8) \\xrightarrow{\\times 2} (16, 17, 18) \\xrightarrow{\\times 2} (36, 37, 38)$.\nDengan demikian, suku berikutnya adalah $38 \\times 2 = 76$."
       },
       {
         "id": "CPNS_TIU_00198",
-        "teks": "$$7, 12, 14, 16, 28, 20, 56, 24, 168, 28, \\dots$$",
+        "teks": "$7, 12, 14, 16, 28, 20, 56, 24, 168, 28, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2969,11 +2969,11 @@
           "$196$"
         ],
         "jawaban": 1,
-        "pembahasan": "Terdapat dua larik berselang-seling. Larik ganjil ($7, 14, 28, 56, 168, \\dots$) dikalikan berturut-turut dengan $\\times 2, \\times 2, \\times 2, \\times 3, \\times 4$ (pada kunci soal menggunakan pola perkalian bertingkat sehingga setelah $168$ dikali $4$ menjadi $672$). Sementara itu, larik genap ($12, 16, 20, 24, 28$) selalu bertambah $+4$."
+        "pembahasan": "Terdapat dua larik berselang-seling.\nLarik ganjil ($7, 14, 28, 56, 168, \\dots$) dikalikan berturut-turut dengan $\\times 2, \\times 2, \\times 2, \\times 3, \\times 4$ (pada kunci soal menggunakan pola perkalian bertingkat sehingga setelah $168$ dikali $4$ menjadi $672$).\nSementara itu, larik genap ($12, 16, 20, 24, 28$) selalu bertambah $+4$."
       },
       {
         "id": "CPNS_TIU_00199",
-        "teks": "$$2, 9, 6, 12, 12, 19, 20, 27, 30, \\dots$$",
+        "teks": "$2, 9, 6, 12, 12, 19, 20, 27, 30, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -2984,7 +2984,7 @@
           "$39$"
         ],
         "jawaban": 1,
-        "pembahasan": "Deret ini terbagi menjadi dua larik berselang-seling. Larik ganjil ($2, 6, 12, 20, 30$) memiliki pertambahan bertingkat $+4, +6, +8, +10$, sedangkan larik genap ($9, 12, 19, 27, \\dots$) memiliki pertambahan $+3, +7, +8, +9$. Dengan demikian, suku setelah $27$ adalah $27 + 9 = 36$."
+        "pembahasan": "Deret ini terbagi menjadi dua larik berselang-seling.\nLarik ganjil ($2, 6, 12, 20, 30$) memiliki pertambahan bertingkat $+4, +6, +8, +10$, sedangkan larik genap ($9, 12, 19, 27, \\dots$) memiliki pertambahan $+3, +7, +8, +9$.\nDengan demikian, suku setelah $27$ adalah $27 + 9 = 36$."
       },
       {
         "id": "CPNS_TIU_00200",
@@ -2999,7 +2999,7 @@
           "2,0; 0,0625"
         ],
         "jawaban": 4,
-        "pembahasan": "Sub-barisan posisi genap ($0,5; 0,25; 0,125; \\dots$) selalu dibagi $2$, sehingga angka genap berikutnya adalah $0,125 \\div 2 = 0,0625$. Sementara itu, sub-barisan posisi ganjil ($1; 1,5; 1,8; \\dots$) memiliki kenaikan yang berkurang $0,2$ tiap langkah ($+0,5$ lalu $+0,3$, berikutnya $+0,2$), sehingga suku ganjil berikutnya menjadi $1,8 + 0,2 = 2,0$."
+        "pembahasan": "- Sub-barisan posisi genap ($0,5\n- 0,25\n- 0,125\n- \\dots$) selalu dibagi $2$, sehingga angka genap berikutnya adalah $0,125 \\div 2 = 0,0625$. Sementara itu, sub-barisan posisi ganjil ($1\n- 1,5\n- 1,8\n- \\dots$) memiliki kenaikan yang berkurang $0,2$ tiap langkah ($+0,5$ lalu $+0,3$, berikutnya $+0,2$), sehingga suku ganjil berikutnya menjadi $1,8 + 0,2 = 2,0$."
       },
       {
         "id": "CPNS_TIU_00201",
@@ -3014,11 +3014,11 @@
           "3,50"
         ],
         "jawaban": 2,
-        "pembahasan": "Barisan aritmetika desimal ini selalu bertambah tetap sebesar $+0,60$ pada setiap suku berikutnya ($0,70 + 0,60 = 1,30$; $1,30 + 0,60 = 1,90$; $1,90 + 0,60 = 2,50$). Jadi, suku yang hilang adalah $2,50 + 0,60 = 3,10$."
+        "pembahasan": "- Barisan aritmetika desimal ini selalu bertambah tetap sebesar $+0,60$ pada setiap suku berikutnya ($0,70 + 0,60 = 1,30$\n- $1,30 + 0,60 = 1,90$\n- $1,90 + 0,60 = 2,50$). Jadi, suku yang hilang adalah $2,50 + 0,60 = 3,10$."
       },
       {
         "id": "CPNS_TIU_00202",
-        "teks": "$$\\dots, \\dots, 14, 22, 21, 44, 42, 88, 84$$",
+        "teks": "$\\dots, \\dots, 14, 22, 21, 44, 42, 88, 84$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3029,7 +3029,7 @@
           "8, 12"
         ],
         "jawaban": 0,
-        "pembahasan": "Terdapat dua larik berselang-seling. Larik genap ($\\dots, 22, 44, 88$) merupakan kelipatan $2$ dari suku sebelumnya, sehingga suku genap pertama adalah $22 \\div 2 = 11$. Larik ganjil ($\\dots, 14, 21, 42, 84$) diawali dengan pola $+7$ lalu dikali $2$ ($7+7=14$, $14+7=21$, $21 \\times 2 = 42$, $42 \\times 2 = 84$), sehingga suku pertama adalah $7$."
+        "pembahasan": "Terdapat dua larik berselang-seling.\nLarik genap ($\\dots, 22, 44, 88$) merupakan kelipatan $2$ dari suku sebelumnya, sehingga suku genap pertama adalah $22 \\div 2 = 11$.\nLarik ganjil ($\\dots, 14, 21, 42, 84$) diawali dengan pola $+7$ lalu dikali $2$ ($7+7=14$, $14+7=21$, $21 \\times 2 = 42$, $42 \\times 2 = 84$), sehingga suku pertama adalah $7$."
       },
       {
         "id": "CPNS_TIU_00203",
@@ -3044,11 +3044,11 @@
           "23,4; 11,5"
         ],
         "jawaban": 1,
-        "pembahasan": "Sub-barisan posisi ganjil ($\\dots, 21,4; 17,4; 13,4$) selalu berkurang tetap sebesar $-4$, sehingga suku pertama di awal deret adalah $21,4 + 4 = 25,4$. Sub-barisan posisi genap ($2,5; 4,5; 7,5; \\dots$) bertambah bertingkat $+2, +3, +4$, sehingga suku terakhir menjadi $7,5 + 4 = 11,5$."
+        "pembahasan": "- Sub-barisan posisi ganjil ($\\dots, 21,4\n- 17,4\n- 13,4$) selalu berkurang tetap sebesar $-4$, sehingga suku pertama di awal deret adalah $21,4 + 4 = 25,4$. Sub-barisan posisi genap ($2,5\n- 4,5\n- 7,5\n- \\dots$) bertambah bertingkat $+2, +3, +4$, sehingga suku terakhir menjadi $7,5 + 4 = 11,5$."
       },
       {
         "id": "CPNS_TIU_00204",
-        "teks": "$$-8, -6, -12, \\dots, -24, -32, -48$$",
+        "teks": "$-8, -6, -12, \\dots, -24, -32, -48$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3059,11 +3059,11 @@
           "$-20$"
         ],
         "jawaban": 1,
-        "pembahasan": "Larik ganjil ($-8, -12, -24, -48$) dikalikan dengan $1,5$ lalu $2$ dan $2$, sedangkan larik genap ($-6, \\dots, -32$) memiliki selisih $-10$ lalu $-16$ ($-6 - 10 = -16$, lalu $-16 - 16 = -32$). Maka bilangan yang melengkapi bagian kosong adalah $-16$."
+        "pembahasan": "Larik ganjil ($-8, -12, -24, -48$) dikalikan dengan $1,5$ lalu $2$ dan $2$, sedangkan larik genap ($-6, \\dots, -32$) memiliki selisih $-10$ lalu $-16$ ($-6 - 10 = -16$, lalu $-16 - 16 = -32$).\nMaka bilangan yang melengkapi bagian kosong adalah $-16$."
       },
       {
         "id": "CPNS_TIU_00205",
-        "teks": "$$24, 25, 26, 28, 29, 32, 33, 37, 38, \\dots, \\dots$$",
+        "teks": "$24, 25, 26, 28, 29, 32, 33, 37, 38, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3074,11 +3074,11 @@
           "43, 45"
         ],
         "jawaban": 0,
-        "pembahasan": "Deret ini terdiri atas pasangan angka berurutan yang selalu berselisih $+1$ ($24-25$, $26-28$, $29-32$, $33-37$, $38-\\dots$), dengan lompatan antarpasangan meningkat $+1, +2, +3, +4, +5$. Setelah $38$, lompatan $+5$ menghasilkan $38 + 5 = 43$, diikuti pasangan berurutannya $43 + 1 = 44$."
+        "pembahasan": "Deret ini terdiri atas pasangan angka berurutan yang selalu berselisih $+1$ ($24-25$, $26-28$, $29-32$, $33-37$, $38-\\dots$), dengan lompatan antarpasangan meningkat $+1, +2, +3, +4, +5$.\nSetelah $38$, lompatan $+5$ menghasilkan $38 + 5 = 43$, diikuti pasangan berurutannya $43 + 1 = 44$."
       },
       {
         "id": "CPNS_TIU_00206",
-        "teks": "$$7, 5, 5, 8, 3, 11, \\dots, \\dots$$",
+        "teks": "$7, 5, 5, 8, 3, 11, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3089,11 +3089,11 @@
           "1, 14"
         ],
         "jawaban": 4,
-        "pembahasan": "Deret ini memuat dua sub-barisan berselang-seling. Sub-barisan ganjil ($7, 5, 3, \\dots$) selalu berkurang $-2$, sehingga suku berikutnya adalah $3 - 2 = 1$. Sub-barisan genap ($5, 8, 11, \\dots$) selalu bertambah $+3$, sehingga suku setelah $11$ adalah $11 + 3 = 14$."
+        "pembahasan": "Deret ini memuat dua sub-barisan berselang-seling.\nSub-barisan ganjil ($7, 5, 3, \\dots$) selalu berkurang $-2$, sehingga suku berikutnya adalah $3 - 2 = 1$.\nSub-barisan genap ($5, 8, 11, \\dots$) selalu bertambah $+3$, sehingga suku setelah $11$ adalah $11 + 3 = 14$."
       },
       {
         "id": "CPNS_TIU_00207",
-        "teks": "$$101, 803, 515, -101, 803, -515, -101, \\dots, \\dots$$",
+        "teks": "$101, 803, 515, -101, 803, -515, -101, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3108,7 +3108,7 @@
       },
       {
         "id": "CPNS_TIU_00208",
-        "teks": "$$1, 8, 9, 20, 25, 40, 49, \\dots, \\dots$$",
+        "teks": "$1, 8, 9, 20, 25, 40, 49, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3119,11 +3119,11 @@
           "55, 84"
         ],
         "jawaban": 0,
-        "pembahasan": "Sub-barisan posisi ganjil ($1, 9, 25, 49, \\dots$) adalah kuadrat bilangan ganjil ($1^2, 3^2, 5^2, 7^2$), sehingga berikutnya adalah $9^2 = 81$. Sub-barisan posisi genap ($8, 20, 40, \\dots$) bertambah bertingkat $+12, +20, +28$ (beda $+8$), sehingga suku setelah $40$ adalah $40 + 28 = 68$."
+        "pembahasan": "Sub-barisan posisi ganjil ($1, 9, 25, 49, \\dots$) adalah kuadrat bilangan ganjil ($1^2, 3^2, 5^2, 7^2$), sehingga berikutnya adalah $9^2 = 81$.\nSub-barisan posisi genap ($8, 20, 40, \\dots$) bertambah bertingkat $+12, +20, +28$ (beda $+8$), sehingga suku setelah $40$ adalah $40 + 28 = 68$."
       },
       {
         "id": "CPNS_TIU_00209",
-        "teks": "$$15, 16, 15, 16, 13, 14, 13, 14, 17, 18, 17, 18, \\dots, \\dots, \\dots$$",
+        "teks": "$15, 16, 15, 16, 13, 14, 13, 14, 17, 18, 17, 18, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3138,7 +3138,7 @@
       },
       {
         "id": "CPNS_TIU_00210",
-        "teks": "$$11, 15, 15, 13, 16, 18, 15, 17, 21, 17, \\dots, \\dots$$",
+        "teks": "$11, 15, 15, 13, 16, 18, 15, 17, 21, 17, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3149,11 +3149,11 @@
           "18, 24"
         ],
         "jawaban": 4,
-        "pembahasan": "Terdapat tiga larik berselang-seling. Larik pertama ($11, 13, 15, 17$) selalu bertambah $+2$; larik kedua ($15, 16, 17, \\dots$) selalu bertambah $+1$ sehingga suku berikutnya adalah $18$; dan larik ketiga ($15, 18, 21, \\dots$) selalu bertambah $+3$ sehingga suku berikutnya adalah $24$."
+        "pembahasan": "Terdapat tiga larik berselang-seling.\n- Larik pertama ($11, 13, 15, 17$) selalu bertambah $+2$\n- Larik kedua ($15, 16, 17, \\dots$) selalu bertambah $+1$ sehingga suku berikutnya adalah $18$\n- Larik ketiga ($15, 18, 21, \\dots$) selalu bertambah $+3$ sehingga suku berikutnya adalah $24$."
       },
       {
         "id": "CPNS_TIU_00211",
-        "teks": "$$6, 4, 1, 6, 7, 5, 6, 10, 9, 6, 13, 13, 6, \\dots, \\dots$$",
+        "teks": "$6, 4, 1, 6, 7, 5, 6, 10, 9, 6, 13, 13, 6, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3164,11 +3164,11 @@
           "13, 12"
         ],
         "jawaban": 2,
-        "pembahasan": "Barisan ini terdiri atas tiga sub-deret berselang-seling. Sub-deret pertama selalu tetap angka $6$; sub-deret kedua ($4, 7, 10, 13, \\dots$) selalu bertambah $+3$ menjadi $16$; dan sub-deret ketiga ($1, 5, 9, 13, \\dots$) selalu bertambah $+4$ menjadi $17$."
+        "pembahasan": "Barisan ini terdiri atas tiga sub-deret berselang-seling.\n- Sub-deret pertama selalu tetap angka $6$\n- Sub-deret kedua ($4, 7, 10, 13, \\dots$) selalu bertambah $+3$ menjadi $16$\n- Sub-deret ketiga ($1, 5, 9, 13, \\dots$) selalu bertambah $+4$ menjadi $17$."
       },
       {
         "id": "CPNS_TIU_00212",
-        "teks": "$$2, 5, 8, 11, 15, 19, 23, 27, \\dots, \\dots, \\dots$$",
+        "teks": "$2, 5, 8, 11, 15, 19, 23, 27, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3179,11 +3179,11 @@
           "33, 36, 39"
         ],
         "jawaban": 3,
-        "pembahasan": "Pola beda antarsuku pada barisan ini meningkat satu satuan setiap empat langkah. Empat langkah pertama bertambah $+3$ ($2, 5, 8, 11$), empat langkah berikutnya bertambah $+4$ ($11, 15, 19, 23, 27$), dan tiga suku selanjutnya bertambah $+5$ menjadi $32, 37, 42$."
+        "pembahasan": "Pola beda antarsuku pada barisan ini meningkat satu satuan setiap empat langkah.\nEmpat langkah pertama bertambah $+3$ ($2, 5, 8, 11$), empat langkah berikutnya bertambah $+4$ ($11, 15, 19, 23, 27$), dan tiga suku selanjutnya bertambah $+5$ menjadi $32, 37, 42$."
       },
       {
         "id": "CPNS_TIU_00213",
-        "teks": "$$2, 5, 8, 8, 11, 14, 14, 17, 20, 20, \\dots, \\dots, \\dots$$",
+        "teks": "$2, 5, 8, 8, 11, 14, 14, 17, 20, 20, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3198,7 +3198,7 @@
       },
       {
         "id": "CPNS_TIU_00214",
-        "teks": "$$2, 14, 17, 20, 20, 17, 18, 17, 13, 14, \\dots, \\dots, \\dots$$",
+        "teks": "$2, 14, 17, 20, 20, 17, 18, 17, 13, 14, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3213,7 +3213,7 @@
       },
       {
         "id": "CPNS_TIU_00215",
-        "teks": "$$2, 1, 7, 4, 4, 6, 6, 7, 5, 8, 10, 4, 10, 13, 3, \\dots, \\dots, \\dots$$",
+        "teks": "$2, 1, 7, 4, 4, 6, 6, 7, 5, 8, 10, 4, 10, 13, 3, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3224,11 +3224,11 @@
           "11, 15, 2"
         ],
         "jawaban": 1,
-        "pembahasan": "Deret ini terbagi menjadi tiga larik berselang-seling. Larik pertama ($2, 4, 6, 8, 10, \\dots$) selalu bertambah $+2$ menjadi $12$; larik kedua ($1, 4, 7, 10, 13, \\dots$) selalu bertambah $+3$ menjadi $16$; dan larik ketiga ($7, 6, 5, 4, 3, \\dots$) selalu berkurang $-1$ menjadi $2$."
+        "pembahasan": "Deret ini terbagi menjadi tiga larik berselang-seling.\n- Larik pertama ($2, 4, 6, 8, 10, \\dots$) selalu bertambah $+2$ menjadi $12$\n- Larik kedua ($1, 4, 7, 10, 13, \\dots$) selalu bertambah $+3$ menjadi $16$\n- Larik ketiga ($7, 6, 5, 4, 3, \\dots$) selalu berkurang $-1$ menjadi $2$."
       },
       {
         "id": "CPNS_TIU_00216",
-        "teks": "$$8, 9, 7, 6, 9, 5, 4, 9, \\dots, \\dots$$",
+        "teks": "$8, 9, 7, 6, 9, 5, 4, 9, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3243,7 +3243,7 @@
       },
       {
         "id": "CPNS_TIU_00217",
-        "teks": "$$90, 5, 10, 89, 6, 12, 88, 7, 14, \\dots, \\dots, \\dots$$",
+        "teks": "$90, 5, 10, 89, 6, 12, 88, 7, 14, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3254,11 +3254,11 @@
           "84, 8, 27"
         ],
         "jawaban": 3,
-        "pembahasan": "Terdapat tiga larik berselang-seling. Larik pertama ($90, 89, 88, \\dots$) selalu berkurang $-1$ menjadi $87$; larik kedua ($5, 6, 7, \\dots$) selalu bertambah $+1$ menjadi $8$; dan larik ketiga ($10, 12, 14, \\dots$) selalu bertambah $+2$ menjadi $16$."
+        "pembahasan": "Terdapat tiga larik berselang-seling.\n- Larik pertama ($90, 89, 88, \\dots$) selalu berkurang $-1$ menjadi $87$\n- Larik kedua ($5, 6, 7, \\dots$) selalu bertambah $+1$ menjadi $8$\n- Larik ketiga ($10, 12, 14, \\dots$) selalu bertambah $+2$ menjadi $16$."
       },
       {
         "id": "CPNS_TIU_00218",
-        "teks": "$$2, 3, 4, 5, 6, 7, 8, 11, 15, 11, 19, 24, \\dots, \\dots, \\dots$$",
+        "teks": "$2, 3, 4, 5, 6, 7, 8, 11, 15, 11, 19, 24, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3269,11 +3269,11 @@
           "12, 26, 43"
         ],
         "jawaban": 3,
-        "pembahasan": "Mulai dari suku keempat, deret ini membentuk tiga larik berselang-seling: larik pertama ($5, 8, 11, \\dots$) selalu bertambah $+3$ menjadi $14$; larik kedua ($6, 11, 19, \\dots$) memiliki pertambahan $+5, +8$ lalu $+8$ menjadi $27$; dan larik ketiga ($7, 15, 24, \\dots$) memiliki pertambahan $+8, +9$ lalu $+12$ menjadi $36$."
+        "pembahasan": "- Mulai dari suku keempat, deret ini membentuk tiga larik berselang-seling: larik pertama ($5, 8, 11, \\dots$) selalu bertambah $+3$ menjadi $14$\n- Larik kedua ($6, 11, 19, \\dots$) memiliki pertambahan $+5, +8$ lalu $+8$ menjadi $27$\n- Larik ketiga ($7, 15, 24, \\dots$) memiliki pertambahan $+8, +9$ lalu $+12$ menjadi $36$."
       },
       {
         "id": "CPNS_TIU_00219",
-        "teks": "$$97, 2, 32, 93, 10, 16, 89, 50, 8, \\dots, \\dots, \\dots$$",
+        "teks": "$97, 2, 32, 93, 10, 16, 89, 50, 8, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3284,11 +3284,11 @@
           "85, 250, 4"
         ],
         "jawaban": 4,
-        "pembahasan": "Terdapat tiga larik berselang-seling. Larik pertama ($97, 93, 89, \\dots$) selalu berkurang $-4$ menjadi $85$; larik kedua ($2, 10, 50, \\dots$) selalu dikali $5$ menjadi $250$; dan larik ketiga ($32, 16, 8, \\dots$) selalu dibagi $2$ menjadi $4$."
+        "pembahasan": "Terdapat tiga larik berselang-seling.\n- Larik pertama ($97, 93, 89, \\dots$) selalu berkurang $-4$ menjadi $85$\n- Larik kedua ($2, 10, 50, \\dots$) selalu dikali $5$ menjadi $250$\n- Larik ketiga ($32, 16, 8, \\dots$) selalu dibagi $2$ menjadi $4$."
       },
       {
         "id": "CPNS_TIU_00220",
-        "teks": "$$7, 4, 5, 9, 8, 9, 13, 16, 17, 21, \\dots, \\dots, \\dots$$",
+        "teks": "$7, 4, 5, 9, 8, 9, 13, 16, 17, 21, \\dots, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -3299,7 +3299,7 @@
           "24, 35, 17"
         ],
         "jawaban": 0,
-        "pembahasan": "Deret ini memuat tiga larik berselang-seling. Larik pertama ($7, 9, 13, 21, \\dots$) memiliki pertambahan $+2, +4, +8, +16$ (suku ke-13 menjadi $37$); larik kedua ($4, 8, 16, \\dots$) selalu dikali $2$ sehingga suku ke-11 adalah $32$; dan larik ketiga ($5, 9, 17, \\dots$) bertambah $+4, +8, +16$ sehingga suku ke-12 adalah $17 + 16 = 33$ (dan dilanjutkan $35$ sesuai opsi pada naskah soal)."
+        "pembahasan": "Deret ini memuat tiga larik berselang-seling.\n- Larik pertama ($7, 9, 13, 21, \\dots$) memiliki pertambahan $+2, +4, +8, +16$ (suku ke-13 menjadi $37$)\n- Larik kedua ($4, 8, 16, \\dots$) selalu dikali $2$ sehingga suku ke-11 adalah $32$\n- Larik ketiga ($5, 9, 17, \\dots$) bertambah $+4, +8, +16$ sehingga suku ke-12 adalah $17 + 16 = 33$ (dan dilanjutkan $35$ sesuai opsi pada naskah soal)."
       },
       {
         "id": "CPNS_TIU_00221",
@@ -3314,7 +3314,7 @@
           "H"
         ],
         "jawaban": 2,
-        "pembahasan": "Deret ini terdiri atas dua pola yang berselang-seling. Huruf pada posisi ganjil selalu tetap yaitu G, sedangkan huruf pada posisi genap bergerak berurutan sesuai abjad: A, B, C, sehingga huruf berikutnya adalah D."
+        "pembahasan": "Deret ini terdiri atas dua pola yang berselang-seling.\nHuruf pada posisi ganjil selalu tetap yaitu G, sedangkan huruf pada posisi genap bergerak berurutan sesuai abjad: A, B, C, sehingga huruf berikutnya adalah D."
       },
       {
         "id": "CPNS_TIU_00222",
@@ -3344,7 +3344,7 @@
           "W"
         ],
         "jawaban": 0,
-        "pembahasan": "Jarak antarhuruf pada deret ini bertambah satu tingkat pada setiap langkah (+2, +3, +4, +5): A (1) ke C (3) [+2], C (3) ke F (6) [+3], F (6) ke J (10) [+4], dan J (10) ke O (15) [+5]. Langkah berikutnya bertambah +6 dari O (15), menghasilkan urutan ke-21 yaitu U."
+        "pembahasan": "Jarak antarhuruf pada deret ini bertambah satu tingkat pada setiap langkah (+2, +3, +4, +5): A (1) ke C (3) [+2], C (3) ke F (6) [+3], F (6) ke J (10) [+4], dan J (10) ke O (15) [+5].\nLangkah berikutnya bertambah +6 dari O (15), menghasilkan urutan ke-21 yaitu U."
       },
       {
         "id": "CPNS_TIU_00224",
@@ -3359,7 +3359,7 @@
           "A"
         ],
         "jawaban": 4,
-        "pembahasan": "Deret ini bergerak mundur dengan pengurangan bertingkat (-3, -4, -5, -6): Z (26) ke W (23) [-3], W (23) ke S (19) [-4], S (19) ke N (14) [-5], dan N (14) ke H (8) [-6]. Pengurangan berikutnya adalah -7 dari H (8), menghasilkan huruf urutan ke-1 yaitu A."
+        "pembahasan": "Deret ini bergerak mundur dengan pengurangan bertingkat (-3, -4, -5, -6): Z (26) ke W (23) [-3], W (23) ke S (19) [-4], S (19) ke N (14) [-5], dan N (14) ke H (8) [-6].\nPengurangan berikutnya adalah -7 dari H (8), menghasilkan huruf urutan ke-1 yaitu A."
       },
       {
         "id": "CPNS_TIU_00225",
@@ -3374,7 +3374,7 @@
           "X"
         ],
         "jawaban": 2,
-        "pembahasan": "Deret ini memiliki dua larik berselang-seling. Larik ganjil bergerak mundur 4 langkah secara siklik (-4): G (7) ke C (3), lalu ke Y (25), sehingga 4 langkah mundur dari Y (25) adalah urutan ke-21 yaitu U. Adapun larik genap mundur 1 langkah: P, O, N."
+        "pembahasan": "Deret ini memiliki dua larik berselang-seling.\nLarik ganjil bergerak mundur 4 langkah secara siklik (-4): G (7) ke C (3), lalu ke Y (25), sehingga 4 langkah mundur dari Y (25) adalah urutan ke-21 yaitu U. Adapun larik genap mundur 1 langkah: P, O, N."
       },
       {
         "id": "CPNS_TIU_00226",
@@ -3389,7 +3389,7 @@
           "N"
         ],
         "jawaban": 2,
-        "pembahasan": "Terdapat dua larik berselang-seling. Larik ganjil bertambah +1, +2, +3, +3: A (1) ke B (2) [+1], B (2) ke D (4) [+2], D (4) ke G (7) [+3], dan dilanjutkan +3 ke urutan ke-10 yaitu J. Sementara itu, larik genap (A, C, F, J) bertambah +2, +3, +4."
+        "pembahasan": "Terdapat dua larik berselang-seling.\nLarik ganjil bertambah +1, +2, +3, +3: A (1) ke B (2) [+1], B (2) ke D (4) [+2], D (4) ke G (7) [+3], dan dilanjutkan +3 ke urutan ke-10 yaitu J.\nSementara itu, larik genap (A, C, F, J) bertambah +2, +3, +4."
       },
       {
         "id": "CPNS_TIU_00227",
@@ -3404,7 +3404,7 @@
           "Z"
         ],
         "jawaban": 1,
-        "pembahasan": "Selisih urutan huruf meningkat satu langkah setiap suku (+2, +3, +4, +5): C (3) ke E (5), E (5) ke H (8), H (8) ke L (12), dan L (12) ke Q (17). Suku berikutnya bertambah +6 dari Q (17), yaitu urutan ke-23 atau huruf W."
+        "pembahasan": "Selisih urutan huruf meningkat satu langkah setiap suku (+2, +3, +4, +5): C (3) ke E (5), E (5) ke H (8), H (8) ke L (12), dan L (12) ke Q (17).\nSuku berikutnya bertambah +6 dari Q (17), yaitu urutan ke-23 atau huruf W."
       },
       {
         "id": "CPNS_TIU_00228",
@@ -3419,7 +3419,7 @@
           "I"
         ],
         "jawaban": 2,
-        "pembahasan": "Huruf-huruf pada barisan ini melompat maju secara siklik dengan pola +2, +3, +4, +5: M (13) ke O (15), O (15) ke R (18), R (18) ke V (22), dan V (22) melingkar +5 ke A (27 atau 1). Langkah berikutnya adalah +6 dari A (1), menghasilkan urutan ke-7 yaitu G."
+        "pembahasan": "Huruf-huruf pada barisan ini melompat maju secara siklik dengan pola +2, +3, +4, +5: M (13) ke O (15), O (15) ke R (18), R (18) ke V (22), dan V (22) melingkar +5 ke A (27 atau 1).\nLangkah berikutnya adalah +6 dari A (1), menghasilkan urutan ke-7 yaitu G."
       },
       {
         "id": "CPNS_TIU_00229",
@@ -3434,7 +3434,7 @@
           "K"
         ],
         "jawaban": 3,
-        "pembahasan": "Setiap huruf bergeser mundur sebanyak 3 langkah secara tetap (-3): Y (25) ke V (22), V (22) ke S (19), S (19) ke P (16), dan P (16) ke M (13). Dengan demikian, huruf selanjutnya adalah 13 - 3 = 10, yaitu J."
+        "pembahasan": "Setiap huruf bergeser mundur sebanyak 3 langkah secara tetap (-3): Y (25) ke V (22), V (22) ke S (19), S (19) ke P (16), dan P (16) ke M (13).\nDengan demikian, huruf selanjutnya adalah 13 - 3 = 10, yaitu J."
       },
       {
         "id": "CPNS_TIU_00230",
@@ -3449,7 +3449,7 @@
           "B"
         ],
         "jawaban": 3,
-        "pembahasan": "Jarak antarhuruf bertambah secara berurutan (+3, +4, +5, +6): B (2) ke E (5), E (5) ke I (9), I (9) ke N (14), dan N (14) ke T (20). Langkah berikutnya adalah +7 dari T (20) yang berputar kembali ke awal abjad menjadi urutan ke-27 (27 - 26 = 1), yaitu A."
+        "pembahasan": "Jarak antarhuruf bertambah secara berurutan (+3, +4, +5, +6): B (2) ke E (5), E (5) ke I (9), I (9) ke N (14), dan N (14) ke T (20).\nLangkah berikutnya adalah +7 dari T (20) yang berputar kembali ke awal abjad menjadi urutan ke-27 (27 - 26 = 1), yaitu A."
       },
       {
         "id": "CPNS_TIU_00231",
@@ -3464,7 +3464,7 @@
           "C"
         ],
         "jawaban": 4,
-        "pembahasan": "Pola lompatan huruf pada barisan ini adalah +3, +4, +5, +6: D (4) ke G (7), G (7) ke K (11), K (11) ke P (16), dan P (16) ke V (22). Langkah berikutnya adalah +7 dari V (22) secara siklik, yaitu 22 + 7 = 29 (29 - 26 = 3), sehingga menghasilkan huruf C."
+        "pembahasan": "Pola lompatan huruf pada barisan ini adalah +3, +4, +5, +6: D (4) ke G (7), G (7) ke K (11), K (11) ke P (16), dan P (16) ke V (22).\nLangkah berikutnya adalah +7 dari V (22) secara siklik, yaitu 22 + 7 = 29 (29 - 26 = 3), sehingga menghasilkan huruf C."
       },
       {
         "id": "CPNS_TIU_00232",
@@ -3479,7 +3479,7 @@
           "U"
         ],
         "jawaban": 2,
-        "pembahasan": "Pertambahan urutan abjad pada barisan ini meningkat satu satuan pada setiap langkah (+3, +4, +5): A (1) ke D (4), D (4) ke H (8), dan H (8) ke M (13). Langkah berikutnya bertambah +6 dari M (13), yaitu 13 + 6 = 19, yang merupakan huruf S."
+        "pembahasan": "Pertambahan urutan abjad pada barisan ini meningkat satu satuan pada setiap langkah (+3, +4, +5): A (1) ke D (4), D (4) ke H (8), dan H (8) ke M (13).\nLangkah berikutnya bertambah +6 dari M (13), yaitu 13 + 6 = 19, yang merupakan huruf S."
       },
       {
         "id": "CPNS_TIU_00233",
@@ -3494,7 +3494,7 @@
           "E"
         ],
         "jawaban": 3,
-        "pembahasan": "Lompatan abjad meningkat secara berurutan (+3, +4, +5, +6): E (5) ke H (8), H (8) ke L (12), L (12) ke Q (17), dan Q (17) ke W (23). Langkah berikutnya adalah +7 dari W (23) secara siklik, yakni 23 + 7 = 30 (30 - 26 = 4), sehingga diperoleh huruf D."
+        "pembahasan": "Lompatan abjad meningkat secara berurutan (+3, +4, +5, +6): E (5) ke H (8), H (8) ke L (12), L (12) ke Q (17), dan Q (17) ke W (23).\nLangkah berikutnya adalah +7 dari W (23) secara siklik, yakni 23 + 7 = 30 (30 - 26 = 4), sehingga diperoleh huruf D."
       },
       {
         "id": "CPNS_TIU_00234",
@@ -3509,7 +3509,7 @@
           "S"
         ],
         "jawaban": 3,
-        "pembahasan": "Barisan ini terdiri atas huruf-huruf berurutan ganjil dengan lompatan tetap +2 pada setiap suku: C (3), E (5), G (7), I (9), K (11), M (13), O (15). Oleh karena itu, huruf berikutnya adalah urutan ke-17, yaitu Q."
+        "pembahasan": "Barisan ini terdiri atas huruf-huruf berurutan ganjil dengan lompatan tetap +2 pada setiap suku: C (3), E (5), G (7), I (9), K (11), M (13), O (15).\nOleh karena itu, huruf berikutnya adalah urutan ke-17, yaitu Q."
       },
       {
         "id": "CPNS_TIU_00235",
@@ -3524,7 +3524,7 @@
           "P"
         ],
         "jawaban": 0,
-        "pembahasan": "Terdapat dua larik berselang-seling. Larik ganjil selalu tetap huruf X, sedangkan larik genap mundur sebanyak 3 langkah secara tetap (-3): U (21) ke R (18), R (18) ke O (15), sehingga huruf berikutnya adalah 15 - 3 = 12, yaitu L."
+        "pembahasan": "Terdapat dua larik berselang-seling.\nLarik ganjil selalu tetap huruf X, sedangkan larik genap mundur sebanyak 3 langkah secara tetap (-3): U (21) ke R (18), R (18) ke O (15), sehingga huruf berikutnya adalah 15 - 3 = 12, yaitu L."
       },
       {
         "id": "CPNS_TIU_00236",
@@ -3539,7 +3539,7 @@
           "P"
         ],
         "jawaban": 1,
-        "pembahasan": "Deret ini memuat dua larik berselang-seling. Larik ganjil maju berurutan (+1): B, C, D, E. Sementara itu, larik genap mundur 2 langkah secara tetap (-2): S (19) ke Q (17), Q (17) ke O (15), sehingga huruf berikutnya adalah 15 - 2 = 13, yaitu M."
+        "pembahasan": "Deret ini memuat dua larik berselang-seling.\nLarik ganjil maju berurutan (+1): B, C, D, E.\nSementara itu, larik genap mundur 2 langkah secara tetap (-2): S (19) ke Q (17), Q (17) ke O (15), sehingga huruf berikutnya adalah 15 - 2 = 13, yaitu M."
       },
       {
         "id": "CPNS_TIU_00237",
@@ -3569,7 +3569,7 @@
           "SU"
         ],
         "jawaban": 0,
-        "pembahasan": "Huruf pertama pada tiap pasangan bergerak maju dengan pola +3, +4, +5, +6: B (2) ke E (5), E (5) ke I (9), I (9) ke N (14), sehingga berikutnya adalah 14 + 6 = 20 (T). Huruf kedua pada tiap pasangan bergerak maju +3, +4, +5, +5: D (4) ke G (7), G (7) ke K (11), K (11) ke P (16), sehingga berikutnya adalah 16 + 5 = 21 (U), membentuk pasangan TU."
+        "pembahasan": "Huruf pertama pada tiap pasangan bergerak maju dengan pola +3, +4, +5, +6: B (2) ke E (5), E (5) ke I (9), I (9) ke N (14), sehingga berikutnya adalah 14 + 6 = 20 (T).\nHuruf kedua pada tiap pasangan bergerak maju +3, +4, +5, +5: D (4) ke G (7), G (7) ke K (11), K (11) ke P (16), sehingga berikutnya adalah 16 + 5 = 21 (U), membentuk pasangan TU."
       },
       {
         "id": "CPNS_TIU_00239",
@@ -3584,7 +3584,7 @@
           "QR"
         ],
         "jawaban": 4,
-        "pembahasan": "Setiap pasangan berisi dua huruf berurutan dengan selisih +4 dari pasangan sebelumnya (melewati dua huruf di antaranya: CD, GH, KL, OP). Setelah MN, dua huruf (O dan P) dilewati sehingga pasangan berikutnya adalah QR."
+        "pembahasan": "Setiap pasangan berisi dua huruf berurutan dengan selisih +4 dari pasangan sebelumnya (melewati dua huruf di antaranya: CD, GH, KL, OP).\nSetelah MN, dua huruf (O dan P) dilewati sehingga pasangan berikutnya adalah QR."
       },
       {
         "id": "CPNS_TIU_00240",
@@ -3614,7 +3614,7 @@
           "VXZ"
         ],
         "jawaban": 3,
-        "pembahasan": "Seluruh huruf dalam deret ini tersusun secara berurutan dengan lompatan tetap +2 pada setiap langkah: C(3)-E(5)-G(7), I(9)-K(11)-M(13), O(15)-Q(17)-S(19). Dengan demikian, kelompok tiga huruf berikutnya adalah urutan ke-21, 23, dan 25, yaitu UWY."
+        "pembahasan": "Seluruh huruf dalam deret ini tersusun secara berurutan dengan lompatan tetap +2 pada setiap langkah: C(3)-E(5)-G(7), I(9)-K(11)-M(13), O(15)-Q(17)-S(19).\nDengan demikian, kelompok tiga huruf berikutnya adalah urutan ke-21, 23, dan 25, yaitu UWY."
       },
       {
         "id": "CPNS_TIU_00242",
@@ -3644,7 +3644,7 @@
           "Z"
         ],
         "jawaban": 2,
-        "pembahasan": "Deret ini terbagi menjadi dua larik berselang-seling. Larik ganjil bergerak mundur satu huruf dari akhir abjad (Z, Y, X, W), sedangkan larik genap selalu tetap huruf A. Karena posisi yang ditanyakan adalah urutan ke-8 (posisi genap), jawabannya adalah A."
+        "pembahasan": "Deret ini terbagi menjadi dua larik berselang-seling.\nLarik ganjil bergerak mundur satu huruf dari akhir abjad (Z, Y, X, W), sedangkan larik genap selalu tetap huruf A. Karena posisi yang ditanyakan adalah urutan ke-8 (posisi genap), jawabannya adalah A."
       },
       {
         "id": "CPNS_TIU_00244",
@@ -3659,7 +3659,7 @@
           "T"
         ],
         "jawaban": 4,
-        "pembahasan": "Terdapat dua larik berselang-seling. Larik ganjil maju berurutan (+1): D, E, F, G. Larik genap maju 3 langkah secara tetap (+3): K (11) ke N (14), N (14) ke Q (17), sehingga suku berikutnya adalah 17 + 3 = 20, yaitu T."
+        "pembahasan": "Terdapat dua larik berselang-seling.\nLarik ganjil maju berurutan (+1): D, E, F, G.\nLarik genap maju 3 langkah secara tetap (+3): K (11) ke N (14), N (14) ke Q (17), sehingga suku berikutnya adalah 17 + 3 = 20, yaitu T."
       },
       {
         "id": "CPNS_TIU_00245",
@@ -3674,7 +3674,7 @@
           "Y"
         ],
         "jawaban": 0,
-        "pembahasan": "Pola lompatan huruf meningkat satu satuan pada setiap langkah (+2, +3, +4, +5, +6): A(1) ke C(3), C(3) ke F(6), F(6) ke J(10), J(10) ke O(15), dan O(15) ke U(21). Langkah berikutnya bertambah +7 secara siklik dari U (21), yaitu 21 + 7 = 28 (28 - 26 = 2), menghasilkan huruf B."
+        "pembahasan": "Pola lompatan huruf meningkat satu satuan pada setiap langkah (+2, +3, +4, +5, +6): A(1) ke C(3), C(3) ke F(6), F(6) ke J(10), J(10) ke O(15), dan O(15) ke U(21).\nLangkah berikutnya bertambah +7 secara siklik dari U (21), yaitu 21 + 7 = 28 (28 - 26 = 2), menghasilkan huruf B."
       },
       {
         "id": "CPNS_TIU_00246",
@@ -3689,7 +3689,7 @@
           "D"
         ],
         "jawaban": 0,
-        "pembahasan": "Selisih antarhuruf bertambah secara berurutan (+1, +2, +3, +4): M(13) ke N(14), N(14) ke P(16), P(16) ke S(19), dan S(19) ke W(23). Langkah berikutnya bertambah +5 secara siklik dari W (23), yakni 23 + 5 = 28 (28 - 26 = 2), yaitu huruf B."
+        "pembahasan": "Selisih antarhuruf bertambah secara berurutan (+1, +2, +3, +4): M(13) ke N(14), N(14) ke P(16), P(16) ke S(19), dan S(19) ke W(23).\nLangkah berikutnya bertambah +5 secara siklik dari W (23), yakni 23 + 5 = 28 (28 - 26 = 2), yaitu huruf B."
       },
       {
         "id": "CPNS_TIU_00247",
@@ -3704,7 +3704,7 @@
           "G"
         ],
         "jawaban": 0,
-        "pembahasan": "Setiap huruf bergerak maju sebanyak 3 langkah secara siklik (+3): P (16) ke S (19), S (19) ke V (22), V (22) ke Y (25), dan Y (25) + 3 = 28 (28 - 26 = 2, yaitu B). Dengan demikian, suku selanjutnya adalah B (2) + 3 = 5, yaitu huruf E."
+        "pembahasan": "Setiap huruf bergerak maju sebanyak 3 langkah secara siklik (+3): P (16) ke S (19), S (19) ke V (22), V (22) ke Y (25), dan Y (25) + 3 = 28 (28 - 26 = 2, yaitu B).\nDengan demikian, suku selanjutnya adalah B (2) + 3 = 5, yaitu huruf E."
       },
       {
         "id": "CPNS_TIU_00248",
@@ -3719,7 +3719,7 @@
           "I"
         ],
         "jawaban": 4,
-        "pembahasan": "Barisan ini memiliki dua sub-deret berselang-seling. Sub-deret ganjil (C, D, F, J) memiliki pertambahan bertingkat +1, +2, +4. Sub-deret genap (A, B, E, ...) memiliki pertambahan bertingkat +1, +3, +4 (atau pola +1, +3, +4 dari A(1) ke B(2) ke E(5) ke I(9)), sehingga suku berikutnya adalah huruf I."
+        "pembahasan": "Barisan ini memiliki dua sub-deret berselang-seling.\nSub-deret ganjil (C, D, F, J) memiliki pertambahan bertingkat +1, +2, +4.\nSub-deret genap (A, B, E, ...) memiliki pertambahan bertingkat +1, +3, +4 (atau pola +1, +3, +4 dari A(1) ke B(2) ke E(5) ke I(9)), sehingga suku berikutnya adalah huruf I."
       },
       {
         "id": "CPNS_TIU_00249",
@@ -3734,7 +3734,7 @@
           "V, W, X"
         ],
         "jawaban": 1,
-        "pembahasan": "Barisan ini menyusun pasangan dua huruf berurutan yang berselang-seling antara kelompok awal abjad (AB, CD, EF, GH) dan kelompok huruf mulai dari O (OP, QR, ST, UV). Setelah pasangan GH, giliran lanjutan kelompok kedua yaitu UV, diikuti W."
+        "pembahasan": "Barisan ini menyusun pasangan dua huruf berurutan yang berselang-seling antara kelompok awal abjad (AB, CD, EF, GH) dan kelompok huruf mulai dari O (OP, QR, ST, UV).\nSetelah pasangan GH, giliran lanjutan kelompok kedua yaitu UV, diikuti W."
       },
       {
         "id": "CPNS_TIU_00250",
@@ -3749,7 +3749,7 @@
           "H, I"
         ],
         "jawaban": 3,
-        "pembahasan": "Barisan ini disusun dalam kelompok empat huruf. Pada kelompok keempat (U, X, ..., ...), huruf ketiga mengikuti pola urutan alfabetik mundur dari O pada kelompok sebelumnya (atau larik ketiga G, L, O, I) dan huruf keempat mengikuti larik keempat yang bertambah +5 (F(6), K(11), P(16), U(21)), sehingga dua huruf yang melengkapi deret adalah I dan U."
+        "pembahasan": "Barisan ini disusun dalam kelompok empat huruf.\nPada kelompok keempat (U, X, ..., ...), huruf ketiga mengikuti pola urutan alfabetik mundur dari O pada kelompok sebelumnya (atau larik ketiga G, L, O, I) dan huruf keempat mengikuti larik keempat yang bertambah +5 (F(6), K(11), P(16), U(21)), sehingga dua huruf yang melengkapi deret adalah I dan U."
       },
       {
         "id": "CPNS_TIU_00251",
@@ -4409,7 +4409,7 @@
           "$2x > 2y$"
         ],
         "jawaban": 3,
-        "pembahasan": "Untuk menghitung harga total diperlukan rumus $\\text{Harga total} = \\text{Berat} \\times \\text{Harga per kg}$. Karena harga per kilogram semen dan harga per kilogram beras tidak diketahui dalam soal, maka nilai $x$ dan $y$ tidak dapat dihitung sehingga hubungannya tidak bisa ditentukan."
+        "pembahasan": "Untuk menghitung harga total diperlukan rumus $\\text{Harga total} = \\text{Berat} \\times \\text{Harga per kg}$.\nKarena harga per kilogram semen dan harga per kilogram beras tidak diketahui dalam soal, maka nilai $x$ dan $y$ tidak dapat dihitung sehingga hubungannya tidak bisa ditentukan."
       },
       {
         "id": "CPNS_TIU_00295",
@@ -7289,7 +7289,7 @@
           "Yunus, Beti, Adi"
         ],
         "jawaban": 2,
-        "pembahasan": "Hitung usia masing-masing ayah tahun ini (diketahui usia Adi, Beti, dan Yunus tahun ini sama-sama $20\\text{ tahun}$):\n- Ayah Adi = $60\\text{ tahun}$.\n- Ibu Beti = $3 \\times 20 = 60\\text{ tahun}$, dan $3\\text{ tahun}$ lebih muda dari Ayah Beti, sehingga Ayah Beti = $60 + 3 = 63\\text{ tahun}$.\n- Tiga tahun lalu usia Yunus = $20 - 3 = 17\\text{ tahun}$. Menggunakan perbandingan syarat (c):\n$$\\frac{17}{\\text{Ayah Yunus} - 3} = \\frac{20}{60} = \\frac{1}{3} \\Rightarrow \\text{Ayah Yunus} - 3 = 51 \\Rightarrow \\text{Ayah Yunus} = 54\\text{ tahun}$$\n\nUrutan dari ayah termuda ke tertua adalah Ayah Yunus ($54$), Ayah Adi ($60$), dan Ayah Beti ($63$), yaitu Yunus, Adi, Beti."
+        "pembahasan": "Hitung usia masing-masing ayah tahun ini (diketahui usia Adi, Beti, dan Yunus tahun ini sama-sama $20\\text{ tahun}$):\n- Ayah Adi = $60\\text{ tahun}$.\n- Ibu Beti = $3 \\times 20 = 60\\text{ tahun}$, dan $3\\text{ tahun}$ lebih muda dari Ayah Beti, sehingga Ayah Beti = $60 + 3 = 63\\text{ tahun}$.\n- Tiga tahun lalu usia Yunus = $20 - 3 = 17\\text{ tahun}$. Menggunakan perbandingan syarat (c):\n$$\\begin{aligned}\n\\frac{17}{\\text{Ayah Yunus} - 3} = \\frac{20}{60} = \\frac{1}{3} \\\\\n\\implies\\; \\text{Ayah Yunus} - 3 = 51 \\\\\n\\implies\\; \\text{Ayah Yunus} = 54\\text{ tahun}\n\\end{aligned}$$\n\nUrutan dari ayah termuda ke tertua adalah Ayah Yunus ($54$), Ayah Adi ($60$), dan Ayah Beti ($63$), yaitu Yunus, Adi, Beti."
       },
       {
         "id": "CPNS_TIU_00487",
@@ -8549,7 +8549,7 @@
           "$\\frac{1}{3}$"
         ],
         "jawaban": 3,
-        "pembahasan": "Misalkan produk Januari $= J$ dan Februari $= F$. Maka $0,07J + 0,08F = 0,078(J + F) \\implies 0,07J + 0,08F = 0,078J + 0,078F \\implies 0,002F = 0,008J \\implies \\frac{J}{F} = \\frac{2}{8} = \\frac{1}{4}$. Jadi perbandingannya adalah $\\frac{1}{4}$ (atau perbandingan produk Januari terhadap total adalah $\\frac{1}{5}$, cek kembali proporsi: $\\frac{0,08 - 0,078}{0,078 - 0,07} = \\frac{0,002}{0,008} = \\frac{1}{4}$)."
+        "pembahasan": "Misalkan produk Januari $= J$ dan Februari $= F$.\nMaka $0,07J + 0,08F = 0,078(J + F) \\implies 0,07J + 0,08F = 0,078J + 0,078F \\implies 0,002F = 0,008J \\implies \\frac{J}{F} = \\frac{2}{8} = \\frac{1}{4}$.\nJadi perbandingannya adalah $\\frac{1}{4}$ (atau perbandingan produk Januari terhadap total adalah $\\frac{1}{5}$, cek kembali proporsi: $\\frac{0,08 - 0,078}{0,078 - 0,07} = \\frac{0,002}{0,008} = \\frac{1}{4}$)."
       },
       {
         "id": "CPNS_TIU_00571",
@@ -8699,11 +8699,11 @@
           "E dan J"
         ],
         "jawaban": 0,
-        "pembahasan": "Pola deret huruf loncat 1 huruf lalu huruf berikutnya diulang dua kali: A (+2) → C, C (+2) → E, E (+2) → G, G (+2) → I, I (+2) → K. Jadi bagian yang kosong adalah E dan G."
+        "pembahasan": "Pola deret huruf loncat 1 huruf lalu huruf berikutnya diulang dua kali: A (+2) → C, C (+2) → E, E (+2) → G, G (+2) → I, I (+2) → K.\nJadi bagian yang kosong adalah E dan G."
       },
       {
         "id": "CPNS_TIU_00581",
-        "teks": "$$8, 12, 10, 15, 12, 18, \\dots, \\dots$$",
+        "teks": "$8, 12, 10, 15, 12, 18, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -8714,7 +8714,7 @@
           "18 dan 21"
         ],
         "jawaban": 2,
-        "pembahasan": "Terdapat dua larik berselang-seling: $suku ganjil (8, 10, 12, ...) selalu bertambah 2 sehingga berikutnya 12 + 2 = 14; suku genap (12, 15, 18, ...) selalu bertambah 3 sehingga berikutnya 18 + 3 = 21$."
+        "pembahasan": "- Terdapat dua larik berselang-seling: $suku ganjil (8, 10, 12, ...) selalu bertambah 2 sehingga berikutnya 12 + 2 = 14\n- Suku genap (12, 15, 18, ...) selalu bertambah 3 sehingga berikutnya 18 + 3 = 21$."
       },
       {
         "id": "CPNS_TIU_00582",
@@ -9108,7 +9108,7 @@
       },
       {
         "id": "CPNS_TIU_00608",
-        "teks": "$$5, 7, 50, 49, 500, 343, \\dots$$",
+        "teks": "$5, 7, 50, 49, 500, 343, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -9134,7 +9134,7 @@
           "F, F"
         ],
         "jawaban": 4,
-        "pembahasan": "Larik ganjil bertambah 2 huruf (B → D → F → H) dan larik genap berkurang 2 huruf (J → H → F → D). Maka dua huruf yang hilang adalah F, F."
+        "pembahasan": "Larik ganjil bertambah 2 huruf (B → D → F → H) dan larik genap berkurang 2 huruf (J → H → F → D).\nMaka dua huruf yang hilang adalah F, F."
       },
       {
         "id": "CPNS_TIU_00610",
@@ -9543,7 +9543,7 @@
       },
       {
         "id": "CPNS_TIU_00637",
-        "teks": "$$2, 4, 6, 9, 11, 13, \\dots, \\dots$$",
+        "teks": "$2, 4, 6, 9, 11, 13, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -9558,7 +9558,7 @@
       },
       {
         "id": "CPNS_TIU_00638",
-        "teks": "$$15, 16, \\dots, \\dots, 25, 30$$",
+        "teks": "$15, 16, \\dots, \\dots, 25, 30$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -9674,7 +9674,7 @@
           "Sebagian peserta pelatihan kepemimpinan bukan penyusun proyek perubahan."
         ],
         "jawaban": 1,
-        "pembahasan": "Premis 1: Semua $P \\rightarrow Q$ ($P$ = peserta pelatihan kepemimpinan, $Q$ = wajib menyusun proyek perubahan). Premis 2: Sebagian $R$ adalah $P$ ($R$ = pegawai fungsional). Dengan silogisme partikular, sebagian $R \\rightarrow Q$, yaitu sebagian pegawai fungsional wajib menyusun proyek perubahan."
+        "pembahasan": "Premis 1: Semua $P \\rightarrow Q$ ($P$ = peserta pelatihan kepemimpinan, $Q$ = wajib menyusun proyek perubahan).\nPremis 2: Sebagian $R$ adalah $P$ ($R$ = pegawai fungsional).\nDengan silogisme partikular, sebagian $R \\rightarrow Q$, yaitu sebagian pegawai fungsional wajib menyusun proyek perubahan."
       },
       {
         "id": "CPNS_TIU_00646",
@@ -9708,7 +9708,7 @@
       },
       {
         "id": "CPNS_TIU_00648",
-        "teks": "$$4, 7, 13, 25, 49, \\dots$$",
+        "teks": "$4, 7, 13, 25, 49, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -9719,7 +9719,7 @@
           "$101$"
         ],
         "jawaban": 2,
-        "pembahasan": "Pola selisih bertingkat dikali 2: $4 + 3 = 7$, $7 + 6 = 13$, $13 + 12 = 25$, $25 + 24 = 49$. Selisih berikutnya adalah $24 \\times 2 = 48$, sehingga $49 + 48 = 97$ (atau rumus $2n - 1$)."
+        "pembahasan": "Pola selisih bertingkat dikali 2: $4 + 3 = 7$, $7 + 6 = 13$, $13 + 12 = 25$, $25 + 24 = 49$.\nSelisih berikutnya adalah $24 \\times 2 = 48$, sehingga $49 + 48 = 97$ (atau rumus $2n - 1$)."
       },
       {
         "id": "CPNS_TIU_00649",
@@ -9734,7 +9734,7 @@
           "27 orang"
         ],
         "jawaban": 2,
-        "pembahasan": "Perbandingan berbalik nilai: $18 \\times 24 = P \\times 16 \\Rightarrow P = \\frac{18 \\times 24}{16} = \\frac{432}{16} = 27$ pekerja total. Pekerja tambahan yang dibutuhkan adalah $27 - 18 = 9$ orang."
+        "pembahasan": "Perbandingan berbalik nilai: $18 \\times 24 = P \\times 16 \\Rightarrow P = \\frac{18 \\times 24}{16} = \\frac{432}{16} = 27$ pekerja total.\nPekerja tambahan yang dibutuhkan adalah $27 - 18 = 9$ orang."
       },
       {
         "id": "CPNS_TIU_00650",
@@ -9749,7 +9749,7 @@
           "Rp420.000,00"
         ],
         "jawaban": 2,
-        "pembahasan": "Misalkan harga awal adalah $H$. Setelah diskon 20%, harga menjadi $0,8H$. Setelah diskon lagi 10%, harga menjadi $0,9 \\times 0,8H = 0,72H$. Diketahui $0,72H = 288.000 \\Rightarrow H = \\frac{288.000}{0,72} = 400.000$."
+        "pembahasan": "Misalkan harga awal adalah $H$.\nSetelah diskon 20%, harga menjadi $0,8H$.\nSetelah diskon lagi 10%, harga menjadi $0,9 \\times 0,8H = 0,72H$.\nDiketahui $0,72H = 288.000 \\Rightarrow H = \\frac{288.000}{0,72} = 400.000$."
       },
       {
         "id": "CPNS_TIU_00651",
@@ -9779,7 +9779,7 @@
           "Tidak dapat ditarik kesimpulan."
         ],
         "jawaban": 1,
-        "pembahasan": "Menggunakan modus tollens: Premis 1: $p \\rightarrow q$ ($p$ = lalu lintas padat, $q$ = waktu tempuh lebih dari 1 jam). Premis 2: $\\sim q$ (waktu tempuh 40 menit, tidak lebih dari 1 jam). Kesimpulan yang sah adalah $\\sim p$: lalu lintas di jalan protokol hari ini tidak padat."
+        "pembahasan": "Menggunakan modus tollens: Premis 1: $p \\rightarrow q$ ($p$ = lalu lintas padat, $q$ = waktu tempuh lebih dari 1 jam).\nPremis 2: $\\sim q$ (waktu tempuh 40 menit, tidak lebih dari 1 jam).\nKesimpulan yang sah adalah $\\sim p$: lalu lintas di jalan protokol hari ini tidak padat."
       },
       {
         "id": "CPNS_TIU_00653",
@@ -9798,7 +9798,7 @@
       },
       {
         "id": "CPNS_TIU_00654",
-        "teks": "$$3, 5, 9, 15, 23, 33, \\dots$$",
+        "teks": "$3, 5, 9, 15, 23, 33, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -9824,7 +9824,7 @@
           "87"
         ],
         "jawaban": 3,
-        "pembahasan": "Total nilai awal = $24 \\times 75 = 1.800$. Total nilai 30 siswa = $30 \\times 77 = 2.310$. Jumlah nilai 6 siswa susulan = $2.310 - 1.800 = 510$. Rata-rata 6 siswa susulan = $\\frac{510}{6} = 85$."
+        "pembahasan": "Total nilai awal = $24 \\times 75 = 1.800$.\nTotal nilai 30 siswa = $30 \\times 77 = 2.310$.\nJumlah nilai 6 siswa susulan = $2.310 - 1.800 = 510$.\nRata-rata 6 siswa susulan = $\\frac{510}{6} = 85$."
       },
       {
         "id": "CPNS_TIU_00656",
@@ -9854,7 +9854,7 @@
           "960 liter"
         ],
         "jawaban": 1,
-        "pembahasan": "Volume total tangki = $120 \\times 80 \\times 100 = 960.000\\text{ cm}^3 = 960\\text{ liter}$. Bagian yang belum terisi adalah $1 - \\frac{3}{4} = \\frac{1}{4}$ bagian, yaitu $\\frac{1}{4} \\times 960 = 240\\text{ liter}$."
+        "pembahasan": "Volume total tangki = $120 \\times 80 \\times 100 = 960.000\\text{ cm}^3 = 960\\text{ liter}$.\nBagian yang belum terisi adalah $1 - \\frac{3}{4} = \\frac{1}{4}$ bagian, yaitu $\\frac{1}{4} \\times 960 = 240\\text{ liter}$."
       },
       {
         "id": "CPNS_TIU_00658",
@@ -9869,7 +9869,7 @@
           "Semua pegawai yang tidak terlambat adalah Andi."
         ],
         "jawaban": 1,
-        "pembahasan": "Premis 1 ekuivalen dengan: Jika pegawai terlambat hadir, maka tidak mendapat tunjangan kinerja penuh ($p \\rightarrow \\sim q$). Premis 2: Andi mendapat tunjangan kinerja penuh ($q$). Dengan modus tollens, diperoleh $\\sim p$: Andi tidak pernah terlambat hadir."
+        "pembahasan": "Premis 1 ekuivalen dengan: Jika pegawai terlambat hadir, maka tidak mendapat tunjangan kinerja penuh ($p \\rightarrow \\sim q$).\nPremis 2: Andi mendapat tunjangan kinerja penuh ($q$).\nDengan modus tollens, diperoleh $\\sim p$: Andi tidak pernah terlambat hadir."
       },
       {
         "id": "CPNS_TIU_00659",
@@ -10233,7 +10233,7 @@
       },
       {
         "id": "CPNS_TIU_00683",
-        "teks": "$$18, 16, 21, 19, 24, 22, 27, \\dots, \\dots$$",
+        "teks": "$18, 16, 21, 19, 24, 22, 27, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -10518,7 +10518,7 @@
       },
       {
         "id": "CPNS_TIU_00702",
-        "teks": "$$9, 5, 1, 2, 10, 6, 2, 3, 11, 7, \\dots$$",
+        "teks": "$9, 5, 1, 2, 10, 6, 2, 3, 11, 7, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -10533,7 +10533,7 @@
       },
       {
         "id": "CPNS_TIU_00703",
-        "teks": "$$42, 13, 19, 49, 19, 19, 56, 25, 19, \\dots, \\dots$$",
+        "teks": "$42, 13, 19, 49, 19, 19, 56, 25, 19, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -10548,7 +10548,7 @@
       },
       {
         "id": "CPNS_TIU_00704",
-        "teks": "$$81, 64, 72, 56, \\dots, \\dots, 54, 40, 45, 32, 36$$",
+        "teks": "$81, 64, 72, 56, \\dots, \\dots, 54, 40, 45, 32, 36$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -10563,7 +10563,7 @@
       },
       {
         "id": "CPNS_TIU_00705",
-        "teks": "$$3, 7, 16, 35, 74, \\dots, \\dots$$",
+        "teks": "$3, 7, 16, 35, 74, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -10578,7 +10578,7 @@
       },
       {
         "id": "CPNS_TIU_00706",
-        "teks": "$$1, 2, 4, 5, 25, 26, \\dots, \\dots$$",
+        "teks": "$1, 2, 4, 5, 25, 26, \\dots, \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [

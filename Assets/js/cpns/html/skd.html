@@ -1282,7 +1282,7 @@ function typesetMath(elId) {
 
 function formatRichContent(rawHtml) {
   if (!rawHtml) return "";
-  let text = String(rawHtml).replace(/\\n/g, '\n').replace(/\r\n/g, '\n');
+  let text = String(rawHtml).replace(/\r\n/g, '\n');
 
   const mdTableRegex = /((?:^|\n)\s*\|[^\n]+\|\s*\n\s*\|[\s\-:|]+\|\s*(?:\n\s*\|[^\n]+\|)+)/g;
   text = text.replace(mdTableRegex, (match) => {
@@ -1597,7 +1597,7 @@ async function prepareQuiz(pkgId) {
             Object.keys(data.soal).forEach(compKey => {
               data.soal[compKey].forEach(item => {
                 if (item.teks) {
-                  item.teks = item.teks.replace(/(?:\s+(?:soal\s+)?(?:nomor|no\.?))?\s*\b\d+\s*(?:--|[-–—]|s\.?\s*\/?\s*d\.?|sampai(?:\s+dengan)?|hingga|to)\s*\d+\b/gi, "");
+                  item.teks = item.teks.replace(/(?:\s+(?:soal\s+)?(?:nomor|no\.?))+\s*\d+\s*(?:--|[-–—]|s\.?\s*\/?\s*d\.?|sampai(?:\s+dengan)?|hingga|to)\s*\d+\b/gi, "");
                 }
               });
               databaseSoal[compKey] = data.soal[compKey];
@@ -1709,7 +1709,7 @@ function buildQuestionHtml(q) {
 function renderQuestion() {
   const q = currentQuizData[currentIndex];
   document.getElementById('qz-current-num').innerText = currentIndex + 1;
-  document.getElementById('qz-comp-title').innerText = q.komponen;
+  document.getElementById('qz-comp-title').innerText = SHORT_COMP_NAMES[q.komponen] || q.komponen;
   document.getElementById('qz-question-text').innerHTML = buildQuestionHtml(q);
   document.getElementById('qz-doubt-cb').checked = userDoubtful[currentIndex] || false;
 
@@ -1935,7 +1935,7 @@ function finishQuiz(confirmed = false, isTimeout = false, violationMsg = "") {
       <div class="qz-review-item">
         <div class="qz-review-meta">
           <span class="qz-review-num">Soal ${idx + 1}</span>
-          <span>${q.komponen}</span>
+          <span>${SHORT_COMP_NAMES[q.komponen] || q.komponen}</span>
           ${statusLabel}
         </div>
         <div style="font-size: 1.04rem; margin-bottom: 14px; color: var(--head-color); line-height: 1.65;">${buildQuestionHtml(q)}</div>
