@@ -1,0 +1,2053 @@
+<div class="separator" style="clear: both;">
+  <a href="https://cdn.jsdelivr.net/gh/xiaojam/blogger@main/Assets/img/cbtest.png" style="display: block; padding: 1em 0px; text-align: center;">
+    <img alt="Simulasi CAT CPNS SKD" border="0" data-original-height="400" data-original-width="800" src="https://cdn.jsdelivr.net/gh/xiaojam/blogger@main/Assets/img/cbtest.png" />
+  </a>
+</div>
+
+<style>
+/*<![CDATA[*/
+:root{
+  --gz-indigo:#4F46E5;
+  --gz-violet:#7C3AED;
+  --gz-sky:#0EA5E9;
+  --gz-mint:#10B981;
+  --gz-mint-soft:rgba(16,185,129,0.14);
+  --gz-rose:#F43F5E;
+  --gz-rose-soft:rgba(244,63,94,0.14);
+  --gz-amber:#F59E0B;
+  --gz-amber-soft:rgba(245,158,11,0.14);
+  --gz-card-bg:#FFFFFF;
+  --gz-soft-bg:#F4F6FB;
+  --gz-border:rgba(15,23,42,0.08);
+  --gz-shadow:0 16px 36px -12px rgba(79,70,229,0.12);
+}
+.darkMode{
+  --gz-indigo:#6366F1;
+  --gz-violet:#8B5CF6;
+  --gz-sky:#38BDF8;
+  --gz-mint:#34D399;
+  --gz-mint-soft:rgba(52,211,153,0.16);
+  --gz-rose:#FB7185;
+  --gz-rose-soft:rgba(251,113,133,0.16);
+  --gz-amber:#FBBF24;
+  --gz-amber-soft:rgba(251,191,36,0.16);
+  --gz-card-bg:var(--dark-bgSec,#18181B);
+  --gz-soft-bg:rgba(255,255,255,0.04);
+  --gz-border:rgba(255,255,255,0.09);
+  --gz-shadow:0 18px 40px -12px rgba(0,0,0,0.45);
+}
+
+.qz-wrap{
+  font-family:var(--font-body);
+  margin-top:24px;
+  color:var(--body-color);
+  -webkit-font-smoothing:antialiased;
+}
+.qz-view{display:none;animation:gzPop .3s cubic-bezier(0.16,1,0.3,1)}
+.qz-view.active{display:block}
+@keyframes gzPop{
+  from{opacity:0;transform:translateY(10px) scale(0.99)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+
+/* Fullscreen Lockdown */
+body.qz-fullscreen-lock{
+  overflow:hidden!important;
+  user-select:none!important;
+  -webkit-user-select:none!important;
+  overscroll-behavior:none!important;
+  touch-action:pan-y;
+}
+body.qz-fullscreen-lock header,
+body.qz-fullscreen-lock .mainMenu,
+body.qz-fullscreen-lock .sidebar,
+body.qz-fullscreen-lock footer,
+body.qz-fullscreen-lock #mobile-menu,
+body.qz-fullscreen-lock .breadcrumbs,
+body.qz-fullscreen-lock .postTitle,
+body.qz-fullscreen-lock .postInfo,
+body.qz-fullscreen-lock .postTimes,
+body.qz-fullscreen-lock .postShare,
+body.qz-fullscreen-lock .postFooter,
+body.qz-fullscreen-lock .postToc,
+body.qz-fullscreen-lock .random-master-container,
+body.qz-fullscreen-lock .postAd,
+body.qz-fullscreen-lock .stickAd,
+body.qz-fullscreen-lock .sticky-ads,
+body.qz-fullscreen-lock .postEntry .separator{display:none!important}
+
+body.qz-fullscreen-lock .mainInner,
+body.qz-fullscreen-lock .blogContent,
+body.qz-fullscreen-lock .blogContent .mainbar,
+body.qz-fullscreen-lock .postEntry{margin:0!important;padding:0!important;width:100%!important;max-width:100%!important}
+
+body.qz-fullscreen-lock #qz-app{
+  position:fixed;
+  top:0;left:0;right:0;bottom:0;
+  width:100vw;
+  height:100vh;
+  margin:0!important;
+  padding:20px 16px 64px;
+  background:var(--body-bg,#EEF2F6);
+  z-index:9998;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  box-sizing:border-box;
+}
+body.qz-fullscreen-lock #qz-app .qz-view.active{
+  max-width:940px;
+  margin:0 auto;
+  background:var(--gz-card-bg);
+  border:1px solid var(--gz-border);
+  border-radius:28px;
+  padding:28px;
+  box-shadow:var(--gz-shadow);
+}
+.darkMode.qz-fullscreen-lock #qz-app{background:var(--dark-bg,#09090B)}
+
+/* =========================================================
+   GEN-Z DIGITAL DASHBOARD (VIBRANT APP-STYLE)
+   ========================================================= */
+.gz-banner{
+  position:relative;
+  border-radius:28px;
+  padding:32px;
+  background:linear-gradient(125deg,#312E81 0%,#4F46E5 45%,#0EA5E9 100%);
+  color:#fff;
+  margin-bottom:28px;
+  overflow:hidden;
+  box-shadow:0 20px 42px -12px rgba(79,70,229,0.42);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:24px;
+  flex-wrap:wrap;
+}
+.gz-banner-blob-1{
+  position:absolute;
+  top:-60px;right:-40px;
+  width:240px;height:240px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,0.24) 0%,transparent 70%);
+  pointer-events:none;
+}
+.gz-banner-blob-2{
+  position:absolute;
+  bottom:-80px;left:15%;
+  width:220px;height:220px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(16,185,129,0.28) 0%,transparent 70%);
+  pointer-events:none;
+}
+.gz-banner-content{position:relative;z-index:1;flex:1;min-width:250px}
+.gz-pill-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 14px;
+  border-radius:999px;
+  background:rgba(255,255,255,0.16);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.28);
+  font-family:var(--font-code);
+  font-size:.72rem;
+  font-weight:800;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  color:#fff;
+  margin-bottom:14px;
+}
+.gz-pill-badge svg{width:14px;height:14px;fill:currentColor}
+.gz-banner-content h3{
+  font-family:var(--font-head);
+  font-size:1.75rem;
+  font-weight:900;
+  letter-spacing:-0.03em;
+  color:#fff;
+  margin:0 0 8px;
+  line-height:1.2;
+}
+.gz-banner-content p{
+  margin:0;
+  font-size:.92rem;
+  color:rgba(255,255,255,0.88);
+  line-height:1.55;
+  max-width:520px;
+}
+.gz-history-btn{
+  position:relative;
+  z-index:1;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:14px 22px;
+  border-radius:18px;
+  background:#fff;
+  color:#1E1B4B;
+  font-family:var(--font-head);
+  font-size:.88rem;
+  font-weight:800;
+  text-decoration:none;
+  box-shadow:0 10px 25px -5px rgba(15,23,42,0.22);
+}
+.gz-history-btn svg{width:18px;height:18px;fill:currentColor;color:#4F46E5}
+
+/* Section Heading */
+.gz-sec-bar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin:32px 0 16px;
+}
+.gz-sec-icon{
+  width:30px;height:30px;
+  border-radius:10px;
+  background:rgba(79,70,229,0.12);
+  color:var(--gz-indigo);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.gz-sec-icon svg{width:16px;height:16px;fill:currentColor}
+.gz-sec-title{
+  font-family:var(--font-head);
+  font-size:1.05rem;
+  font-weight:800;
+  letter-spacing:-0.015em;
+  color:var(--head-color);
+  margin:0;
+}
+
+/* Mode Selector Cards (2-Col Bento) */
+.gz-mode-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:20px;
+}
+
+.gz-mode-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  border-radius:28px;
+  padding:26px;
+  background:var(--gz-card-bg);
+  border:1.5px solid var(--gz-border);
+  box-shadow:var(--gz-shadow);
+  overflow:hidden;
+}
+.gz-mode-card.is-flagship{
+  border-color:rgba(79,70,229,0.35);
+  background:linear-gradient(180deg,rgba(79,70,229,0.06) 0%,var(--gz-card-bg) 42%);
+}
+.gz-mode-card.is-sprint{
+  border-color:rgba(14,165,233,0.35);
+  background:linear-gradient(180deg,rgba(14,165,233,0.06) 0%,var(--gz-card-bg) 42%);
+}
+
+.gz-card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-bottom:20px;
+}
+.gz-app-icon{
+  width:52px;height:52px;
+  border-radius:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  flex-shrink:0;
+}
+.gz-app-icon.indigo{
+  background:linear-gradient(135deg,#4F46E5 0%,#7C3AED 100%);
+  box-shadow:0 10px 20px -5px rgba(79,70,229,0.45);
+}
+.gz-app-icon.cyan{
+  background:linear-gradient(135deg,#0284C7 0%,#0EA5E9 100%);
+  box-shadow:0 10px 20px -5px rgba(14,165,233,0.45);
+}
+.gz-app-icon svg{width:26px;height:26px;fill:currentColor}
+
+.gz-chip-stack{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+}
+.gz-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:6px 12px;
+  border-radius:999px;
+  font-family:var(--font-code);
+  font-size:.74rem;
+  font-weight:800;
+  background:var(--gz-soft-bg);
+  border:1px solid var(--gz-border);
+  color:var(--head-color);
+}
+.gz-chip svg{width:14px;height:14px;fill:currentColor;color:var(--gz-indigo)}
+.gz-chip.is-cyan svg{color:var(--gz-sky)}
+
+.gz-mode-tag{
+  font-family:var(--font-code);
+  font-size:.72rem;
+  font-weight:800;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  color:var(--gz-indigo);
+  margin-bottom:6px;
+}
+.is-sprint .gz-mode-tag{color:var(--gz-sky)}
+
+.gz-mode-title{
+  font-family:var(--font-head);
+  font-size:1.35rem;
+  font-weight:900;
+  letter-spacing:-0.02em;
+  color:var(--head-color);
+  margin:0 0 6px;
+  line-height:1.25;
+}
+.gz-mode-desc{
+  font-size:.86rem;
+  color:var(--body-altColor);
+  margin:0 0 20px;
+  line-height:1.5;
+}
+
+/* Visual Stat Pills for Subtests */
+.gz-stat-trio{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+  margin-bottom:22px;
+}
+.gz-stat-box{
+  padding:14px 10px;
+  border-radius:18px;
+  background:var(--gz-soft-bg);
+  border:1px solid var(--gz-border);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:4px;
+}
+.gz-stat-code{
+  font-family:var(--font-head);
+  font-size:.95rem;
+  font-weight:900;
+  color:var(--head-color);
+}
+.gz-stat-soal{
+  font-size:.75rem;
+  font-weight:700;
+  color:var(--body-altColor);
+}
+.gz-stat-pg{
+  margin-top:4px;
+  font-family:var(--font-code);
+  font-size:.7rem;
+  font-weight:800;
+  padding:3px 9px;
+  border-radius:999px;
+  background:var(--gz-card-bg);
+  border:1px solid var(--gz-border);
+  color:var(--gz-indigo);
+}
+.is-sprint .gz-stat-pg{color:var(--gz-sky)}
+
+/* Focus Practice 3-Column Bento Grid */
+.gz-focus-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:18px;
+}
+
+.gz-focus-card{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  border-radius:26px;
+  padding:24px;
+  background:var(--gz-card-bg);
+  border:1.5px solid var(--gz-border);
+  box-shadow:0 12px 28px -12px rgba(15,23,42,0.08);
+}
+.gz-focus-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:16px;
+}
+.gz-sub-avatar{
+  width:42px;height:42px;
+  border-radius:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:var(--font-head);
+  font-size:.82rem;
+  font-weight:900;
+  color:#fff;
+}
+.gz-sub-avatar.twk{background:linear-gradient(135deg,#F43F5E,#FB7185)}
+.gz-sub-avatar.tiu{background:linear-gradient(135deg,#4F46E5,#38BDF8)}
+.gz-sub-avatar.tkp{background:linear-gradient(135deg,#10B981,#34D399)}
+
+.gz-unlimited-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:5px 11px;
+  border-radius:999px;
+  background:var(--gz-mint-soft);
+  color:var(--gz-mint);
+  font-family:var(--font-code);
+  font-size:.7rem;
+  font-weight:800;
+}
+.gz-unlimited-pill svg{width:13px;height:13px;fill:currentColor}
+
+.gz-focus-title{
+  font-family:var(--font-head);
+  font-size:1.1rem;
+  font-weight:800;
+  color:var(--head-color);
+  margin:0 0 6px;
+  line-height:1.35;
+}
+.gz-focus-sub{
+  font-size:.82rem;
+  color:var(--body-altColor);
+  margin:0 0 18px;
+  line-height:1.45;
+}
+
+.gz-picker-label{
+  display:block;
+  font-family:var(--font-code);
+  font-size:.72rem;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  color:var(--body-altColor);
+  margin-bottom:8px;
+}
+.gz-pill-bar{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:6px;
+  padding:5px;
+  border-radius:16px;
+  background:var(--gz-soft-bg);
+  border:1px solid var(--gz-border);
+  margin-bottom:18px;
+}
+.oj-count-btn{
+  padding:8px 4px;
+  border-radius:12px;
+  border:none;
+  background:transparent;
+  color:var(--body-altColor);
+  font-family:var(--font-code);
+  font-size:.78rem;
+  font-weight:800;
+  cursor:pointer;
+}
+.oj-count-btn.active{
+  background:var(--gz-card-bg);
+  color:var(--gz-indigo);
+  box-shadow:0 4px 10px -2px rgba(15,23,42,0.1);
+}
+
+/* Vibrant CTA Buttons (Zero Hover) */
+.oj-btn{
+  box-sizing:border-box;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  padding:14px 22px;
+  border-radius:16px;
+  font-family:var(--font-head);
+  font-weight:800;
+  font-size:.9rem;
+  cursor:pointer;
+  border:none;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.oj-btn-full{width:100%}
+.oj-btn svg{width:18px;height:18px;fill:currentColor}
+.oj-btn-primary{
+  background:linear-gradient(135deg,#4F46E5 0%,#7C3AED 100%);
+  color:#fff;
+  box-shadow:0 10px 22px -6px rgba(79,70,229,0.45);
+}
+.oj-btn-cyan{
+  background:linear-gradient(135deg,#0284C7 0%,#0EA5E9 100%);
+  color:#fff;
+  box-shadow:0 10px 22px -6px rgba(14,165,233,0.45);
+}
+.oj-btn-soft{
+  background:var(--gz-soft-bg);
+  border:1.5px solid var(--gz-border);
+  color:var(--head-color);
+}
+.oj-btn-outline{
+  background:var(--gz-card-bg);
+  border:1.5px solid var(--gz-border);
+  color:var(--head-color);
+}
+.oj-btn-success{
+  background:linear-gradient(135deg,#059669 0%,#10B981 100%);
+  color:#fff;
+  box-shadow:0 10px 22px -6px rgba(16,185,129,0.45);
+}
+
+/* =========================================================
+   EXAM ARENA (MODERN DIGITAL)
+   ========================================================= */
+.qz-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 22px;
+  border-radius:22px;
+  background:var(--gz-soft-bg);
+  border:1px solid var(--gz-border);
+  margin-bottom:14px;
+  gap:14px;
+  flex-wrap:wrap;
+}
+.qz-title{
+  font-family:var(--font-head);
+  font-size:1.15rem;
+  font-weight:900;
+  color:var(--head-color);
+  margin:0;
+}
+.qz-comp-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  margin-top:6px;
+  padding:5px 12px;
+  border-radius:999px;
+  background:rgba(79,70,229,0.12);
+  font-size:.76rem;
+  font-weight:800;
+  color:var(--gz-indigo);
+}
+.qz-timer-wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.qz-timer{
+  font-family:var(--font-code);
+  font-weight:800;
+  font-size:.9rem;
+  color:var(--gz-amber);
+  background:var(--gz-amber-soft);
+  border:1px solid rgba(245,158,11,0.28);
+  padding:8px 14px;
+  border-radius:14px;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.qz-timer.unlimited{
+  color:var(--gz-mint);
+  background:var(--gz-mint-soft);
+  border-color:rgba(16,185,129,0.28);
+  font-size:.82rem;
+}
+.qz-timer svg{width:16px;height:16px;fill:currentColor}
+.qz-counter{
+  font-family:var(--font-code);
+  font-weight:800;
+  color:#fff;
+  background:linear-gradient(135deg,#4F46E5,#7C3AED);
+  padding:8px 14px;
+  border-radius:14px;
+  font-size:.82rem;
+}
+
+.qz-progress-track{
+  width:100%;
+  height:7px;
+  background:var(--gz-soft-bg);
+  border-radius:999px;
+  overflow:hidden;
+  margin-bottom:20px;
+}
+.qz-progress-fill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,#4F46E5,#0EA5E9,#10B981);
+  border-radius:999px;
+}
+
+.qz-grid-container{
+  margin-bottom:22px;
+  padding:16px 18px;
+  background:var(--gz-soft-bg);
+  border:1px solid var(--gz-border);
+  border-radius:22px;
+}
+.qz-grid-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.qz-grid-legend{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  font-size:.74rem;
+  color:var(--body-altColor);
+  font-weight:700;
+}
+.qz-grid-legend span{display:inline-flex;align-items:center;gap:6px}
+.qz-grid-legend i{width:11px;height:11px;border-radius:4px;display:inline-block;border:1px solid var(--gz-border)}
+.qz-num-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  max-height:146px;
+  overflow-y:auto;
+  padding-right:4px;
+}
+.qz-num-btn{
+  box-sizing:border-box;
+  width:44px;
+  height:36px;
+  padding:0 4px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:11px;
+  font-family:var(--font-code);
+  font-size:.78rem;
+  font-weight:800;
+  line-height:1;
+  white-space:nowrap;
+  flex-shrink:0;
+  border:1px solid var(--gz-border);
+  background:var(--gz-card-bg);
+  color:var(--head-color);
+  cursor:pointer;
+}
+.qz-num-btn.answered{background:var(--gz-mint-soft);color:var(--gz-mint);border-color:rgba(16,185,129,0.45)}
+.qz-num-btn.doubtful{background:var(--gz-amber-soft);color:var(--gz-amber);border-color:rgba(245,158,11,0.45)}
+.qz-num-btn.current{
+  background:var(--gz-indigo)!important;
+  color:#fff!important;
+  border-color:var(--gz-indigo)!important;
+}
+
+.qz-question{
+  font-size:1.06rem;
+  line-height:1.8;
+  margin-bottom:22px;
+  color:var(--head-color);
+}
+
+.oj-table-wrap{width:100%;overflow-x:auto;margin:14px 0;border:1px solid var(--gz-border);border-radius:16px}
+.oj-table{width:100%;border-collapse:collapse;font-size:.92rem;text-align:left}
+.oj-table th,.oj-table td{padding:11px 15px;border-bottom:1px solid var(--gz-border);border-right:1px solid var(--gz-border)}
+.oj-table th:last-child,.oj-table td:last-child{border-right:none}
+.oj-table tr:last-child td{border-bottom:none}
+.oj-table th{background:var(--gz-soft-bg);font-family:var(--font-head);font-weight:800;color:var(--head-color)}
+.qz-svg-wrap{display:flex;justify-content:center;align-items:center;margin:14px 0;padding:12px;background:var(--gz-soft-bg);border:1px solid var(--gz-border);border-radius:16px;overflow-x:auto}
+.qz-svg-wrap svg{max-width:100%;height:auto;display:block}
+.qz-img-wrap{display:flex;justify-content:center;align-items:center;margin:14px 0}
+.qz-img-wrap img{max-width:100%;height:auto;border-radius:14px;border:1px solid var(--gz-border)}
+
+.qz-options{display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
+.qz-opt-label{
+  display:flex;
+  align-items:center;
+  padding:15px 18px;
+  border:1.5px solid var(--gz-border);
+  border-radius:18px;
+  cursor:pointer;
+  background:var(--gz-card-bg);
+}
+.qz-opt-label input{display:none}
+.opt-letter{
+  width:36px;
+  height:36px;
+  border-radius:12px;
+  background:var(--gz-soft-bg);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:900;
+  font-family:var(--font-code);
+  margin-right:15px;
+  color:var(--body-altColor);
+  border:1px solid var(--gz-border);
+  flex-shrink:0;
+  font-size:.85rem;
+}
+.opt-text{font-size:.98rem;line-height:1.55;color:var(--body-color);width:100%;overflow-x:auto}
+.qz-opt-label.selected{
+  border-color:var(--gz-indigo);
+  background:rgba(79,70,229,0.08);
+}
+.qz-opt-label.selected .opt-letter{
+  background:var(--gz-indigo);
+  color:#fff;
+  border-color:var(--gz-indigo);
+}
+.qz-opt-label.selected .opt-text{
+  color:var(--head-color);
+  font-weight:700;
+}
+
+.qz-tools{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:22px;
+  background:var(--gz-soft-bg);
+  padding:12px 16px;
+  border-radius:16px;
+  border:1px solid var(--gz-border);
+  flex-wrap:wrap;
+  gap:10px;
+}
+.qz-doubt-label{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-weight:800;
+  color:var(--gz-amber);
+  cursor:pointer;
+  user-select:none;
+  font-size:.86rem;
+}
+.qz-doubt-label input{accent-color:var(--gz-amber);width:17px;height:17px;cursor:pointer}
+
+.qz-nav{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  border-top:1px solid var(--gz-border);
+  padding-top:20px;
+  flex-wrap:wrap;
+}
+.qz-nav>div{display:flex;gap:10px;flex-wrap:wrap}
+@media screen and (max-width:480px){.qz-nav{flex-direction:column}.qz-nav>button,.qz-nav>div,.qz-nav>div>button{width:100%}}
+
+/* Result Page */
+.qz-result-hero{
+  border-radius:28px;
+  padding:36px 26px;
+  text-align:center;
+  color:#fff;
+  background:linear-gradient(135deg,#312E81 0%,#4F46E5 55%,#0EA5E9 100%);
+  margin-bottom:26px;
+  box-shadow:0 20px 42px -12px rgba(79,70,229,0.38);
+}
+.qz-result-hero.is-pass{
+  background:linear-gradient(135deg,#064E3B 0%,#059669 55%,#10B981 100%);
+  box-shadow:0 20px 42px -12px rgba(5,150,105,0.38);
+}
+.qz-result-hero.is-fail{
+  background:linear-gradient(135deg,#881337 0%,#E11D48 55%,#F43F5E 100%);
+  box-shadow:0 20px 42px -12px rgba(225,29,72,0.38);
+}
+.qz-result-lbl{font-size:.95rem;font-weight:800;opacity:.92;margin-bottom:8px}
+.qz-score-big{
+  font-size:4.4rem;
+  font-family:var(--font-head);
+  font-weight:900;
+  letter-spacing:-0.03em;
+  color:#fff;
+  line-height:1;
+  margin-bottom:8px;
+}
+.qz-score-sub{font-size:.9rem;font-weight:700;opacity:.88}
+.qz-status-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:7px 18px;
+  border-radius:999px;
+  font-weight:800;
+  font-size:.76rem;
+  margin-top:18px;
+  text-transform:uppercase;
+  letter-spacing:.05em;
+  background:rgba(255,255,255,0.2);
+  color:#fff;
+  border:1px solid rgba(255,255,255,0.38);
+}
+
+.qz-comp-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-bottom:26px;
+}
+.qz-comp-grid.is-single{grid-template-columns:1fr}
+@media screen and (max-width:720px){.qz-comp-grid{grid-template-columns:1fr}}
+
+.qz-comp-card{
+  border-radius:22px;
+  padding:20px;
+  background:var(--gz-card-bg);
+  border:1.5px solid var(--gz-border);
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.qz-comp-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.qz-comp-name{font-family:var(--font-head);font-weight:900;font-size:.95rem;color:var(--head-color)}
+.qz-comp-badge{font-size:.68rem;font-weight:800;padding:4px 10px;border-radius:999px;text-transform:uppercase;white-space:nowrap}
+.qz-comp-badge.pass{background:var(--gz-mint-soft);color:var(--gz-mint)}
+.qz-comp-badge.fail{background:var(--gz-rose-soft);color:var(--gz-rose)}
+.qz-comp-badge.focus{background:rgba(79,70,229,0.12);color:var(--gz-indigo)}
+
+.qz-comp-metrics{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.qz-comp-pts{font-family:var(--font-head);font-size:1.65rem;font-weight:900;color:var(--head-color);line-height:1}
+.qz-comp-pts small{font-size:.82rem;font-weight:700;color:var(--body-altColor)}
+.qz-comp-pg{font-family:var(--font-code);font-size:.74rem;font-weight:700;color:var(--body-altColor)}
+
+.qz-bar-track{height:7px;background:var(--gz-soft-bg);border-radius:999px;overflow:hidden}
+.qz-bar-fill{height:100%;border-radius:999px}
+
+/* Review */
+.qz-review-item{
+  border:1.5px solid var(--gz-border);
+  border-radius:22px;
+  padding:22px;
+  margin-bottom:16px;
+  background:var(--gz-card-bg);
+}
+.qz-review-meta{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--body-altColor);margin-bottom:14px;flex-wrap:wrap}
+.qz-review-num{
+  font-family:var(--font-code);
+  font-weight:800;
+  padding:4px 10px;
+  border-radius:9px;
+  background:var(--gz-soft-bg);
+  border:1px solid var(--gz-border);
+  color:var(--head-color);
+}
+.qz-ans-box{padding:12px 15px;border-radius:14px;margin-top:10px;font-size:.93rem;line-height:1.5;display:flex;align-items:flex-start;gap:10px}
+.qz-ans-box svg{width:17px;height:17px;fill:currentColor;flex-shrink:0;margin-top:2px}
+.qz-ans-correct{background:var(--gz-mint-soft);color:var(--gz-mint);border:1px solid rgba(16,185,129,0.3)}
+.qz-ans-wrong{background:var(--gz-rose-soft);color:var(--gz-rose);border:1px solid rgba(244,63,94,0.3)}
+.qz-explanation{margin-top:16px;padding:16px;background:var(--gz-soft-bg);border-radius:16px;border-left:4px solid var(--gz-indigo);line-height:1.65;font-size:.92rem}
+.ans-lbl-correct{color:var(--gz-mint);font-weight:800}
+.ans-lbl-wrong{color:var(--gz-rose);font-weight:800}
+
+/* Modal */
+.qz-modal-overlay{
+  position:fixed;
+  top:0;left:0;right:0;bottom:0;
+  background:rgba(15,23,42,0.75);
+  z-index:9999;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+}
+.qz-modal-box{
+  background:var(--gz-card-bg);
+  border-radius:26px;
+  padding:28px;
+  width:100%;
+  max-width:420px;
+  text-align:center;
+  border:1px solid var(--gz-border);
+}
+.qz-modal-title{font-family:var(--font-head);font-size:1.25rem;font-weight:900;color:var(--head-color);margin-bottom:10px}
+.qz-modal-desc{font-size:.9rem;color:var(--body-color);line-height:1.6;margin-bottom:22px}
+.qz-modal-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.qz-modal-actions .oj-btn{flex:1 1 100%}
+@media screen and (min-width:480px){.qz-modal-actions .oj-btn{flex:1}}
+
+/* Dark Mode Text */
+.darkMode .gz-sec-title,.darkMode .gz-chip,.darkMode .gz-mode-title,.darkMode .gz-stat-code,.darkMode .gz-focus-title,.darkMode .oj-btn-soft,.darkMode .oj-btn-outline,.darkMode .qz-title,.darkMode .qz-question,.darkMode .qz-modal-title,.darkMode .oj-table th,.darkMode .qz-comp-name,.darkMode .qz-comp-pts,.darkMode .qz-opt-label.selected .opt-text,.darkMode .qz-review-num{color:var(--dark-text)}
+.darkMode .opt-text,.darkMode .qz-modal-desc,.darkMode .qz-explanation,.darkMode .oj-table td{color:var(--dark-textAlt)}
+.darkMode .opt-letter{color:var(--dark-text)}
+.darkMode .qz-ans-box{color:var(--dark-text)}
+@media screen and (max-width:480px){.qz-header{flex-direction:column;align-items:flex-start}.qz-timer-wrap{width:100%;justify-content:space-between}.qz-question{font-size:.97rem;line-height:1.68}.opt-text{font-size:.91rem}.qz-title{font-size:1.1rem}}
+/*]]>*/
+</style>
+
+<div class="qz-wrap" id="qz-app">
+  <div class="qz-view active" id="qz-loading" style="padding: 64px 20px; text-align: center;">
+    <div style="animation: spin 0.9s linear infinite; border-radius: 50%; border: 4px solid var(--gz-border); border-top-color: var(--gz-indigo); height: 40px; margin: 0 auto 16px; width: 40px;"></div>
+    <span style="color: var(--body-altColor); font-size: .92rem; font-weight: 700;">Mempersiapkan modul dan mengunduh data soal CPNS...</span>
+    <style>@keyframes spin { 100% { transform: rotate(360deg); } }</style>
+  </div>
+
+  <div class="qz-view" id="qz-dashboard">
+    <div class="gz-banner">
+      <div class="gz-banner-blob-1"></div>
+      <div class="gz-banner-blob-2"></div>
+      <div class="gz-banner-content">
+        <h3>CAT SKD CPNS 2026</h3>
+      </div>
+      <a class="gz-history-btn" href="https://brojamz.blogspot.com/p/riwayat.html?cat=CPNS">
+        <svg viewBox="0 0 24 24"><path d="M13.5,8H12V13L16.28,15.54L17,14.33L13.5,12.25V8M13,3A9,9 0 0,0 4,12H1L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3"/></svg>
+        <span>Riwayat Skor</span>
+      </a>
+    </div>
+    <div id="qz-cat-container"></div>
+  </div>
+
+  <div class="qz-view" id="qz-arena">
+    <div class="qz-header">
+      <div>
+        <h3 class="qz-title" id="qz-cat-title">Simulasi CPNS</h3>
+        <div class="qz-comp-pill" id="qz-comp-title">Komponen: -</div>
+      </div>
+      <div class="qz-timer-wrap">
+        <div class="qz-timer" id="qz-timer" title="Sisa Waktu">
+          <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z"></path></svg>
+          <span id="qz-timer-text">100:00</span>
+        </div>
+        <div class="qz-counter">Soal <span id="qz-current-num">1</span> / <span id="qz-total-num">110</span></div>
+      </div>
+    </div>
+
+    <div class="qz-progress-track">
+      <div class="qz-progress-fill" id="qz-progress-fill"></div>
+    </div>
+
+    <div class="qz-grid-container">
+      <div class="qz-grid-head">
+        <span style="color: var(--head-color); font-size: 0.85rem; font-weight: 800;">Navigasi Nomor Soal</span>
+        <div class="qz-grid-legend">
+          <span><i style="background:var(--gz-mint-soft); border-color:var(--gz-mint);"></i>Dijawab</span>
+          <span><i style="background:var(--gz-amber-soft); border-color:var(--gz-amber);"></i>Ragu</span>
+          <span><i style="background:var(--gz-indigo); border-color:var(--gz-indigo);"></i>Aktif</span>
+        </div>
+      </div>
+      <div class="qz-num-grid" id="qz-num-grid"></div>
+    </div>
+
+    <div class="qz-question" id="qz-question-text">Memuat pertanyaan...</div>
+    <div class="qz-options" id="qz-options-container"></div>
+
+    <div class="qz-tools">
+      <label class="qz-doubt-label">
+        <input id="qz-doubt-cb" onclick="toggleDoubtful()" type="checkbox" /> Tandai Ragu-ragu
+      </label>
+      <button class="oj-btn oj-btn-outline" onclick="clearAnswer()" style="font-size: 0.8rem; padding: 8px 14px; border-radius: 12px;">Hapus Pilihan</button>
+    </div>
+
+    <div class="qz-nav">
+      <button class="oj-btn oj-btn-outline" id="btn-prev" onclick="prevQuestion()">Sebelumnya</button>
+      <div>
+        <button class="oj-btn oj-btn-primary" id="btn-next" onclick="nextQuestion()">Selanjutnya</button>
+        <button class="oj-btn oj-btn-success" id="btn-finish" onclick="finishQuiz()" style="display: none;">Kumpulkan</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="qz-view" id="qz-result">
+    <div class="qz-result-hero" id="qz-result-hero">
+      <div class="qz-result-lbl" id="qz-result-label">Skor Akhir Kamu</div>
+      <div class="qz-score-big" id="qz-final-score">0</div>
+      <div class="qz-score-sub" id="qz-final-text">Dari maksimal 550</div>
+      <div id="qz-final-status-wrap"></div>
+    </div>
+
+    <div id="qz-breakdown"></div>
+
+    <div style="display:flex; gap:12px; justify-content:center; margin-bottom:36px; flex-wrap:wrap;">
+      <button class="oj-btn oj-btn-outline" onclick="showDashboard()">Kembali ke Menu</button>
+      <a class="oj-btn oj-btn-primary" href="https://brojamz.blogspot.com/p/riwayat.html?cat=CPNS">Lihat Riwayat Kelulusan</a>
+    </div>
+
+    <h3 style="border-bottom: 1.5px solid var(--gz-border); color: var(--head-color); font-family: var(--font-head); font-size: 1.25rem; font-weight: 900; margin-bottom: 20px; padding-bottom: 12px;" id="qz-review-heading">Kunci Jawaban &amp; Pembahasan</h3>
+    <div id="qz-review-container"></div>
+
+    <div style="margin-top: 36px; text-align: center;">
+      <button class="oj-btn oj-btn-primary" onclick="window.scrollTo(0,0); showDashboard()">Tutup Pembahasan</button>
+    </div>
+  </div>
+</div>
+
+<div class="qz-modal-overlay" id="qz-modal">
+  <div class="qz-modal-box">
+    <div class="qz-modal-title">Konfirmasi Kumpul</div>
+    <div class="qz-modal-desc">Apakah kamu yakin ingin mengakhiri simulasi ini? Soal yang tidak diisi akan bernilai 0.</div>
+    <div class="qz-modal-actions">
+      <button class="oj-btn oj-btn-outline" onclick="closeModal('qz-modal')">Batal</button>
+      <button class="oj-btn oj-btn-primary" onclick="finishQuiz(true)">Yakin, Kumpulkan</button>
+    </div>
+  </div>
+</div>
+
+<div class="qz-modal-overlay" id="qz-session-modal">
+  <div class="qz-modal-box">
+    <div class="qz-modal-title">Sesi Tertunda</div>
+    <div class="qz-modal-desc">Sistem mendeteksi kamu memiliki sesi simulasi ujian yang belum selesai. Apakah kamu ingin melanjutkannya?</div>
+    <div style="display:flex; flex-direction:column; gap:10px;">
+      <button class="oj-btn oj-btn-primary" id="btn-resume-session">Lanjutkan Ujian Sebelumnya</button>
+      <button class="oj-btn oj-btn-outline" id="btn-restart-session">Hapus dan Mulai dari Awal</button>
+      <button class="oj-btn oj-btn-outline" onclick="closeModal('qz-session-modal')" style="border: none;">Batal</button>
+    </div>
+  </div>
+</div>
+
+<div class="qz-modal-overlay" id="qz-alert-modal">
+  <div class="qz-modal-box">
+    <div class="qz-modal-title" id="qz-alert-title">Perhatian</div>
+    <div class="qz-modal-desc" id="qz-alert-desc">Pesan di sini</div>
+    <div class="qz-modal-actions">
+      <button class="oj-btn oj-btn-primary" onclick="closeModal('qz-alert-modal')" style="width: 100%;">Tutup</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/*<![CDATA[*/
+const COMPONENT_URLS = {
+  "TES_WAWASAN_KEBANGSAAN": "https://raw.githubusercontent.com/xiaojam/blogger/main/Assets/js/cpns/twk.json",
+  "TES_INTELEJENSIA_UMUM": "https://raw.githubusercontent.com/xiaojam/blogger/main/Assets/js/cpns/tiu.json",
+  "TES_KARAKTERISTIK_PRIBADI": "https://raw.githubusercontent.com/xiaojam/blogger/main/Assets/js/cpns/tkp.json"
+};
+
+const SHORT_COMP_NAMES = {
+  "TES_WAWASAN_KEBANGSAAN": "TWK",
+  "TES_INTELEJENSIA_UMUM": "TIU",
+  "TES_KARAKTERISTIK_PRIBADI": "TKP"
+};
+
+const CPNS_PACKAGES = [
+  {
+    id: "cpns_full",
+    title: "Simulasi CAT Full SKD",
+    kicker: "",
+    desc: "",
+    totalLabel: "110 Soal",
+    durationMinutes: 100,
+    timed: true,
+    isFocus: false,
+    featured: true,
+    reviewOnlyWrong: false,
+    components: {
+      "TES_WAWASAN_KEBANGSAAN": { count: 30, pg: 65, maxScore: 150, weighted: false },
+      "TES_INTELEJENSIA_UMUM": { count: 35, pg: 80, maxScore: 175, weighted: false },
+      "TES_KARAKTERISTIK_PRIBADI": { count: 45, pg: 166, maxScore: 225, weighted: true }
+    }
+  },
+  {
+    id: "cpns_mini",
+    title: "Simulasi CAT Mini SKD",
+    kicker: "",
+    desc: "",
+    totalLabel: "55 Soal",
+    durationMinutes: 50,
+    timed: true,
+    isFocus: false,
+    featured: false,
+    reviewOnlyWrong: false,
+    components: {
+      "TES_WAWASAN_KEBANGSAAN": { count: 15, pg: 33, maxScore: 75, weighted: false },
+      "TES_INTELEJENSIA_UMUM": { count: 18, pg: 40, maxScore: 90, weighted: false },
+      "TES_KARAKTERISTIK_PRIBADI": { count: 22, pg: 83, maxScore: 110, weighted: true }
+    }
+  },
+  {
+    id: "cpns_focus_twk",
+    title: "Tes Wawasan Kebangsaan",
+    shortCode: "TWK",
+    avatarClass: "twk",
+    desc: "",
+    durationMinutes: 0,
+    timed: false,
+    isFocus: true,
+    reviewOnlyWrong: true,
+    components: {
+      "TES_WAWASAN_KEBANGSAAN": { count: 100, pg: null, maxScore: null, weighted: false }
+    }
+  },
+  {
+    id: "cpns_focus_tiu",
+    title: "Tes Intelegensia Umum",
+    shortCode: "TIU",
+    avatarClass: "tiu",
+    desc: "",
+    durationMinutes: 0,
+    timed: false,
+    isFocus: true,
+    reviewOnlyWrong: true,
+    components: {
+      "TES_INTELEJENSIA_UMUM": { count: 100, pg: null, maxScore: null, weighted: false }
+    }
+  },
+  {
+    id: "cpns_focus_tkp",
+    title: "Tes Karakteristik Pribadi",
+    shortCode: "TKP",
+    avatarClass: "tkp",
+    desc: "",
+    durationMinutes: 0,
+    timed: false,
+    isFocus: true,
+    reviewOnlyWrong: true,
+    components: {
+      "TES_KARAKTERISTIK_PRIBADI": { count: 100, pg: null, maxScore: null, weighted: true }
+    }
+  }
+];
+
+const FOCUS_OPTIONS = [50, 100, 200, 400];
+const ALPHABET = ['A', 'B', 'C', 'D', 'E', 'F'];
+const SVG_CLOCK = '<svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z"/></svg>';
+const SVG_TROPHY = '<svg viewBox="0 0 24 24"><path d="M18,2C17.1,2 16,3 16,4H8C8,3 6.9,2 6,2H2V11C2,12 3,13 4,13H6.2C6.6,15 7.9,16.7 11,17V19.1C8.8,19.3 8,20.4 8,21.7V22H16V21.7C16,20.4 15.2,19.3 13,19.1V17C16.1,16.7 17.4,15 17.8,13H20C21,13 22,12 22,11V2H18M6,11H4V4H6V11M20,11H18V4H20V11Z"/></svg>';
+const SVG_BOLT = '<svg viewBox="0 0 24 24"><path d="M7,2V13H10V22L17,10H13L17,2H7Z"/></svg>';
+const SVG_PLAY = '<svg viewBox="0 0 24 24"><path d="M8,5.14V19.14L19,12.14L8,5.14Z"/></svg>';
+const SVG_TARGET = '<svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8M12,10A2,2 0 0,0 10,12A2,2 0 0,0 12,14A2,2 0 0,0 14,12A2,2 0 0,0 12,10Z"/></svg>';
+const SVG_INFINITY = '<svg viewBox="0 0 24 24"><path d="M18.6,6.62C17.16,6.62 15.8,7.18 14.83,8.15L7.8,14.39C7.16,15.03 6.31,15.38 5.4,15.38C3.53,15.38 2,13.87 2,12C2,10.13 3.53,8.62 5.4,8.62C6.31,8.62 7.16,8.97 7.84,9.65L8.97,10.65L10.5,9.31L9.22,8.2C8.2,7.18 6.84,6.62 5.4,6.62C2.42,6.62 0,9.04 0,12C0,14.96 2.42,17.38 5.4,17.38C6.84,17.38 8.2,16.82 9.17,15.85L16.2,9.61C16.84,8.97 17.69,8.62 18.6,8.62C20.47,8.62 22,10.13 22,12C22,13.87 20.47,15.38 18.6,15.38C17.7,15.38 16.84,15.03 16.16,14.35L15,13.34L13.5,14.68L14.78,15.8C15.8,16.81 17.15,17.37 18.6,17.37C21.58,17.37 24,14.96 24,12C24,9 21.58,6.62 18.6,6.62Z"/></svg>';
+const SVG_CHECK = '<svg viewBox="0 0 24 24"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>';
+const SVG_CROSS = '<svg viewBox="0 0 24 24"><path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/></svg>';
+
+let databaseSoal = {};
+let currentQuizData = [];
+let currentPackageId = "";
+let selectedFocusCounts = {
+  "cpns_focus_twk": 100,
+  "cpns_focus_tiu": 100,
+  "cpns_focus_tkp": 100
+};
+let currentIndex = 0;
+let isQuizActive = false;
+let isFullscreenEntered = false;
+let userAnswers = {};
+let userDoubtful = {};
+let timerInterval = null;
+let timeRemaining = 0;
+let endTime = 0;
+let userHistory = JSON.parse(localStorage.getItem('ojam_quiz_history')) || {};
+
+document.addEventListener("DOMContentLoaded", () => initMathJaxAndData());
+
+function lockEscapeKey() {
+  if (isQuizActive && navigator.keyboard && navigator.keyboard.lock) {
+    navigator.keyboard.lock(['Escape']).catch(() => {});
+  }
+}
+
+function lockBrowserHistory() {
+  try {
+    history.pushState({ examLock: true }, "", location.href);
+  } catch (e) {}
+}
+
+function handleExamViolation(reason) {
+  if (!isQuizActive) return;
+  finishQuiz(true, false, reason || "Sistem mendeteksi Anda keluar dari mode layar penuh atau berpindah tab/aplikasi. Jawaban terakhir otomatis dikumpulkan.");
+}
+
+window.addEventListener("popstate", () => {
+  if (isQuizActive) {
+    lockBrowserHistory();
+    handleExamViolation("Sistem mendeteksi percobaan navigasi keluar halaman. Ujian otomatis dikumpulkan.");
+  }
+});
+
+function enterFullScreen() {
+  isFullscreenEntered = false;
+  document.body.classList.add('qz-fullscreen-lock');
+  lockBrowserHistory();
+  let e = document.documentElement;
+  let req = e.requestFullscreen || e.webkitRequestFullscreen || e.msRequestFullscreen;
+  if (req) {
+    Promise.resolve(req.call(e)).then(() => {
+      isFullscreenEntered = true;
+      lockEscapeKey();
+    }).catch(() => {});
+  }
+}
+
+function exitFullScreen() {
+  isFullscreenEntered = false;
+  document.body.classList.remove('qz-fullscreen-lock');
+  if (navigator.keyboard && navigator.keyboard.unlock) {
+    try { navigator.keyboard.unlock(); } catch (e) {}
+  }
+  if (!document.fullscreenElement && !document.webkitFullscreenElement) return;
+  if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
+  else if (document.webkitExitFullscreen) document.webkitExitFullscreen().catch(() => {});
+  else if (document.msExitFullscreen) document.msExitFullscreen().catch(() => {});
+}
+
+document.addEventListener("pointerdown", () => {
+  if (!isQuizActive) return;
+  if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+    enterFullScreen();
+  } else {
+    lockEscapeKey();
+  }
+}, true);
+
+document.addEventListener("fullscreenchange", () => {
+  if (document.fullscreenElement) {
+    isFullscreenEntered = true;
+    lockEscapeKey();
+  } else if (isQuizActive && isFullscreenEntered) {
+    handleExamViolation("Anda keluar dari mode layar penuh saat ujian berlangsung. Jawaban otomatis dikumpulkan.");
+  }
+});
+
+document.addEventListener("webkitfullscreenchange", () => {
+  if (document.webkitFullscreenElement) {
+    isFullscreenEntered = true;
+    lockEscapeKey();
+  } else if (isQuizActive && isFullscreenEntered) {
+    handleExamViolation("Anda keluar dari mode layar penuh saat ujian berlangsung. Jawaban otomatis dikumpulkan.");
+  }
+});
+
+window.addEventListener("blur", () => {
+  if (isQuizActive) {
+    handleExamViolation("Sistem mendeteksi Anda berpindah jendela atau aplikasi lain. Jawaban otomatis dikumpulkan.");
+  }
+});
+
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden" && isQuizActive) {
+    handleExamViolation("Sistem mendeteksi Anda berpindah tab atau meminimalkan browser. Jawaban otomatis dikumpulkan.");
+  }
+});
+
+["keydown", "keyup", "keypress"].forEach(evtName => {
+  document.addEventListener(evtName, (e) => {
+    if (!isQuizActive) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    return false;
+  }, true);
+});
+
+window.addEventListener("beforeunload", (e) => {
+  if (isQuizActive) {
+    e.preventDefault();
+    e.returnValue = "";
+  }
+});
+
+document.addEventListener("contextmenu", (e) => {
+  if (isQuizActive) e.preventDefault();
+});
+
+function initMathJaxAndData() {
+  if (!window.MathJax) {
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      }
+    };
+    let s = document.createElement("script");
+    s.id = "MathJax-script";
+    s.async = true;
+    s.src = "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js";
+    document.head.appendChild(s);
+  }
+  showDashboard();
+}
+
+function typesetMath(elId) {
+  if (window.MathJax && window.MathJax.typesetPromise) {
+    const target = document.getElementById(elId);
+    if (target) window.MathJax.typesetPromise([target]).catch(() => {});
+  }
+}
+
+function formatRichContent(rawHtml) {
+  if (!rawHtml) return "";
+  let text = String(rawHtml).replace(/\\n/g, '\n').replace(/\r\n/g, '\n');
+
+  const mdTableRegex = /((?:^|\n)\s*\|[^\n]+\|\s*\n\s*\|[\s\-:|]+\|\s*(?:\n\s*\|[^\n]+\|)+)/g;
+  text = text.replace(mdTableRegex, (match) => {
+    let lines = match.trim().split('\n').map(l => l.trim()).filter(Boolean);
+    if (lines.length < 3) return match;
+
+    let parseCells = (line) => line.replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+    let headers = parseCells(lines[0]);
+    let rows = lines.slice(2).map(parseCells);
+
+    let thead = '<thead><tr>' + headers.map(h => `<th>${h}</th>`).join('') + '</tr></thead>';
+    let tbody = '<tbody>' + rows.map(r => '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>').join('') + '</tbody>';
+    return `<div class="oj-table-wrap"><table class="oj-table">${thead}${tbody}</table></div>`;
+  });
+
+  text = text.replace(/<table([^>]*)>([\s\S]*?)<\/table>/gi, (m, attrs, inner) => {
+    if (attrs.includes('oj-table')) return m;
+    return `<div class="oj-table-wrap"><table class="oj-table"${attrs}>${inner}</table></div>`;
+  });
+
+  // Protect math blocks, SVG diagrams, and HTML tables before converting newlines/markdown
+  const protectedBlocks = [];
+  const protect = (m) => {
+    const idx = protectedBlocks.length;
+    protectedBlocks.push(m);
+    return `\u0000QZ_PROT_${idx}\u0000`;
+  };
+
+  text = text
+    .replace(/<div class="qz-svg-wrap">[\s\S]*?<\/div>/gi, protect)
+    .replace(/<svg[\s\S]*?<\/svg>/gi, (m) => protect(`<div class="qz-svg-wrap">${m}</div>`))
+    .replace(/<div class="oj-table-wrap">[\s\S]*?<\/div>/gi, protect)
+    .replace(/\$\$[\s\S]*?\$\$/g, protect)
+    .replace(/\\\[[\s\S]*?\\\]/g, protect)
+    .replace(/\\\([\s\S]*?\\\)/g, protect)
+    .replace(/(?<!\\)\$[^$\n]+\$/g, protect);
+
+  text = text.replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>');
+  text = text.replace(/\n/g, '<br>');
+  text = text.replace(/(<br>\s*){3,}/g, '<br><br>');
+
+  text = text.replace(/\u0000QZ_PROT_(\d+)\u0000/g, (_, idx) => protectedBlocks[Number(idx)]);
+  return text;
+}
+
+function showView(id) {
+  document.querySelectorAll('.qz-view').forEach(el => el.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function showAlertModal(title, desc) {
+  document.getElementById('qz-alert-title').innerText = title;
+  document.getElementById('qz-alert-desc').innerText = desc;
+  document.getElementById('qz-alert-modal').style.display = 'flex';
+}
+
+function closeModal(id) {
+  document.getElementById(id).style.display = 'none';
+}
+
+function setFocusCount(pkgId, count, btnEl) {
+  selectedFocusCounts[pkgId] = count;
+  const parent = btnEl.parentElement;
+  parent.querySelectorAll('.oj-count-btn').forEach(b => b.classList.remove('active'));
+  btnEl.classList.add('active');
+}
+
+function buildScheduledCardHtml(pkg) {
+  let cardClass = pkg.featured ? "gz-mode-card is-flagship" : "gz-mode-card is-sprint";
+  let iconClass = pkg.featured ? "gz-app-icon indigo" : "gz-app-icon cyan";
+  let chipClass = pkg.featured ? "gz-chip" : "gz-chip is-cyan";
+  let btnClass = pkg.featured ? "oj-btn oj-btn-primary oj-btn-full" : "oj-btn oj-btn-cyan oj-btn-full";
+  let iconSvg = pkg.featured ? SVG_TROPHY : SVG_BOLT;
+
+  let statsHtml = "";
+  for (const [compName, cfg] of Object.entries(pkg.components)) {
+    let shortName = SHORT_COMP_NAMES[compName] || compName;
+    statsHtml += `
+      <div class="gz-stat-box">
+        <span class="gz-stat-code">${shortName}</span>
+        <span class="gz-stat-soal">${cfg.count} Soal</span>
+        <span class="gz-stat-pg">PG ${cfg.pg}</span>
+      </div>`;
+  }
+
+  return `
+    <div class="${cardClass}">
+      <div>
+        <div class="gz-card-top">
+          <div class="${iconClass}">${iconSvg}</div>
+          <div class="gz-chip-stack">
+            <span class="${chipClass}">${SVG_CLOCK}<span>${pkg.durationMinutes} Menit</span></span>
+            <span class="${chipClass}"><span>${pkg.totalLabel}</span></span>
+          </div>
+        </div>
+        <div class="gz-mode-tag">${pkg.kicker}</div>
+        <h4 class="gz-mode-title">${pkg.title}</h4>
+        <p class="gz-mode-desc">${pkg.desc}</p>
+        <div class="gz-stat-trio">${statsHtml}</div>
+      </div>
+      <button class="${btnClass}" onclick="handleQuizStart('${pkg.id}')">
+        ${SVG_PLAY}
+        <span>Mulai Tryout</span>
+      </button>
+    </div>`;
+}
+
+function buildFocusCardHtml(pkg) {
+  let activeCount = selectedFocusCounts[pkg.id] || 100;
+  let pills = FOCUS_OPTIONS.map(num =>
+    `<button type="button" class="oj-count-btn ${activeCount === num ? 'active' : ''}" onclick="setFocusCount('${pkg.id}', ${num}, this)">${num}</button>`
+  ).join("");
+
+  return `
+    <div class="gz-focus-card">
+      <div>
+        <div class="gz-focus-header">
+          <div class="gz-sub-avatar ${pkg.avatarClass}">${pkg.shortCode}</div>
+          <span class="gz-unlimited-pill">${SVG_INFINITY}<span>Bebas Waktu</span></span>
+        </div>
+        <h4 class="gz-focus-title">${pkg.title}</h4>
+        <p class="gz-focus-sub">${pkg.desc}</p>
+        <span class="gz-picker-label">Pilih Target Soal</span>
+        <div class="gz-pill-bar">${pills}</div>
+      </div>
+      <button class="oj-btn oj-btn-soft oj-btn-full" onclick="handleQuizStart('${pkg.id}')">
+        ${SVG_PLAY}
+        <span>Mulai Latihan</span>
+      </button>
+    </div>`;
+}
+
+function showDashboard() {
+  isQuizActive = false;
+  exitFullScreen();
+  clearInterval(timerInterval);
+  const container = document.getElementById('qz-cat-container');
+
+  const scheduledPkgs = CPNS_PACKAGES.filter(p => !p.isFocus);
+  const focusPkgs = CPNS_PACKAGES.filter(p => p.isFocus);
+
+  let scheduledHtml = scheduledPkgs.map(buildScheduledCardHtml).join("");
+  let focusHtml = focusPkgs.map(buildFocusCardHtml).join("");
+
+  container.innerHTML = `
+    <div class="gz-sec-bar">
+    </div>
+    <div class="gz-mode-grid">${scheduledHtml}</div>
+
+    <div class="gz-sec-bar">
+    </div>
+    <div class="gz-focus-grid">${focusHtml}</div>
+  `;
+
+  showView('qz-dashboard');
+}
+
+function handleQuizStart(pkgId) {
+  const pkg = CPNS_PACKAGES.find(p => p.id === pkgId);
+  const saved = JSON.parse(localStorage.getItem('ojam_quiz_session_' + pkgId));
+
+  if (saved) {
+    if (pkg.timed) {
+      let sisa = Math.floor((saved.endTime - Date.now()) / 1000);
+      if (sisa <= 0) {
+        localStorage.removeItem('ojam_quiz_session_' + pkgId);
+        showAlertModal("Waktu Habis", `Sesi ${pkg.title} sebelumnya telah melewati batas waktu maksimal dan dihapus.`);
+        prepareQuiz(pkgId);
+        return;
+      }
+    }
+    document.getElementById('qz-session-modal').style.display = 'flex';
+    document.getElementById('btn-resume-session').onclick = () => {
+      closeModal('qz-session-modal');
+      restoreSession(saved);
+    };
+    document.getElementById('btn-restart-session').onclick = () => {
+      closeModal('qz-session-modal');
+      localStorage.removeItem('ojam_quiz_session_' + pkgId);
+      prepareQuiz(pkgId);
+    };
+  } else {
+    prepareQuiz(pkgId);
+  }
+}
+
+function saveSession() {
+  if (!isQuizActive) return;
+  localStorage.setItem('ojam_quiz_session_' + currentPackageId, JSON.stringify({
+    packageId: currentPackageId,
+    quizData: currentQuizData,
+    answers: userAnswers,
+    doubtful: userDoubtful,
+    currentIndex: currentIndex,
+    endTime: endTime
+  }));
+}
+
+function restoreSession(session) {
+  currentPackageId = session.packageId;
+  const pkg = CPNS_PACKAGES.find(p => p.id === currentPackageId);
+  currentQuizData = session.quizData;
+  userAnswers = session.answers || {};
+  userDoubtful = session.doubtful || {};
+  currentIndex = session.currentIndex || 0;
+  endTime = session.endTime;
+
+  document.getElementById('qz-cat-title').innerText = pkg.title;
+  document.getElementById('qz-total-num').innerText = currentQuizData.length;
+  isQuizActive = true;
+  enterFullScreen();
+
+  if (pkg.timed) {
+    document.getElementById('qz-timer').classList.remove('unlimited');
+    runTimer();
+  } else {
+    document.getElementById('qz-timer').classList.add('unlimited');
+    document.getElementById('qz-timer-text').innerText = "Tanpa Batas";
+  }
+
+  window.scrollTo(0, 0);
+  renderQuestionGrid();
+  renderQuestion();
+  showView('qz-arena');
+}
+
+function shuffleArray(arr) {
+  let copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function randomizeQuestionOptions(rawQ) {
+  let q = JSON.parse(JSON.stringify(rawQ));
+  if (!Array.isArray(q.opsi) || q.opsi.length === 0) return q;
+
+  let weights = Array.isArray(q.bobot) ? q.bobot : (Array.isArray(q.skor) ? q.skor : (Array.isArray(q.jawaban) ? q.jawaban : null));
+  let correctIdx = typeof q.jawaban === "number" ? q.jawaban : 0;
+
+  let indexedOptions = q.opsi.map((text, idx) => ({
+    text: text,
+    isCorrect: idx === correctIdx,
+    weight: weights ? weights[idx] : null
+  }));
+
+  let shuffledOptions = shuffleArray(indexedOptions);
+
+  q.opsi = shuffledOptions.map(o => o.text);
+  if (weights) {
+    q.bobot = shuffledOptions.map(o => o.weight);
+  } else {
+    q.jawaban = shuffledOptions.findIndex(o => o.isCorrect);
+  }
+  return q;
+}
+
+function buildOrderedBlocks(pool) {
+  let blocks = [];
+  let currentBlock = [];
+  let currentPassage = null;
+
+  pool.forEach(item => {
+    let parts = item.teks ? item.teks.split("<br><br>") : [];
+    let hasPassage = parts.length > 2 && /bacalah|teks berikut|wacana berikut|kutipan berikut|perhatikan teks/i.test(parts[0]);
+    let passageKey = hasPassage ? parts[1].trim() : null;
+
+    if (passageKey) {
+      if (passageKey === currentPassage) {
+        currentBlock.push(item);
+      } else {
+        if (currentBlock.length > 0) blocks.push(currentBlock);
+        currentBlock = [item];
+        currentPassage = passageKey;
+      }
+    } else {
+      if (currentBlock.length > 0) {
+        blocks.push(currentBlock);
+        currentBlock = [];
+        currentPassage = null;
+      }
+      blocks.push([item]);
+    }
+  });
+
+  if (currentBlock.length > 0) blocks.push(currentBlock);
+  return blocks;
+}
+
+async function prepareQuiz(pkgId) {
+  showView('qz-loading');
+  currentPackageId = pkgId;
+  currentQuizData = [];
+  userAnswers = {};
+  userDoubtful = {};
+  currentIndex = 0;
+
+  const pkg = CPNS_PACKAGES.find(p => p.id === pkgId);
+
+  try {
+    const urls = [...new Set(Object.keys(pkg.components).map(c => COMPONENT_URLS[c]).filter(Boolean))];
+    const fetches = urls.map(url =>
+      fetch(url)
+        .then(res => {
+          if (!res.ok) throw new Error("Gagal");
+          return res.json();
+        })
+        .then(data => {
+          if (data.soal) {
+            Object.keys(data.soal).forEach(compKey => {
+              data.soal[compKey].forEach(item => {
+                if (item.teks) {
+                  item.teks = item.teks.replace(/(?:\s+(?:soal\s+)?(?:nomor|no\.?))?\s*\b\d+\s*(?:--|[-–—]|s\.?\s*\/?\s*d\.?|sampai(?:\s+dengan)?|hingga|to)\s*\d+\b/gi, "");
+                }
+              });
+              databaseSoal[compKey] = data.soal[compKey];
+            });
+          }
+        })
+    );
+
+    await Promise.all(fetches);
+
+    for (const [compName, cfg] of Object.entries(pkg.components)) {
+      let pool = databaseSoal[compName] || [];
+      if (pool.length === 0) continue;
+
+      let targetCount = pkg.isFocus ? Math.min(selectedFocusCounts[pkg.id] || 100, 400) : cfg.count;
+      let blocks = buildOrderedBlocks(pool);
+      let shuffledBlocks = shuffleArray(blocks);
+
+      let selected = [];
+      for (let block of shuffledBlocks) {
+        if (selected.length >= targetCount) break;
+        let remaining = targetCount - selected.length;
+        let sliceToTake = block.slice(0, Math.min(remaining, block.length));
+        selected.push(...sliceToTake);
+      }
+
+      selected.forEach(rawItem => {
+        let randomizedQ = randomizeQuestionOptions(rawItem);
+        randomizedQ.komponen = compName;
+        randomizedQ.weighted = cfg.weighted;
+        currentQuizData.push(randomizedQ);
+      });
+    }
+
+    if (currentQuizData.length === 0) {
+      showAlertModal("Informasi", "Data bank soal kosong.");
+      showDashboard();
+      return;
+    }
+
+    document.getElementById('qz-cat-title').innerText = pkg.title;
+    document.getElementById('qz-total-num').innerText = currentQuizData.length;
+    isQuizActive = true;
+    enterFullScreen();
+
+    if (pkg.timed) {
+      document.getElementById('qz-timer').classList.remove('unlimited');
+      endTime = Date.now() + (pkg.durationMinutes * 60 * 1000);
+      saveSession();
+      runTimer();
+    } else {
+      document.getElementById('qz-timer').classList.add('unlimited');
+      document.getElementById('qz-timer-text').innerText = "Tanpa Batas";
+      saveSession();
+    }
+
+    window.scrollTo(0, 0);
+    renderQuestionGrid();
+    renderQuestion();
+    showView('qz-arena');
+  } catch (err) {
+    console.error(err);
+    showAlertModal("Koneksi Bermasalah", "Terjadi kesalahan jaringan saat memuat soal.");
+    showDashboard();
+  }
+}
+
+function runTimer() {
+  clearInterval(timerInterval);
+  updateTimerCalculation();
+  timerInterval = setInterval(() => updateTimerCalculation(), 1000);
+}
+
+function updateTimerCalculation() {
+  timeRemaining = Math.floor((endTime - Date.now()) / 1000);
+  if (timeRemaining <= 0) {
+    timeRemaining = 0;
+    updateTimerUI();
+    clearInterval(timerInterval);
+    finishQuiz(true, true);
+  } else {
+    updateTimerUI();
+    if (timeRemaining % 5 === 0) saveSession();
+  }
+}
+
+function updateTimerUI() {
+  let mins = Math.floor(timeRemaining / 60);
+  let secs = timeRemaining % 60;
+  document.getElementById('qz-timer-text').innerText = `${mins}:${secs < 10 ? '0' + secs : secs}`;
+}
+
+function updateProgressBar() {
+  const fill = document.getElementById('qz-progress-fill');
+  if (!fill || !currentQuizData.length) return;
+  const answeredCount = Object.keys(userAnswers).length;
+  const pct = Math.round((answeredCount / currentQuizData.length) * 100);
+  fill.style.width = pct + '%';
+}
+
+function buildQuestionHtml(q) {
+  let html = formatRichContent(q.teks);
+  if (q.adaGambar && q.urlGambar) {
+    html += `<div class="qz-img-wrap"><img src="${q.urlGambar}" alt="Ilustrasi soal" loading="lazy" /></div>`;
+  }
+  return html;
+}
+
+function renderQuestion() {
+  const q = currentQuizData[currentIndex];
+  document.getElementById('qz-current-num').innerText = currentIndex + 1;
+  document.getElementById('qz-comp-title').innerText = q.komponen;
+  document.getElementById('qz-question-text').innerHTML = buildQuestionHtml(q);
+  document.getElementById('qz-doubt-cb').checked = userDoubtful[currentIndex] || false;
+
+  const container = document.getElementById('qz-options-container');
+  container.innerHTML = "";
+
+  q.opsi.forEach((optText, idx) => {
+    let isSelected = userAnswers[currentIndex] === idx;
+    let label = document.createElement("label");
+    label.className = "qz-opt-label " + (isSelected ? "selected" : "");
+    label.onclick = () => selectOption(idx, label);
+    label.innerHTML = `
+      <input type="radio" name="qz_opt" value="${idx}" ${isSelected ? "checked" : ""}>
+      <div class="opt-letter">${ALPHABET[idx] || '-'}</div>
+      <div class="opt-text">${formatRichContent(optText)}</div>
+    `;
+    container.appendChild(label);
+  });
+
+  document.getElementById('btn-prev').style.visibility = currentIndex === 0 ? 'hidden' : 'visible';
+  if (currentIndex >= currentQuizData.length - 1) {
+    document.getElementById('btn-next').style.display = 'none';
+    document.getElementById('btn-finish').style.display = 'inline-flex';
+  } else {
+    document.getElementById('btn-next').style.display = 'inline-flex';
+    document.getElementById('btn-finish').style.display = 'none';
+  }
+
+  typesetMath("qz-arena");
+  updateGridUI();
+  updateProgressBar();
+}
+
+function selectOption(idx, el) {
+  userAnswers[currentIndex] = idx;
+  document.querySelectorAll('.qz-opt-label').forEach(a => a.classList.remove('selected'));
+  el.classList.add('selected');
+  el.querySelector('input').checked = true;
+  saveSession();
+  updateGridUI();
+  updateProgressBar();
+}
+
+function clearAnswer() {
+  delete userAnswers[currentIndex];
+  document.querySelectorAll('.qz-opt-label').forEach(e => e.classList.remove('selected'));
+  document.querySelectorAll('input[name="qz_opt"]').forEach(e => e.checked = false);
+  saveSession();
+  updateGridUI();
+  updateProgressBar();
+}
+
+function toggleDoubtful() {
+  userDoubtful[currentIndex] = !userDoubtful[currentIndex];
+  saveSession();
+  updateGridUI();
+}
+
+function nextQuestion() {
+  if (currentIndex < currentQuizData.length - 1) {
+    currentIndex++;
+    saveSession();
+    renderQuestion();
+  }
+}
+
+function prevQuestion() {
+  if (currentIndex > 0) {
+    currentIndex--;
+    saveSession();
+    renderQuestion();
+  }
+}
+
+function renderQuestionGrid() {
+  const grid = document.getElementById('qz-num-grid');
+  grid.innerHTML = "";
+  currentQuizData.forEach((_, idx) => {
+    let btn = document.createElement("button");
+    btn.className = "qz-num-btn";
+    btn.innerText = idx + 1;
+    btn.id = "qz-num-" + idx;
+    btn.onclick = () => jumpToQuestion(idx);
+    grid.appendChild(btn);
+  });
+  updateGridUI();
+}
+
+function updateGridUI() {
+  currentQuizData.forEach((_, idx) => {
+    let btn = document.getElementById("qz-num-" + idx);
+    if (!btn) return;
+    btn.className = "qz-num-btn";
+    if (userAnswers[idx] !== undefined) btn.classList.add("answered");
+    if (userDoubtful[idx]) btn.classList.add("doubtful");
+    if (idx === currentIndex) btn.classList.add("current");
+  });
+}
+
+function jumpToQuestion(idx) {
+  currentIndex = idx;
+  saveSession();
+  renderQuestion();
+}
+
+function evaluateQuestion(q, ansIdx) {
+  const isUnanswered = ansIdx === undefined;
+  const weights = Array.isArray(q.bobot) ? q.bobot : null;
+
+  if (q.weighted) {
+    if (weights) {
+      let maxPts = Math.max(...weights);
+      let bestIdx = weights.indexOf(maxPts);
+      let earned = isUnanswered ? 0 : (weights[ansIdx] || 0);
+      return {
+        earnedPoints: earned,
+        maxPoints: maxPts,
+        isPerfect: !isUnanswered && earned === maxPts,
+        bestIndex: bestIdx
+      };
+    } else {
+      let bestIdx = typeof q.jawaban === "number" ? q.jawaban : 0;
+      let earned = isUnanswered ? 0 : (ansIdx === bestIdx ? 5 : 1);
+      return {
+        earnedPoints: earned,
+        maxPoints: 5,
+        isPerfect: !isUnanswered && ansIdx === bestIdx,
+        bestIndex: bestIdx
+      };
+    }
+  } else {
+    let bestIdx = typeof q.jawaban === "number" ? q.jawaban : 0;
+    let isCorrect = !isUnanswered && ansIdx === bestIdx;
+    return {
+      earnedPoints: isCorrect ? 5 : 0,
+      maxPoints: 5,
+      isPerfect: isCorrect,
+      bestIndex: bestIdx
+    };
+  }
+}
+
+function finishQuiz(confirmed = false, isTimeout = false, violationMsg = "") {
+  if (!confirmed) {
+    document.getElementById('qz-modal').style.display = "flex";
+    return;
+  }
+
+  closeModal('qz-modal');
+  clearInterval(timerInterval);
+  isQuizActive = false;
+  exitFullScreen();
+  localStorage.removeItem('ojam_quiz_session_' + currentPackageId);
+
+  if (violationMsg) {
+    showAlertModal("Ujian Dihentikan Otomatis", violationMsg);
+  } else if (isTimeout) {
+    showAlertModal("Waktu Habis", "Waktu pengerjaan telah habis. Jawabanmu otomatis dikumpulkan.");
+  }
+
+  const pkg = CPNS_PACKAGES.find(p => p.id === currentPackageId);
+  let totalPoints = 0;
+  let totalMaxPoints = 0;
+  let compStats = {};
+  let reviewHtml = "";
+  let wrongCount = 0;
+
+  Object.keys(pkg.components).forEach(comp => {
+    compStats[comp] = { points: 0, maxPoints: 0, correct: 0, total: 0 };
+  });
+
+  currentQuizData.forEach((q, idx) => {
+    let comp = q.komponen;
+    let ansIdx = userAnswers[idx];
+    let isUnanswered = ansIdx === undefined;
+    let res = evaluateQuestion(q, ansIdx);
+
+    compStats[comp].points += res.earnedPoints;
+    compStats[comp].maxPoints += res.maxPoints;
+    compStats[comp].total++;
+    if (res.isPerfect) compStats[comp].correct++;
+
+    totalPoints += res.earnedPoints;
+    totalMaxPoints += res.maxPoints;
+
+    if (pkg.reviewOnlyWrong && res.isPerfect) {
+      return;
+    }
+
+    if (!res.isPerfect) wrongCount++;
+
+    let statusLabel = res.isPerfect
+      ? `<span class="ans-lbl-correct">Benar (+${res.earnedPoints})</span>`
+      : (isUnanswered
+        ? `<span class="ans-lbl-wrong">Kosong (0)</span>`
+        : `<span class="ans-lbl-wrong">${q.weighted ? 'Belum Maksimal (+' + res.earnedPoints + ')' : 'Salah (0)'}</span>`);
+
+    let boxesHtml = "";
+    if (res.isPerfect) {
+      let bestText = `${ALPHABET[res.bestIndex]}. ${formatRichContent(q.opsi[res.bestIndex])}`;
+      boxesHtml = `
+        <div class="qz-ans-box qz-ans-correct">
+          ${SVG_CHECK}
+          <div>${bestText}</div>
+        </div>`;
+    } else {
+      let wrongText = isUnanswered ? "Tidak dijawab" : `${ALPHABET[ansIdx]}. ${formatRichContent(q.opsi[ansIdx])}${q.weighted ? ' (+' + res.earnedPoints + ')' : ''}`;
+      let bestText = `${ALPHABET[res.bestIndex]}. ${formatRichContent(q.opsi[res.bestIndex])}${q.weighted ? ' (+' + res.maxPoints + ')' : ''}`;
+      boxesHtml = `
+        <div class="qz-ans-box qz-ans-wrong">
+          ${SVG_CROSS}
+          <div>${wrongText}</div>
+        </div>
+        <div class="qz-ans-box qz-ans-correct">
+          ${SVG_CHECK}
+          <div>${bestText}</div>
+        </div>`;
+    }
+
+    let pembText = q.pembahasan ? formatRichContent(q.pembahasan) : "Pembahasan untuk soal ini belum tersedia.";
+
+    reviewHtml += `
+      <div class="qz-review-item">
+        <div class="qz-review-meta">
+          <span class="qz-review-num">Soal ${idx + 1}</span>
+          <span>${q.komponen}</span>
+          ${statusLabel}
+        </div>
+        <div style="font-size: 1.04rem; margin-bottom: 14px; color: var(--head-color); line-height: 1.65;">${buildQuestionHtml(q)}</div>
+        ${boxesHtml}
+        <div class="qz-explanation">
+          <b style="color: var(--head-color);">Pembahasan:</b><br/>${pembText}
+        </div>
+      </div>
+    `;
+  });
+
+  let compKeys = Object.keys(compStats).filter(k => compStats[k].total > 0);
+  let gridClass = compKeys.length >= 3 ? "qz-comp-grid" : "qz-comp-grid is-single";
+  let breakdownHtml = `<div class="${gridClass}">`;
+  let isAllPass = true;
+
+  for (const compName of compKeys) {
+    let stat = compStats[compName];
+    let pg = pkg.components[compName].pg;
+    let shortName = SHORT_COMP_NAMES[compName] || compName;
+    let pct = stat.maxPoints > 0 ? Math.min(100, Math.round((stat.points / stat.maxPoints) * 100)) : 0;
+
+    if (pg !== null) {
+      let passed = stat.points >= pg;
+      if (!passed) isAllPass = false;
+      let barColor = passed ? "var(--gz-mint)" : "var(--gz-rose)";
+      let badgeHtml = passed
+        ? `<span class="qz-comp-badge pass">Lulus</span>`
+        : `<span class="qz-comp-badge fail">Di Bawah PG</span>`;
+
+      breakdownHtml += `
+        <div class="qz-comp-card">
+          <div class="qz-comp-top">
+            <div class="qz-comp-name">${shortName}</div>
+            ${badgeHtml}
+          </div>
+          <div class="qz-comp-metrics">
+            <div class="qz-comp-pts">${stat.points} <small>/ ${stat.maxPoints}</small></div>
+            <div class="qz-comp-pg">Passing Grade ${pg}</div>
+          </div>
+          <div class="qz-bar-track">
+            <div class="qz-bar-fill" style="width:${pct}%; background:${barColor};"></div>
+          </div>
+        </div>
+      `;
+    } else {
+      breakdownHtml += `
+        <div class="qz-comp-card">
+          <div class="qz-comp-top">
+            <div class="qz-comp-name">${compName}</div>
+            <span class="qz-comp-badge focus">${stat.correct} / ${stat.total} Soal</span>
+          </div>
+          <div class="qz-comp-metrics">
+            <div class="qz-comp-pts">${stat.points} <small>/ ${stat.maxPoints}</small></div>
+          </div>
+          <div class="qz-bar-track">
+            <div class="qz-bar-fill" style="width:${pct}%; background:var(--gz-indigo);"></div>
+          </div>
+        </div>
+      `;
+    }
+  }
+  breakdownHtml += `</div>`;
+
+  if (!userHistory["CPNS"]) userHistory["CPNS"] = [];
+  const now = new Date();
+  const dateStr = now.toLocaleDateString('id-ID', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+
+  userHistory["CPNS"].unshift({
+    packageId: pkg.id,
+    packageTitle: pkg.title,
+    timed: pkg.timed,
+    date: dateStr,
+    score: totalPoints,
+    total: totalMaxPoints,
+    passedAll: pkg.timed ? isAllPass : null,
+    breakdown: JSON.parse(JSON.stringify(compStats))
+  });
+  if (userHistory["CPNS"].length > 60) userHistory["CPNS"].pop();
+  localStorage.setItem('ojam_quiz_history', JSON.stringify(userHistory));
+
+  const heroEl = document.getElementById('qz-result-hero');
+  heroEl.className = "qz-result-hero" + (pkg.timed ? (isAllPass ? " is-pass" : " is-fail") : "");
+
+  document.getElementById('qz-result-label').innerText = `Hasil ${pkg.title}`;
+  document.getElementById('qz-final-score').innerText = totalPoints;
+  document.getElementById('qz-final-text').innerText = `Dari maksimal ${totalMaxPoints} (${currentQuizData.length} Soal)`;
+
+  const statusWrap = document.getElementById('qz-final-status-wrap');
+  if (pkg.timed) {
+    statusWrap.innerHTML = isAllPass
+      ? `<div class="qz-status-pill">Lulus Passing Grade</div>`
+      : `<div class="qz-status-pill">Tidak Memenuhi Passing Grade</div>`;
+  } else {
+    statusWrap.innerHTML = "";
+  }
+
+  document.getElementById('qz-breakdown').innerHTML = breakdownHtml;
+
+  if (pkg.reviewOnlyWrong) {
+    document.getElementById('qz-review-heading').innerText = `Pembahasan Soal Salah (${wrongCount} Soal)`;
+    if (wrongCount === 0) {
+      reviewHtml = `<div style="text-align:center; padding:32px; border:1.5px dashed var(--gz-mint); border-radius:20px; color:var(--gz-mint); font-weight:800;">Semua jawabanmu sudah tepat dan mendapat nilai maksimal.</div>`;
+    }
+  } else {
+    document.getElementById('qz-review-heading').innerText = `Kunci Jawaban & Pembahasan (${currentQuizData.length} Soal)`;
+  }
+
+  document.getElementById('qz-review-container').innerHTML = reviewHtml;
+  window.scrollTo(0, 0);
+  showView('qz-result');
+  typesetMath("qz-result");
+}
+/*]]>*/
+</script>
