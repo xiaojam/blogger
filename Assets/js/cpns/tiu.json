@@ -18496,6 +18496,1656 @@
         ],
         "jawaban": 2,
         "pembahasan": "Kata bilangan berawalan ke- yang diletakkan di depan kata benda (Ketiga pencuri itu) menyatakan himpunan atau kumpulan berjumlah tiga orang pencuri.\nSebaliknya, saksi ketiga, hadiah kedua, dan hari keempat menyatakan urutan (tingkat)."
+      },
+      {
+        "id": "CPNS_TIU_01239",
+        "teks": "EKUATOR = …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Bujur",
+          "Horizon",
+          "Ufuk",
+          "Khayalan",
+          "Khatulistiwa"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Menurut KBBI, ekuator adalah garis khayal keliling bumi yang terletak melintang pada nol derajat, atau disebut juga garis khatulistiwa."
+      },
+      {
+        "id": "CPNS_TIU_01240",
+        "teks": "DEPUTI = …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Pejabat",
+          "Ketua",
+          "Pionir",
+          "Wakil",
+          "Komisaris"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Menurut KBBI, deputi berarti orang yang diangkat sebagai wakil atau pengganti dengan kuasa penuh untuk bertindak; padanan katanya adalah wakil."
+      },
+      {
+        "id": "CPNS_TIU_01241",
+        "teks": "SUNGAI : NIL = GUNUNG : …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Semeru",
+          "Alpen",
+          "Rocky",
+          "Vesuvius",
+          "Everest"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Sungai Nil dikenal sebagai salah satu sungai terpanjang di dunia, sejajar dengan Gunung Everest sebagai gunung tertinggi di dunia."
+      },
+      {
+        "id": "CPNS_TIU_01242",
+        "teks": "BUKU : NOVEL : DETEKTIF = … : … : …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Lagu : Jazz : Musik",
+          "Air : Dingin : Es",
+          "Buah : Stroberi : Asam",
+          "Kepala : Mata : Hidung",
+          "Film : Aksi : Agen rahasia"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Novel adalah salah satu jenis buku yang dapat bertema/bertokoh detektif, sebagaimana aksi adalah salah satu jenis film yang dapat bertema/bertokoh agen rahasia."
+      },
+      {
+        "id": "CPNS_TIU_01243",
+        "teks": "BUNGLON : MIMIKRI = … : AUTOTOMI",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Tikus",
+          "Landak",
+          "Cicak",
+          "Gajah",
+          "Kijang"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Bunglon melindungi diri dengan cara mimikri (mengubah warna kulit), sedangkan cicak melindungi diri dengan cara autotomi (memutuskan ekornya)."
+      },
+      {
+        "id": "CPNS_TIU_01244",
+        "teks": "DELUSI >< …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Fatamorgana",
+          "Artifisial",
+          "Wakil",
+          "Maklumat",
+          "Nyata"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Menurut KBBI, delusi adalah pikiran atau pandangan yang tidak berdasar (khayal/tidak nyata). Lawan katanya adalah nyata."
+      },
+      {
+        "id": "CPNS_TIU_01245",
+        "teks": "DETERIORASI >< …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Kemerosotan",
+          "Pembatas",
+          "Bagian",
+          "Kemajuan",
+          "Ramai"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Menurut KBBI, deteriorasi berarti kemunduran atau penurunan mutu (kemerosotan). Lawan katanya adalah kemajuan."
+      },
+      {
+        "id": "CPNS_TIU_01246",
+        "teks": "Sebuah bilangan tiga angka $ABC$ tersusun dari tiga buah angka yang berbeda. Jika $ABC$ dikalikan dengan $3$ hasilnya adalah $BBB$, maka nilai $A + B + C = \\dots$",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$11$",
+          "$12$",
+          "$13$",
+          "$14$",
+          "$15$"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Uji bilangan tiga digit kembar $BBB$ yang habis dibagi $3$ sehingga $\\frac{BBB}{3} = ABC$:\n$$\\begin{aligned}\n\\frac{444}{3} &= 148\n\\end{aligned}$$\nDiperoleh $A = 1$, $B = 4$, dan $C = 8$ (ketiganya berbeda dan angka tengahnya sama dengan $B = 4$).\nJadi:\n$$A + B + C = 1 + 4 + 8 = 13$$"
+      },
+      {
+        "id": "CPNS_TIU_01247",
+        "teks": "Berapakah $4{,}5\\%$ dari $455$?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$0{,}20475$",
+          "$2{,}0475$",
+          "$20{,}475$",
+          "$204{,}75$",
+          "$2.047{,}5$"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Hitung $4{,}5\\% \\times 455$:\n$$\\begin{aligned}\n4{,}5\\% \\times 455 &= \\frac{4{,}5}{100} \\times 455 \\\\\n&= 0{,}045 \\times 455 \\\\\n&= 20{,}475\n\\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01248",
+        "teks": "$\\text{y x w},\\ \\text{F G H},\\ \\text{V U T},\\ \\text{I J K},\\ \\text{S R Q},\\ \\text{L M N},\\ \\ldots$",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$\\text{OPQ}$",
+          "$\\text{PON}$",
+          "$\\text{PMN}$",
+          "$\\text{MNO}$",
+          "$\\text{MOP}$"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Deret terdiri atas dua kelompok huruf berselang-seling:\n- Kelompok ganjil ($\\text{yxw},\\ \\text{VUT},\\ \\text{SRQ},\\ \\ldots$): tiap huruf mundur $3$ langkah ($\\text{S}-3=\\text{P}$, $\\text{R}-3=\\text{O}$, $\\text{Q}-3=\\text{N}$), sehingga berikutnya adalah $\\text{PON}$.\n- Kelompok genap ($\\text{FGH},\\ \\text{IJK},\\ \\text{LMN}$): berurutan maju $3$ huruf."
+      },
+      {
+        "id": "CPNS_TIU_01249",
+        "teks": "Semua pemandu wisata pandai berbahasa asing.\nSteven bukan seorang pemandu wisata.\nJadi …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Steven tidak bisa berbahasa asing.",
+          "Steven adalah Sarjana Teknik.",
+          "Steven bukan seorang Sarjana.",
+          "Steven pandai berbahasa asing.",
+          "Tidak ada kesimpulan yang benar."
+        ],
+        "jawaban": 4,
+        "pembahasan": "Dari premis “Semua $P$ adalah $Q$” dan “Steven bukan $P$”, tidak dapat disimpulkan apakah Steven memiliki sifat $Q$ atau tidak (sesat logika negasi anteseden). Jadi, tidak ada kesimpulan yang pasti benar."
+      },
+      {
+        "id": "CPNS_TIU_01250",
+        "teks": "Pengendara motor yang lewat jalan raya harus memakai helm.\nSebagian karyawan yang bersepeda motor tidak memiliki helm.\nJadi …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Semua karyawan tidak boleh lewat jalan raya.",
+          "Semua karyawan bersepeda motor boleh lewat jalan raya.",
+          "Semua karyawan bersepeda motor tidak boleh lewat jalan raya.",
+          "Semua karyawan bersepeda motor memakai helm.",
+          "Sebagian karyawan bersepeda motor boleh lewat jalan raya."
+        ],
+        "jawaban": 4,
+        "pembahasan": "Karena hanya sebagian karyawan bersepeda motor yang tidak memiliki helm, maka sebagian karyawan lainnya memiliki helm sehingga memenuhi syarat untuk lewat jalan raya."
+      },
+      {
+        "id": "CPNS_TIU_01251",
+        "teks": "Saat hujan, semua pengendara sepeda motor berteduh jika tidak memakai jas hujan.\nToto mengendarai sepeda motor saat hujan.\nJadi …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Toto berteduh.",
+          "Toto mengenakan jas hujan.",
+          "Toto tidak mengenakan jas hujan.",
+          "Toto mengendarai sepeda motor tanpa jas hujan.",
+          "Toto tidak berteduh meskipun tidak mengenakan jas hujan."
+        ],
+        "jawaban": 1,
+        "pembahasan": "Dengan modus tollens: jika tidak memakai jas hujan saat hujan maka berteduh. Karena Toto tetap mengendarai sepeda motor (tidak berteduh) saat hujan, maka Toto mengenakan jas hujan."
+      },
+      {
+        "id": "CPNS_TIU_01252",
+        "teks": "Bacalah informasi berikut untuk menjawab soal!<br><br>Seorang calon legislatif melakukan kampanye pada lima kecamatan, yaitu $J, K, L, M,$ dan $N$ dengan ketentuan sebagai berikut:\n- Ia dapat berkunjung ke Kecamatan $M$ jika telah ke $L$ dan $N$.\n- Ia tidak bisa mengunjungi Kecamatan $N$ sebelum mengunjungi Kecamatan $J$.\n- Kecamatan kedua yang harus dikunjungi adalah $K$.<br><br>Kecamatan yang pertama harus dikunjungi adalah …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Kecamatan $J$",
+          "Kecamatan $K$",
+          "Kecamatan $L$",
+          "Kecamatan $M$",
+          "Kecamatan $N$"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Kecamatan kedua sudah pasti $K$. Karena $N$ baru bisa dikunjungi setelah $J$, dan $M$ baru bisa dikunjungi setelah $L$ dan $N$, maka urutan awal harus dimulai dari Kecamatan $J$ (kecamatan pertama)."
+      },
+      {
+        "id": "CPNS_TIU_01253",
+        "teks": "Bacalah informasi berikut untuk menjawab soal!<br><br>Seorang calon legislatif melakukan kampanye pada lima kecamatan, yaitu $J, K, L, M,$ dan $N$ dengan ketentuan sebagai berikut:\n- Ia dapat berkunjung ke Kecamatan $M$ jika telah ke $L$ dan $N$.\n- Ia tidak bisa mengunjungi Kecamatan $N$ sebelum mengunjungi Kecamatan $J$.\n- Kecamatan kedua yang harus dikunjungi adalah $K$.<br><br>Dua kecamatan yang dapat dikunjungi setelah Kecamatan $N$ adalah …",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Kecamatan $J$ dan $K$",
+          "Kecamatan $L$ dan $M$",
+          "Kecamatan $M$ dan $J$",
+          "Kecamatan $N$ dan $K$",
+          "Kecamatan $K$ dan $L$"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Urutan yang memenuhi seluruh syarat adalah $J \\to K \\to N \\to L \\to M$ (atau $J \\to K \\to L \\to N \\to M$). Jika $N$ dikunjungi pada urutan ketiga, dua kecamatan yang dikunjungi setelah $N$ adalah Kecamatan $L$ dan $M$."
+      },
+      {
+        "id": "CPNS_TIU_01254",
+        "teks": "MANGKUS : BERHASIL GUNA = SANGKIL : ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Berdaya guna",
+          "Berdampak luas",
+          "Berjalan lambat",
+          "Berujung gagal",
+          "Berbiaya tinggi"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Hubungan kedua pasangan kata adalah sinonim (padanan makna baku dalam KBBI). Mangkus bersinonim dengan berhasil guna (efektif), sedangkan sangkil bersinonim dengan berdaya guna (efisien)."
+      },
+      {
+        "id": "CPNS_TIU_01255",
+        "teks": "Dalam dokumen pengujian sistem informasi, tertulis bahwa aplikasi tersebut masih memiliki beberapa *galat* minor sebelum diluncurkan ke publik. Makna kata *galat* yang tepat berdasarkan KBBI adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Keunggulan fitur",
+          "Kekeliruan atau kesalahan",
+          "Pembaruan rutin",
+          "Kapasitas penyimpanan",
+          "Perbandingan rasio"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Dalam KBBI, kata serapan baku 'galat' berarti kekeliruan, kesalahan, atau cacat (padanan kata *error*). Adapun perbandingan atau rasio dalam KBBI dipadankan dengan kata 'nisbah'."
+      },
+      {
+        "id": "CPNS_TIU_01256",
+        "teks": "Jika pegawai menyelesaikan laporan sebelum tenggat, maka ia memperoleh penilaian kinerja baik. Pernyataan berikut yang ekuivalen (setara secara logika) dengan pernyataan tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Jika pegawai tidak menyelesaikan laporan sebelum tenggat, maka ia tidak memperoleh penilaian kinerja baik",
+          "Jika pegawai memperoleh penilaian kinerja baik, maka ia menyelesaikan laporan sebelum tenggat",
+          "Pegawai tidak menyelesaikan laporan sebelum tenggat atau ia memperoleh penilaian kinerja baik",
+          "Pegawai menyelesaikan laporan sebelum tenggat dan ia tidak memperoleh penilaian kinerja baik",
+          "Pegawai tidak memperoleh penilaian kinerja baik dan ia tidak menyelesaikan laporan sebelum tenggat"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Misalkan $p$: pegawai menyelesaikan laporan sebelum tenggat, dan $q$: memperoleh penilaian kinerja baik. Pernyataan berbentuk implikasi $p \\rightarrow q$, yang ekuivalen dengan kontraposisinya ($\\sim q \\rightarrow \\sim p$) serta ekuivalen dengan disjungsi $\\sim p \\lor q$ ('Pegawai tidak menyelesaikan laporan sebelum tenggat atau ia memperoleh penilaian kinerja baik'). Perhatikan bahwa bentuk invers ($\\sim p \\rightarrow \\sim q$) dan konvers ($q \\rightarrow p$) tidak ekuivalen dengan $p \\rightarrow q$."
+      },
+      {
+        "id": "CPNS_TIU_01257",
+        "teks": "Negasi (ingkaran) yang tepat dari pernyataan: 'Jika anggaran disetujui dan tim teknis siap, maka proyek digitalisasi akan dilaksanakan tahun ini' adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Jika anggaran tidak disetujui atau tim teknis tidak siap, maka proyek digitalisasi tidak akan dilaksanakan tahun ini",
+          "Anggaran disetujui dan tim teknis siap, tetapi proyek digitalisasi tidak dilaksanakan tahun ini",
+          "Anggaran tidak disetujui atau tim teknis tidak siap, dan proyek digitalisasi dilaksanakan tahun ini",
+          "Jika proyek digitalisasi tidak dilaksanakan tahun ini, maka anggaran tidak disetujui dan tim teknis tidak siap",
+          "Anggaran disetujui atau tim teknis siap, tetapi proyek digitalisasi tidak dilaksanakan tahun ini"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Misalkan premis berbentuk $(p \\land q) \\rightarrow r$. Negasi dari implikasi $A \\rightarrow B$ adalah $A \\land \\sim B$. Jadi negasinya adalah $(p \\land q) \\land \\sim r$, yaitu: 'Anggaran disetujui dan tim teknis siap, tetapi proyek digitalisasi tidak dilaksanakan tahun ini'."
+      },
+      {
+        "id": "CPNS_TIU_01258",
+        "teks": "Diketahui premis-premis berikut:\nPremis 1: Jika peserta lulus tes administrasi, maka ia berhak mengikuti seleksi kompetensi dasar.\nPremis 2: Rina tidak lulus tes administrasi.\n\nSimpulan yang sah berdasarkan kedua premis tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Rina tidak berhak mengikuti seleksi kompetensi dasar",
+          "Rina tetap berhak mengikuti seleksi kompetensi dasar",
+          "Rina berhak mengikuti seleksi kompetensi dasar dengan syarat khusus",
+          "Jika Rina berhak mengikuti seleksi kompetensi dasar, maka ia lulus tes administrasi",
+          "Tidak dapat ditarik kesimpulan yang pasti mengenai hak Rina mengikuti seleksi kompetensi dasar"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Premis berbentuk $p \\rightarrow q$ dan $\\sim p$. Dalam logika proposisional, menarik kesimpulan $\\sim q$ dari $p \\rightarrow q$ dan $\\sim p$ merupakan kesesatan logika (jebakan invers), karena tidak ada keterangan apakah ada jalur lain menuju $q$. Oleh karena itu, simpulan yang sah adalah tidak dapat ditarik kesimpulan yang pasti."
+      },
+      {
+        "id": "CPNS_TIU_01259",
+        "teks": "Semua ASN di instansi X wajib mengikuti pelatihan anti-korupsi. Sebagian ASN yang mengikuti pelatihan anti-korupsi merupakan pegawai baru. Simpulan yang tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Semua pegawai baru adalah ASN di instansi X",
+          "Sebagian pegawai baru di instansi X tidak mengikuti pelatihan anti-korupsi",
+          "Semua ASN di instansi X adalah pegawai baru",
+          "Sebagian ASN yang wajib mengikuti pelatihan anti-korupsi merupakan pegawai baru",
+          "Tidak ada pegawai baru yang merupakan ASN di instansi X"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Dalam silogisme kategoris, kombinasi premis universal afirmatif ('Semua...') dan premis partikular afirmatif ('Sebagian...') menghasilkan simpulan partikular ('Sebagian...'). Karena semua ASN di instansi X wajib mengikuti pelatihan dan sebagian peserta pelatihan adalah pegawai baru, maka sebagian ASN yang wajib mengikuti pelatihan anti-korupsi merupakan pegawai baru."
+      },
+      {
+        "id": "CPNS_TIU_01260",
+        "teks": "Sebagian mahasiswa jurusan Informatika gemar mengikuti kompetisi pemrograman. Sebagian mahasiswa jurusan Informatika juga aktif dalam organisasi kemahasiswaan. Simpulan yang paling tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Semua mahasiswa yang gemar kompetisi pemrograman aktif dalam organisasi kemahasiswaan",
+          "Sebagian mahasiswa yang gemar kompetisi pemrograman pasti aktif dalam organisasi kemahasiswaan",
+          "Tidak ada mahasiswa yang gemar kompetisi pemrograman dan aktif berorganisasi sekaligus",
+          "Sebagian mahasiswa jurusan Informatika bukan peserta kompetisi pemrograman maupun anggota organisasi",
+          "Tidak dapat disimpulkan hubungan pasti antara kegemaran kompetisi pemrograman dan keaktifan berorganisasi"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Dalam kaidah silogisme kategoris, dua premis partikular ('Sebagian...' dan 'Sebagian...') tidak dapat menghasilkan kesimpulan yang sah mengenai irisan atau keterkaitan antara kedua kelompok tersebut karena tidak ada penengah yang mencakup keseluruhan himpunan."
+      },
+      {
+        "id": "CPNS_TIU_01261",
+        "teks": "Lima berkas laporan (P, Q, R, S, dan T) disusun bertumpuk dari bawah ke atas (posisi 1 paling bawah hingga posisi 5 paling atas) dengan ketentuan:\n1) Berkas Q berada tepat di atas berkas P.\n2) Berkas R berada di posisi lebih tinggi daripada berkas S, tetapi di bawah berkas T.\n3) Berkas T tidak berada di posisi paling atas.\n\nJika berkas S berada di posisi paling bawah, berkas manakah yang berada di posisi paling atas?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Berkas P",
+          "Berkas Q",
+          "Berkas R",
+          "Berkas S",
+          "Berkas T"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Diketahui S di posisi 1 (paling bawah). Dari syarat (2), urutan dari bawah ke atas adalah $S < R < T$. Karena T tidak berada di posisi 5 (syarat 3), maka posisi 5 harus ditempati oleh P atau Q. Dari syarat (1), Q tepat di atas P ($P$ lalu $Q$), sehingga Q harus berada di posisi 5 dan P di posisi 4. Urutan lengkap dari bawah ke atas: S (1), R (2), T (3), P (4), Q (5)."
+      },
+      {
+        "id": "CPNS_TIU_01262",
+        "teks": "Enam pejabat (A, B, C, D, E, dan F) duduk mengelilingi meja bundar dengan posisi berjarak sama:\n1) A duduk berhadapan langsung dengan D.\n2) B duduk tepat di sebelah kanan A.\n3) C duduk di antara D dan E.\n4) F tidak duduk di sebelah D.\n\nSiapakah yang duduk tepat di sebelah kiri A?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Pada meja bundar dengan 6 kursi, tempatkan A di posisi 6 (bawah) dan D di posisi 3 (atas, berhadapan dengan A). Sebelah kanan A (berlawanan arah jarum jam dari sudut pandang menghadap meja) ditempati B. Tersisa kursi di sebelah kanan D dan sebelah kiri D. Karena F tidak boleh di sebelah D, maka F harus duduk di sebelah kiri A (di antara A dan salah satu dari C/E). Sedangkan C di antara D dan E menempati dua kursi di sisi D. Dengan demikian, yang duduk tepat di sebelah kiri A adalah F."
+      },
+      {
+        "id": "CPNS_TIU_01263",
+        "teks": "Nilai dari $37{,}5\\% \\times 480 + 62{,}5\\% \\times 320$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "340",
+          "360",
+          "380",
+          "400",
+          "420"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan pecahan istimewa: $37{,}5\\% = \\frac{3}{8}$ dan $62{,}5\\% = \\frac{5}{8}$.\n$$\\begin{aligned} 37{,}5\\% \\times 480 + 62{,}5\\% \\times 320 &= \\frac{3}{8} \\times 480 + \\frac{5}{8} \\times 320 \\\\ &= (3 \\times 60) + (5 \\times 40) \\\\ &= 180 + 200 \\\\ &= 380 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01264",
+        "teks": "Hasil dari $16\\% \\times 50 + 24\\% \\times 25$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "12",
+          "14",
+          "16",
+          "18",
+          "20"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Gunakan sifat komutatif persen ($A\\% \\times B = B\\% \\times A$):\n$$\\begin{aligned} 16\\% \\times 50 + 24\\% \\times 25 &= 50\\% \\times 16 + 25\\% \\times 24 \\\\ &= \\frac{1}{2} \\times 16 + \\frac{1}{4} \\times 24 \\\\ &= 8 + 6 \\\\ &= 14 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01265",
+        "teks": "Nilai dari $675^2 - 325^2$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "300.000",
+          "325.000",
+          "350.000",
+          "375.000",
+          "400.000"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan identitas aljabar selisih kuadrat $a^2 - b^2 = (a + b)(a - b)$:\n$$\\begin{aligned} 675^2 - 325^2 &= (675 + 325)(675 - 325) \\\\ &= 1.000 \\times 350 \\\\ &= 350.000 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01266",
+        "teks": "Angka satuan dari hasil penjumlahan $3^{2026} + 7^{2025}$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "0",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Cari pola berulang angka satuan berpangkat (periode 4):\n$$\\begin{aligned} 3^n &: 3, 9, 7, 1, \\dots \\quad (2026 \\bmod 4 = 2 \\Rightarrow \\text{satuan } 3^2 = 9) \\\\ 7^n &: 7, 9, 3, 1, \\dots \\quad (2025 \\bmod 4 = 1 \\Rightarrow \\text{satuan } 7^1 = 7) \\\\ \\text{Jumlah satuan} &= 9 + 7 = 16 \\Rightarrow \\text{angka satuan } 6 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01267",
+        "teks": "Nilai dari $\\sqrt[3]{175.616}$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "46",
+          "54",
+          "56",
+          "64",
+          "66"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Pisahkan 3 digit dari belakang: $175 \\mid 616$.\n$$\\begin{aligned} \\text{Puluhan} &: 5^3 = 125 \\le 175 < 6^3 = 216 \\Rightarrow 5 \\\\ \\text{Satuan} &: \\text{angka akhir } 6 \\text{ berpasangan tetap dengan } 6 \\; (6^3 = 216) \\\\ \\sqrt[3]{175.616} &= 56 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01268",
+        "teks": "Dua suku berikutnya dari barisan bilangan $4, 15, 8, 12, 16, 9, 32, 6, \\dots, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "48, 3",
+          "64, 3",
+          "64, 4",
+          "48, 2",
+          "36, 3"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Barisan menggunakan pola dua larik selang-seling:\n$$\\begin{aligned} \\text{Larik ganjil} &: 4, 8, 16, 32, \\dots \\; (\\times 2) \\Rightarrow 32 \\times 2 = 64 \\\\ \\text{Larik genap} &: 15, 12, 9, 6, \\dots \\; (-3) \\Rightarrow 6 - 3 = 3 \\end{aligned}$$\nJadi, dua suku berikutnya adalah $64, 3$."
+      },
+      {
+        "id": "CPNS_TIU_01269",
+        "teks": "Suku berikutnya dari barisan bilangan $2, 9, 28, 65, 126, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "189",
+          "206",
+          "216",
+          "217",
+          "225"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Perhatikan pola pangkat tiga ditambah konstanta ($n^3 + 1$):\n$$\\begin{aligned} U_1 &= 1^3 + 1 = 2 \\\\ U_2 &= 2^3 + 1 = 9 \\\\ U_3 &= 3^3 + 1 = 28 \\\\ U_4 &= 4^3 + 1 = 65 \\\\ U_5 &= 5^3 + 1 = 126 \\\\ U_6 &= 6^3 + 1 = 216 + 1 = 217 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01270",
+        "teks": "Diketahui $x^2 = 25$ dan $y = 5$. Manakah hubungan yang benar antara kuantitas $X$ dan $Y$ berikut berdasarkan informasi yang diberikan, jika $X = x$ dan $Y = y$?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$X = 2Y$",
+          "Informasi yang diberikan tidak cukup untuk memutuskan salah satu dari pilihan di atas"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Persamaan kuadrat $x^2 = 25$ memiliki dua akar real, yaitu $x = 5$ atau $x = -5$.\n- Jika $x = 5$, maka $X = Y$ ($5 = 5$).\n- Jika $x = -5$, maka $X < Y$ ($-5 < 5$).\nKarena terdapat lebih dari satu kemungkinan hubungan, informasi yang diberikan tidak cukup untuk menentukan hubungan $X$ dan $Y$ secara tunggal."
+      },
+      {
+        "id": "CPNS_TIU_01271",
+        "teks": "Diketahui $X = (-2)^6$ dan $Y = -(2^6)$. Manakah pernyataan yang benar mengenai hubungan $X$ dan $Y$?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$X + Y = 128$",
+          "Hubungan $X$ dan $Y$ tidak dapat ditentukan"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Perhatikan perbedaan tanda kurung pada perpangkatan:\n$$\\begin{aligned} X &= (-2)^6 = 64 \\\\ Y &= -(2^6) = -64 \\end{aligned}$$\nKarena $64 > -64$, maka $X > Y$."
+      },
+      {
+        "id": "CPNS_TIU_01272",
+        "teks": "Diketahui $X = \\frac{19}{23}$ dan $Y = \\frac{23}{27}$. Hubungan yang tepat antara $X$ dan $Y$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$X = \\frac{1}{2}Y$",
+          "Hubungan $X$ dan $Y$ tidak dapat ditentukan"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Kedua pecahan bernilai positif, kurang dari $1$, dan memiliki selisih penyebut terhadap pembilang yang sama ($23 - 19 = 4$ dan $27 - 23 = 4$). Untuk pecahan positif kurang dari $1$ dengan selisih tetap, semakin besar angkanya maka nilainya semakin mendekati $1$ (semakin besar). Dapat dicek pula dengan kali silang: $19 \\times 27 = 513 < 23 \\times 23 = 529$, sehingga $X < Y$."
+      },
+      {
+        "id": "CPNS_TIU_01273",
+        "teks": "Diketahui bilangan real $x > 0$, dengan $X = x^2$ dan $Y = x^3$. Hubungan antara $X$ dan $Y$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$2X = Y$",
+          "Hubungan $X$ dan $Y$ tidak dapat ditentukan"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Lakukan uji 3 titik untuk $x > 0$:\n$$\\begin{aligned} x = 0{,}5 &\\Rightarrow X = 0{,}25 > Y = 0{,}125 \\\\ x = 1 &\\Rightarrow X = 1 = Y = 1 \\\\ x = 2 &\\Rightarrow X = 4 < Y = 8 \\end{aligned}$$\nKarena menghasilkan tanda pertidaksamaan yang berbeda-beda, hubungan $X$ dan $Y$ tidak dapat ditentukan."
+      },
+      {
+        "id": "CPNS_TIU_01274",
+        "teks": "Suatu proyek renovasi gedung ditargetkan selesai dalam $40$ hari oleh $24$ pekerja. Setelah bekerja selama $10$ hari, proyek terpaksa dihentikan selama $6$ hari akibat cuaca ekstrem. Agar proyek selesai tepat waktu, banyak pekerja tambahan yang diperlukan adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "4 orang",
+          "6 orang",
+          "8 orang",
+          "10 orang",
+          "12 orang"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Gunakan rumus cepat pekerja tambahan $T = \\frac{P \\cdot L_i}{S}$, dengan $P = 24$ pekerja, lama libur $L_i = 6$ hari, dan sisa hari efektif $S = 40 - 10 - 6 = 24$ hari:\n$$\\begin{aligned} T &= \\frac{24 \\times 6}{24} \\\\ &= 6 \\text{ orang} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01275",
+        "teks": "Ani dapat menyelesaikan penyusunan laporan keuangan dalam waktu $6$ jam, Budi dalam waktu $4$ jam, dan Cici dalam waktu $12$ jam. Apabila mereka bertiga bekerja bersama-sama, waktu yang dibutuhkan untuk menyelesaikan laporan tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "1 jam 30 menit",
+          "2 jam",
+          "2 jam 30 menit",
+          "3 jam",
+          "3 jam 20 menit"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Jumlahkan laju kerja ketiganya:\n$$\\begin{aligned} \\frac{1}{W} &= \\frac{1}{6} + \\frac{1}{4} + \\frac{1}{12} \\\\ &= \\frac{2 + 3 + 1}{12} \\\\ &= \\frac{6}{12} = \\frac{1}{2} \\\\ W &= 2 \\text{ jam} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01276",
+        "teks": "Andi berangkat mengendarai mobil dari Kota A menuju Kota B pukul $07.00$ dengan kecepatan rata-rata $60\\text{ km/jam}$. Setengah jam kemudian, Budi menyusul melalui jalur yang sama dengan kecepatan rata-rata $80\\text{ km/jam}$. Pada pukul berapakah Budi tepat menyusul Andi?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "08.30",
+          "08.45",
+          "09.00",
+          "09.15",
+          "09.30"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Hitung selisih jarak awal saat Budi mulai berangkat pukul $07.30$:\n$$\\begin{aligned} \\Delta S &= 60 \\times 0{,}5 = 30\\text{ km} \\\\ t_{\\text{susul}} &= \\frac{\\Delta S}{V_2 - V_1} = \\frac{30}{80 - 60} = \\frac{30}{20} = 1{,}5\\text{ jam} \\end{aligned}$$\nWaktu menyusul $= 07.30 + 1\\text{ jam } 30\\text{ menit} = 09.00$."
+      },
+      {
+        "id": "CPNS_TIU_01277",
+        "teks": "Sebuah toko memberikan diskon ganda sebesar $20\\% + 15\\%$ untuk tas kerja seharga $\\text{Rp}200.000$. Jumlah uang yang harus dibayar oleh pembeli adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Rp130.000",
+          "Rp132.000",
+          "Rp136.000",
+          "Rp140.000",
+          "Rp165.000"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Hitung persentase diskon total dengan rumus diskon ganda:\n$$\\begin{aligned} D_{\\text{total}} &= D_1 + D_2 - \\frac{D_1 \\times D_2}{100} \\\\ &= 20 + 15 - \\frac{20 \\times 15}{100} = 35 - 3 = 32\\% \\\\ \\text{Harga bayar} &= (100\\% - 32\\%) \\times 200.000 \\\\ &= 68\\% \\times 200.000 = \\text{Rp}136.000 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01278",
+        "teks": "Dari $40$ peserta pelatihan analisis data, terdapat $25$ orang yang mahir menggunakan Excel, $18$ orang mahir menggunakan Python, dan $5$ orang tidak mahir menggunakan keduanya. Banyak peserta yang mahir menggunakan Excel sekaligus Python adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "5 orang",
+          "6 orang",
+          "8 orang",
+          "10 orang",
+          "12 orang"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan prinsip inklusi-eksklusi himpunan $S = A + B - (A \\cap B) + \\text{Luar}$:\n$$\\begin{aligned} 40 &= 25 + 18 - x + 5 \\\\ 40 &= 48 - x \\\\ x &= 48 - 40 = 8\\text{ orang} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01279",
+        "teks": "Kalimat yang memiliki pola hubungan analogi yang sepadan dengan kalimat: 'Nelayan menggunakan jala untuk menangkap ikan di laut' adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Petani menggunakan sabit untuk memanen padi di sawah",
+          "Siswa membaca buku untuk membeli perlengkapan di toko",
+          "Dokter memeriksa pasien untuk membangun gedung di kota",
+          "Koki memasak sayur untuk menanam pohon di hutan",
+          "Pilot mengemudikan pesawat untuk memperbaiki jalan di desa"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Pola hubungan pada kalimat soal adalah: [Profesi] menggunakan [Alat kerja] untuk [Aktivitas utama terhadap objek] di [Lokasi kerja]. Hanya 'Petani (profesi) menggunakan sabit (alat) untuk memanen padi (aktivitas utama terhadap objek) di sawah (lokasi)' yang memenuhi pola hubungan tersebut secara tepat."
+      },
+      {
+        "id": "CPNS_TIU_01280",
+        "teks": "Dalam laporan evaluasi kinerja anggaran, tim pemeriksa mencantumkan *nisbah* antara biaya operasional dan hasil capaian program. Makna kata *nisbah* yang tepat berdasarkan KBBI adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Selisih kekurangan",
+          "Perbandingan atau rasio",
+          "Perulangan bertahap",
+          "Kesesuaian prosedur",
+          "Rincian pengeluaran"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Berdasarkan KBBI, kata 'nisbah' bermakna perbandingan atau rasio. Sementara itu, perulangan bertahap dipadankan dengan kata 'iterasi'."
+      },
+      {
+        "id": "CPNS_TIU_01281",
+        "teks": "Diketahui premis-premis berikut:\nPremis 1: Jika sistem diperbarui, maka akses layanan menjadi lebih cepat.\nPremis 2: Jika akses layanan menjadi lebih cepat, maka kepuasan warga meningkat.\nPremis 3: Kepuasan warga tidak meningkat.\n\nSimpulan yang sah adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Sistem diperbarui",
+          "Akses layanan menjadi lebih cepat",
+          "Sistem tidak diperbarui",
+          "Sistem diperbarui tetapi akses layanan tetap lambat",
+          "Tidak dapat ditarik kesimpulan yang pasti"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan silogisme hipotetis dari Premis 1 ($p \\rightarrow q$) dan Premis 2 ($q \\rightarrow r$), sehingga diperoleh $p \\rightarrow r$ ('Jika sistem diperbarui, maka kepuasan warga meningkat'). Dengan Premis 3 ($\\sim r$) dan kaidah Modus Tollens, disimpulkan $\\sim p$, yaitu 'Sistem tidak diperbarui'."
+      },
+      {
+        "id": "CPNS_TIU_01282",
+        "teks": "Diketahui premis-premis berikut:\nPremis 1: Berkas pengajuan diproses melalui loket daring atau loket tatap muka.\nPremis 2: Hari ini loket tatap muka tidak melayani pengajuan berkas.\n\nSimpulan yang sah adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Berkas pengajuan tidak diproses sama sekali hari ini",
+          "Berkas pengajuan diproses melalui loket daring",
+          "Loket daring juga tidak melayani pengajuan berkas",
+          "Sebagian berkas diproses melalui loket tatap muka",
+          "Jika loket tatap muka tutup, maka loket daring ikut ditutup"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Bentuk premis mengikuti kaidah silogisme disjungtif: $p \\lor q$ dan $\\sim q$, yang menghasilkan simpulan sah $p$ ('Berkas pengajuan diproses melalui loket daring')."
+      },
+      {
+        "id": "CPNS_TIU_01283",
+        "teks": "Negasi yang tepat dari pernyataan majemuk 'Pegawai hadir tepat waktu dan mengenakan seragam dinas' adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Pegawai tidak hadir tepat waktu dan tidak mengenakan seragam dinas",
+          "Pegawai hadir tepat waktu atau tidak mengenakan seragam dinas",
+          "Pegawai tidak hadir tepat waktu atau tidak mengenakan seragam dinas",
+          "Jika pegawai tidak hadir tepat waktu, maka ia tidak mengenakan seragam dinas",
+          "Pegawai hadir tepat waktu tetapi tidak mengenakan seragam dinas"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Berdasarkan Hukum De Morgan, ingkaran dari konjungsi $\\sim(p \\land q)$ ekuivalen dengan $\\sim p \\lor \\sim q$. Jadi, negasinya adalah 'Pegawai tidak hadir tepat waktu atau tidak mengenakan seragam dinas'."
+      },
+      {
+        "id": "CPNS_TIU_01284",
+        "teks": "Diketahui dua premis berikut:\nPremis 1: Tidak ada pegawai unit A yang menguasai bahasa Arab.\nPremis 2: Tidak ada penguasaan bahasa Arab yang menjadi syarat administrasi staf umum.\n\nSimpulan yang tepat berdasarkan kedua premis tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Semua pegawai unit A memenuhi syarat administrasi staf umum",
+          "Sebagian pegawai unit A tidak memenuhi syarat administrasi staf umum",
+          "Tidak ada pegawai unit A yang menjadi staf umum",
+          "Semua staf umum berasal dari pegawai unit A",
+          "Tidak dapat ditarik kesimpulan yang sah dari kedua premis tersebut"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Dalam kaidah silogisme kategoris, dua premis yang sama-sama bersifat negatif ('Tidak ada...' dan 'Tidak ada...') tidak dapat menghasilkan kesimpulan yang sah."
+      },
+      {
+        "id": "CPNS_TIU_01285",
+        "teks": "Lima pegawai (A, B, C, D, dan E) mendapat jadwal piket harian dari Senin hingga Jumat, masing-masing satu hari, dengan aturan:\n1) A piket tepat satu hari sebelum B.\n2) C piket pada hari Rabu.\n3) D tidak piket pada hari Senin maupun hari Jumat.\n4) E piket pada hari setelah C.\n\nPegawai yang bertugas piket pada hari Kamis adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Dari syarat (2), Rabu = C. Karena E piket setelah C (syarat 4), maka E hanya mungkin menempati Kamis atau Jumat. Syarat (1) mengharuskan (A, B) menempati dua hari berurutan. Jika (A, B) diletakkan di Kamis-Jumat, maka tidak ada tempat untuk E setelah C. Jadi (A, B) harus menempati Senin-Selasa. Tersisa Kamis dan Jumat untuk D dan E. Karena D tidak di Jumat (syarat 3), maka Kamis = D dan Jumat = E."
+      },
+      {
+        "id": "CPNS_TIU_01286",
+        "teks": "Nilai dari $0{,}111\\dots \\times 72 + 0{,}2727\\dots \\times 55$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "19",
+          "21",
+          "23",
+          "25",
+          "27"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Ubah desimal berulang menjadi pecahan biasa: $0{,}111\\dots = \\frac{1}{9}$ dan $0{,}2727\\dots = \\frac{27}{99} = \\frac{3}{11}$.\n$$\\begin{aligned} 0{,}111\\dots \\times 72 + 0{,}2727\\dots \\times 55 &= \\frac{1}{9} \\times 72 + \\frac{3}{11} \\times 55 \\\\ &= 8 + (3 \\times 5) \\\\ &= 8 + 15 \\\\ &= 23 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01287",
+        "teks": "Nilai dari $8\\frac{1}{3}\\% \\times 240 + 6{,}25\\% \\times 320$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "32",
+          "36",
+          "40",
+          "44",
+          "48"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan pecahan istimewa: $8\\frac{1}{3}\\% = \\frac{1}{12}$ dan $6{,}25\\% = \\frac{1}{16}$.\n$$\\begin{aligned} 8\\frac{1}{3}\\% \\times 240 + 6{,}25\\% \\times 320 &= \\frac{1}{12} \\times 240 + \\frac{1}{16} \\times 320 \\\\ &= 20 + 20 \\\\ &= 40 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01288",
+        "teks": "Diketahui bilangan real $x < 0$, dengan $X = x^3$ dan $Y = x^2$. Manakah hubungan yang benar antara $X$ dan $Y$?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$X = -Y$",
+          "Hubungan $X$ dan $Y$ tidak dapat ditentukan"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Karena $x < 0$ (bilangan negatif), maka perpangkatan ganjil $X = x^3$ selalu bernilai negatif ($X < 0$), sedangkan perpangkatan genap $Y = x^2$ selalu bernilai positif ($Y > 0$). Oleh karena itu, pasti berlaku $X < Y$."
+      },
+      {
+        "id": "CPNS_TIU_01289",
+        "teks": "Diketahui $X = \\sqrt{16} + \\sqrt{9}$ dan $Y = \\sqrt{16 + 9}$. Hubungan antara $X$ dan $Y$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$X = 2Y$",
+          "Hubungan $X$ dan $Y$ tidak dapat ditentukan"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Hitung masing-masing nilai:\n$$\\begin{aligned} X &= \\sqrt{16} + \\sqrt{9} = 4 + 3 = 7 \\\\ Y &= \\sqrt{16 + 9} = \\sqrt{25} = 5 \\end{aligned}$$\nKarena $7 > 5$, maka $X > Y$."
+      },
+      {
+        "id": "CPNS_TIU_01290",
+        "teks": "Suku berikutnya dari barisan bilangan $3, 5, 8, 13, 21, 34, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "47",
+          "52",
+          "55",
+          "58",
+          "63"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Barisan tersebut merupakan pola Fibonacci, di mana setiap suku merupakan penjumlahan dua suku tepat sebelumnya:\n$$\\begin{aligned} 3 + 5 &= 8 \\\\ 5 + 8 &= 13 \\\\ 8 + 13 &= 21 \\\\ 13 + 21 &= 34 \\\\ 21 + 34 &= 55 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01291",
+        "teks": "Suku berikutnya dari barisan bilangan $4, 7, 13, 22, 34, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "46",
+          "48",
+          "49",
+          "51",
+          "52"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Barisan menggunakan pola bertingkat dua dengan beda tingkat kedua tetap $+3$:\n$$\\begin{aligned} \\text{Suku} &: 4, \\; 7, \\; 13, \\; 22, \\; 34 \\\\ \\text{Selisih 1} &: +3, \\; +6, \\; +9, \\; +12 \\; (\\text{berikutnya } +15) \\\\ \\text{Suku ke-6} &= 34 + 15 = 49 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01292",
+        "teks": "Suku berikutnya dari barisan bilangan $\\frac{1}{2}, 1, \\frac{3}{2}, 2, \\frac{5}{2}, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$\\frac{7}{2}$",
+          "$3$",
+          "$\\frac{5}{3}$",
+          "$4$",
+          "$\\frac{9}{2}$"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Ubah semua suku berpenyebut $2$: $\\frac{1}{2}, \\frac{2}{2}, \\frac{3}{2}, \\frac{4}{2}, \\frac{5}{2}, \\dots$. Setiap suku bertambah $\\frac{1}{2}$, sehingga suku berikutnya adalah $\\frac{6}{2} = 3$."
+      },
+      {
+        "id": "CPNS_TIU_01293",
+        "teks": "Jarak antara Kota P dan Kota Q adalah $210\\text{ km}$. Pada pukul $08.00$, mobil A berangkat dari Kota P menuju Kota Q dengan kecepatan rata-rata $60\\text{ km/jam}$. Pada waktu yang sama, mobil B berangkat dari Kota Q menuju Kota P melalui jalur yang sama dengan kecepatan rata-rata $80\\text{ km/jam}$. Pada pukul berapakah kedua mobil berpapasan?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "09.00",
+          "09.15",
+          "09.30",
+          "09.45",
+          "10.00"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan rumus waktu berpapasan dengan jam berangkat sama:\n$$\\begin{aligned} t_{\\text{papasan}} &= \\frac{S}{V_1 + V_2} \\\\ &= \\frac{210}{60 + 80} = \\frac{210}{140} = 1{,}5\\text{ jam} \\end{aligned}$$\nWaktu berpapasan $= 08.00 + 1\\text{ jam } 30\\text{ menit} = 09.30$."
+      },
+      {
+        "id": "CPNS_TIU_01294",
+        "teks": "Pak Budi menabung uang sebesar $\\text{Rp}5.000.000$ di sebuah bank dengan suku bunga tunggal $6\\%$ per tahun. Jumlah seluruh tabungan Pak Budi setelah $8$ bulan adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Rp5.150.000",
+          "Rp5.200.000",
+          "Rp5.240.000",
+          "Rp5.300.000",
+          "Rp5.400.000"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Hitung bunga tunggal $B = M \\cdot i \\cdot t$:\n$$\\begin{aligned} B &= 5.000.000 \\times \\frac{6}{100} \\times \\frac{8}{12} \\\\ &= 300.000 \\times \\frac{2}{3} = \\text{Rp}200.000 \\\\ \\text{Total tabungan} &= 5.000.000 + 200.000 = \\text{Rp}5.200.000 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01295",
+        "teks": "Rata-rata nilai ujian $15$ peserta kelompok A adalah $80$, sedangkan rata-rata nilai ujian $5$ peserta kelompok B adalah $88$. Rata-rata nilai gabungan seluruh peserta tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "81",
+          "82",
+          "83",
+          "84",
+          "85"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Gunakan rumus rata-rata gabungan:\n$$\\begin{aligned} \\bar{x}_{\\text{gab}} &= \\frac{n_1 \\bar{x}_1 + n_2 \\bar{x}_2}{n_1 + n_2} \\\\ &= \\frac{15(80) + 5(88)}{15 + 5} \\\\ &= \\frac{1.200 + 440}{20} = \\frac{1.640}{20} = 82 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01296",
+        "teks": "Seorang peternak memiliki persediaan pakan yang cukup untuk $30$ ekor sapi selama $12$ hari. Jika peternak tersebut menjual $6$ ekor sapinya, maka persediaan pakan yang ada akan habis dalam waktu ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "10 hari",
+          "14 hari",
+          "15 hari",
+          "16 hari",
+          "18 hari"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Banyak sapi dan lama habis pakan merupakan perbandingan berbalik nilai. Sisa sapi $= 30 - 6 = 24$ ekor.\n$$\\begin{aligned} 30 \\times 12 &= 24 \\times h \\\\ h &= \\frac{360}{24} = 15\\text{ hari} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01297",
+        "teks": "Sebuah kapal berlayar dari pelabuhan ke arah utara sejauh $12\\text{ km}$, lalu berbelok ke arah timur sejauh $16\\text{ km}$. Jarak terpendek kapal tersebut dari titik awal keberangkatan adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "18 km",
+          "20 km",
+          "24 km",
+          "26 km",
+          "28 km"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Perpindahan ke utara dan timur membentuk segitiga siku-siku. Gunakan Tripel Pythagoras ($3\\text{-}4\\text{-}5$ dikalikan $4$):\n$$\\begin{aligned} s &= \\sqrt{12^2 + 16^2} \\\\ &= \\sqrt{144 + 256} = \\sqrt{400} = 20\\text{ km} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01298",
+        "teks": "Dua buah dadu bersisi enam dilempar bersama-sama sebanyak satu kali. Peluang munculnya mata dadu berjumlah $9$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$\\frac{1}{12}$",
+          "$\\frac{1}{9}$",
+          "$\\frac{1}{6}$",
+          "$\\frac{5}{36}$",
+          "$\\frac{2}{9}$"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Total ruang sampel pelemparan dua dadu adalah $n(S) = 6 \\times 6 = 36$. Pasangan mata dadu yang berjumlah $9$ adalah $(3,6), (4,5), (5,4), (6,3)$, sehingga $n(A) = 4$.\n$$\\begin{aligned} P(A) &= \\frac{n(A)}{n(S)} = \\frac{4}{36} = \\frac{1}{9} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01299",
+        "teks": "KUAS : PELUKIS = PAHAT : ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Pemahat",
+          "Penyanyi",
+          "Pustakawan",
+          "Pelayar",
+          "Penjahit"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Jembatan hubungan kedua pasangan kata adalah [Alat kerja utama] digunakan oleh [Profesi]. Kuas adalah alat kerja utama pelukis, sebagaimana pahat adalah alat kerja utama pemahat."
+      },
+      {
+        "id": "CPNS_TIU_01300",
+        "teks": "BAIT : PUISI = ADEGAN : ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Lagu",
+          "Drama",
+          "Lukisan",
+          "Patung",
+          "Kamus"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Hubungan kedua pasangan kata adalah [Bagian penyusun] membentuk [Karya utuh]. Bait merupakan bagian penyusun puisi, sedangkan adegan merupakan bagian penyusun drama."
+      },
+      {
+        "id": "CPNS_TIU_01301",
+        "teks": "KERING : LEMBAP = BISING : ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Ramai",
+          "Gaduh",
+          "Sunyi",
+          "Nyaring",
+          "Riuh"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Hubungan kedua pasangan kata adalah antonim (lawan kata). Lawan kata dari kering adalah lembap, sedangkan lawan kata dari bising adalah sunyi."
+      },
+      {
+        "id": "CPNS_TIU_01302",
+        "teks": "APOTEK : OBAT = PUSTAKA : ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Resep",
+          "Buku",
+          "Pasien",
+          "Dokter",
+          "Laboratorium"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Hubungan kedua pasangan kata adalah [Tempat penyimpanan/layanan] menyediakan [Objek utama]. Apotek menyediakan obat, sedangkan pustaka (perpustakaan) menyediakan buku."
+      },
+      {
+        "id": "CPNS_TIU_01303",
+        "teks": "BENSIN : MOBIL = BATERAI : ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Layar",
+          "Senter",
+          "Kabel",
+          "Lampu minyak",
+          "Meja"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Hubungan kedua pasangan kata adalah [Sumber energi] menggerakkan/menghidupkan [Perangkat]. Bensin menjadi sumber energi mobil, sedangkan baterai menjadi sumber energi senter."
+      },
+      {
+        "id": "CPNS_TIU_01304",
+        "teks": "Kalimat yang memiliki pola hubungan analogi sepadan dengan kalimat 'Arsitek merancang gambar bangunan menggunakan penggaris' adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Koki meracik bumbu masakan menggunakan wajan",
+          "Polisi mengatur lalu lintas menggunakan peluit",
+          "Penjahit mengukur panjang kain menggunakan meteran",
+          "Petani menjual hasil panen menggunakan truk",
+          "Siswa membaca buku pelajaran menggunakan tas"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Pola kalimat soal adalah [Profesi] melakukan [tindakan persiapan teknis: merancang/mengukur] terhadap [objek karya/bahan] menggunakan [alat ukur]. 'Penjahit mengukur panjang kain menggunakan meteran' memiliki kesepadanan tindakan teknis persiapan serta alat ukur yang paling tepat."
+      },
+      {
+        "id": "CPNS_TIU_01305",
+        "teks": "Dalam dokumen kajian kebijakan, pengamat menyebut bahwa penyebab utama kebocoran anggaran masih bersifat *elusif* karena tersebar di berbagai pos kecil. Makna kata *elusif* sesuai KBBI adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Sangat mudah ditemukan",
+          "Sukar dipahami atau sukar ditangkap secara pasti",
+          "Bersifat terbuka dan transparan",
+          "Sudah terbukti secara hukum",
+          "Berulang secara teratur"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Berdasarkan KBBI, kata serapan baku 'elusif' berarti sukar dipahami, sukar diartikan, atau sulit ditangkap/diidentifikasi secara pasti."
+      },
+      {
+        "id": "CPNS_TIU_01306",
+        "teks": "Tim pengembang melakukan beberapa kali *iterasi* desain antarmuka sebelum aplikasi layanan publik diluncurkan. Makna kata *iterasi* menurut KBBI adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Penghapusan fitur lama",
+          "Perulangan proses secara bertahap untuk perbaikan",
+          "Penghentian sementara sistem",
+          "Pemindahan server pusat",
+          "Pengujian keamanan jaringan"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Dalam KBBI, 'iterasi' bermakna perulangan (proses melakukan sesuatu secara berulang-ulang untuk mencapai hasil yang lebih baik)."
+      },
+      {
+        "id": "CPNS_TIU_01307",
+        "teks": "Setiap instansi pemerintah dituntut menggunakan perangkat lunak *mutakhir* guna mempercepat pelayanan berbasis elektronik. Makna kata *mutakhir* yang tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Kuno dan sederhana",
+          "Terbaru atau paling modern",
+          "Sementara dan darurat",
+          "Terbatas dan tertutup",
+          "Mahal dan rumit"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Menurut KBBI, 'mutakhir' berarti terakhir, terbaru, atau paling modern."
+      },
+      {
+        "id": "CPNS_TIU_01308",
+        "teks": "Jika berkas pendaftaran lengkap, maka peserta lolos verifikasi administrasi. Ternyata Raka tidak lolos verifikasi administrasi. Simpulan yang sah adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Berkas pendaftaran Raka lengkap",
+          "Berkas pendaftaran Raka tidak lengkap",
+          "Raka tetap mengikuti ujian seleksi",
+          "Sebagian berkas Raka sudah diperiksa",
+          "Jika Raka tidak lolos, maka berkasnya pasti lengkap"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Premis berbentuk $p \\rightarrow q$ dan $\\sim q$. Berdasarkan kaidah Modus Tollens, simpulan yang sah adalah $\\sim p$, yaitu 'Berkas pendaftaran Raka tidak lengkap'."
+      },
+      {
+        "id": "CPNS_TIU_01309",
+        "teks": "Pernyataan 'Jika hujan turun deras, maka jalan raya tergenang air' memiliki nilai kebenaran yang setara (ekuivalen) dengan pernyataan ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Jika jalan raya tergenang air, maka hujan turun deras",
+          "Jika hujan tidak turun deras, maka jalan raya tidak tergenang air",
+          "Jika jalan raya tidak tergenang air, maka hujan tidak turun deras",
+          "Hujan turun deras dan jalan raya tidak tergenang air",
+          "Jalan raya tergenang air atau hujan tidak turun deras"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Implikasi $p \\rightarrow q$ selalu ekuivalen dengan kontraposisinya yaitu $\\sim q \\rightarrow \\sim p$: 'Jika jalan raya tidak tergenang air, maka hujan tidak turun deras'."
+      },
+      {
+        "id": "CPNS_TIU_01310",
+        "teks": "Negasi yang tepat dari pernyataan 'Semua peserta hadir tepat waktu atau panitia menunda pembukaan acara' adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Ada peserta tidak hadir tepat waktu dan panitia tidak menunda pembukaan acara",
+          "Semua peserta tidak hadir tepat waktu atau panitia tidak menunda pembukaan acara",
+          "Ada peserta hadir tepat waktu dan panitia menunda pembukaan acara",
+          "Jika ada peserta tidak hadir tepat waktu, maka panitia menunda pembukaan acara",
+          "Semua peserta tidak hadir tepat waktu dan panitia menunda pembukaan acara"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Gunakan Hukum De Morgan untuk disjungsi $\\sim(p \\lor q) \\equiv \\sim p \\land \\sim q$, dengan negasi kuantor universal 'Semua $P$' adalah 'Ada/Beberapa tidak $P$'. Jadi negasinya adalah 'Ada peserta tidak hadir tepat waktu dan panitia tidak menunda pembukaan acara'."
+      },
+      {
+        "id": "CPNS_TIU_01311",
+        "teks": "Semua pegawai unit pelayanan wajib mengenakan tanda pengenal resmi. Semua pemilik tanda pengenal resmi berhak mengakses ruang arsip terbatas. Simpulan yang tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Sebagian pegawai unit pelayanan berhak mengakses ruang arsip terbatas",
+          "Semua yang berhak mengakses ruang arsip terbatas adalah pegawai unit pelayanan",
+          "Semua pegawai unit pelayanan berhak mengakses ruang arsip terbatas",
+          "Tidak ada pegawai unit pelayanan yang boleh masuk ruang arsip terbatas",
+          "Sebagian pemilik tanda pengenal bukan pegawai unit pelayanan"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Kedua premis bersifat universal afirmatif dengan penengah 'tanda pengenal resmi' (silogisme kategoris Barbara: Semua $A$ adalah $B$, Semua $B$ adalah $C$ $\\Rightarrow$ Semua $A$ adalah $C$). Jadi, semua pegawai unit pelayanan berhak mengakses ruang arsip terbatas."
+      },
+      {
+        "id": "CPNS_TIU_01312",
+        "teks": "Semua peserta diklat menguasai aplikasi pengolah kata. Sebagian peserta diklat berasal dari dinas kesehatan. Simpulan yang paling tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Semua yang berasal dari dinas kesehatan menguasai aplikasi pengolah kata",
+          "Sebagian yang berasal dari dinas kesehatan tidak menguasai aplikasi pengolah kata",
+          "Sebagian peserta diklat yang berasal dari dinas kesehatan menguasai aplikasi pengolah kata",
+          "Tidak ada peserta dari dinas kesehatan yang menguasai aplikasi pengolah kata",
+          "Semua peserta diklat berasal dari dinas kesehatan"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Kombinasi premis universal ('Semua...') dan partikular ('Sebagian...') menghasilkan simpulan partikular ('Sebagian...'). Karena semua peserta diklat menguasai aplikasi pengolah kata, maka sebagian peserta diklat yang berasal dari dinas kesehatan pasti menguasai aplikasi pengolah kata."
+      },
+      {
+        "id": "CPNS_TIU_01313",
+        "teks": "Sebagian karyawan perusahaan X menyukai kopi hitam. Sebagian karyawan perusahaan X gemar berolahraga lari pagi. Simpulan yang sah adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Semua karyawan perusahaan X yang menyukai kopi hitam gemar lari pagi",
+          "Sebagian karyawan perusahaan X yang menyukai kopi hitam pasti tidak gemar lari pagi",
+          "Tidak ada karyawan perusahaan X yang menyukai kopi hitam dan lari pagi",
+          "Semua karyawan perusahaan X gemar lari pagi atau menyukai kopi hitam",
+          "Tidak dapat ditarik kesimpulan pasti mengenai irisan penyuka kopi hitam dan penggemar lari pagi"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Dua premis partikular afirmatif ('Sebagian...' dan 'Sebagian...') tidak memberikan informasi apakah kedua himpunan bagian tersebut saling beririsan atau terpisah, sehingga tidak dapat ditarik kesimpulan yang sah."
+      },
+      {
+        "id": "CPNS_TIU_01314",
+        "teks": "Lima pelari (A, B, C, D, dan E) mengikuti lomba lari dengan catatan waktu finis berurutan tanpa seri:\n1) A mencapai garis finis tepat sebelum B.\n2) C mencapai garis finis lebih lambat daripada D, tetapi lebih cepat daripada E.\n3) D mencapai garis finis setelah B.\n\nPelari yang menempati urutan ketiga adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Susun urutan dari tercepat (1) ke terlambat (5):\n- Dari (1): A tepat sebelum B ($A, B$).\n- Dari (3): D setelah B ($B < D$).\n- Dari (2): C setelah D dan sebelum E ($D < C < E$).\nUrutan lengkap dari tercepat hingga terlambat: A (1), B (2), D (3), C (4), E (5). Jadi urutan ketiga adalah D."
+      },
+      {
+        "id": "CPNS_TIU_01315",
+        "teks": "Dalam sebuah kantor, lima mata acara pelatihan (Komunikasi, Etika, Data, Hukum, dan Layanan) dijadwalkan berurutan dari sesi 1 hingga sesi 5:\n1) Sesi Data harus dilaksanakan tepat setelah sesi Etika.\n2) Sesi Hukum tidak boleh berada di sesi 1 maupun sesi 5.\n3) Sesi Layanan dilaksanakan pada sesi 1.\n4) Sesi Komunikasi dilaksanakan setelah sesi Data.\n5) Sesi Etika dilaksanakan tepat setelah sesi Layanan.\n\nPelatihan apakah yang dijadwalkan pada sesi 3?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Komunikasi",
+          "Etika",
+          "Data",
+          "Hukum",
+          "Layanan"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Dari syarat (3) dan (5), sesi 1 = Layanan dan sesi 2 = Etika. Dari syarat (1), Data tepat setelah Etika sehingga sesi 3 = Data. Dari syarat (2) dan (4), Hukum tidak di sesi 5 dan Komunikasi setelah Data, maka sesi 4 = Hukum dan sesi 5 = Komunikasi. Jadi, pelatihan pada sesi 3 adalah Data."
+      },
+      {
+        "id": "CPNS_TIU_01316",
+        "teks": "Enam mahasiswa (P, Q, R, S, T, dan U) duduk mengelilingi meja bundar dengan jarak sama:\n1) P duduk berhadapan langsung dengan S.\n2) Q duduk tepat di sebelah kanan P.\n3) U duduk tepat di sebelah kiri P.\n4) R tidak duduk di sebelah Q.\n\nMahasiswa yang duduk berhadapan langsung dengan Q adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "P",
+          "R",
+          "S",
+          "T",
+          "U"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Pada meja bundar 6 kursi, tempatkan P di posisi jam 6 dan S di jam 12 (berhadapan). Sebelah kanan P (jam 4) ditempati Q, dan sebelah kiri P (jam 8) ditempati U. Tersisa kursi jam 2 (sebelah Q) dan jam 10 (sebelah U) untuk R dan T. Karena R tidak duduk di sebelah Q (syarat 4), maka R menempati kursi jam 10 dan T di jam 2. Kursi yang berhadapan langsung dengan Q (jam 4) adalah jam 10, yaitu R."
+      },
+      {
+        "id": "CPNS_TIU_01317",
+        "teks": "Seorang kurir harus mengantar paket ke lima kantor (K, L, M, N, dan O) dalam satu rute lurus searah dari barat ke timur:\n1) Kantor L berada di sebelah timur K, tetapi di sebelah barat M.\n2) Kantor N berada tepat di sebelah barat K.\n3) Kantor O berada paling timur.\n\nKantor yang berada tepat di urutan kedua dari barat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Kantor K",
+          "Kantor L",
+          "Kantor M",
+          "Kantor N",
+          "Kantor O"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Susun dari barat ke timur:\n- N tepat di sebelah barat K ($N, K$).\n- L di timur K dan di barat M ($K < L < M$).\n- O paling timur.\nUrutan lengkap dari barat ke timur: N (1), K (2), L (3), M (4), O (5). Jadi kantor kedua dari barat adalah K."
+      },
+      {
+        "id": "CPNS_TIU_01318",
+        "teks": "Dari lima calon anggota tim audit (A, B, C, D, dan E), akan dipilih tepat tiga orang dengan ketentuan:\n1) Jika A dipilih, maka B juga harus dipilih.\n2) C dan D tidak dapat dipilih bersamaan.\n3) Jika E dipilih, maka D tidak dipilih.\n\nJika A dan E terpilih sebagai anggota tim, siapakah anggota ketiga yang pasti terpilih?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "B",
+          "C",
+          "D",
+          "A",
+          "E"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Karena A terpilih, berdasarkan syarat (1) B wajib ikut terpilih. Karena sudah ada 3 orang (A, E, B), maka anggota ketiga yang pasti terpilih adalah B. (Syarat 3 terpenuhi karena D tidak terpilih)."
+      },
+      {
+        "id": "CPNS_TIU_01319",
+        "teks": "Nilai dari $87{,}5\\% \\times 640 - 12{,}5\\% \\times 480$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "460",
+          "480",
+          "500",
+          "520",
+          "540"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan pecahan istimewa $87{,}5\\% = \\frac{7}{8}$ dan $12{,}5\\% = \\frac{1}{8}$:\n$$\\begin{aligned} 87{,}5\\% \\times 640 - 12{,}5\\% \\times 480 &= \\frac{7}{8} \\times 640 - \\frac{1}{8} \\times 480 \\\\ &= (7 \\times 80) - 60 \\\\ &= 560 - 60 \\\\ &= 500 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01320",
+        "teks": "Nilai dari $0{,}3636\\dots \\times 88 + 0{,}222\\dots \\times 63$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "42",
+          "44",
+          "46",
+          "48",
+          "50"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Ubah desimal berulang menjadi pecahan biasa: $0{,}3636\\dots = \\frac{36}{99} = \\frac{4}{11}$ dan $0{,}222\\dots = \\frac{2}{9}$.\n$$\\begin{aligned} 0{,}3636\\dots \\times 88 + 0{,}222\\dots \\times 63 &= \\frac{4}{11} \\times 88 + \\frac{2}{9} \\times 63 \\\\ &= (4 \\times 8) + (2 \\times 7) \\\\ &= 32 + 14 \\\\ &= 46 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01321",
+        "teks": "Hasil dari $33\\frac{1}{3}\\% \\times 270 + 16\\frac{2}{3}\\% \\times 180$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "100",
+          "110",
+          "120",
+          "130",
+          "140"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan pecahan istimewa $33\\frac{1}{3}\\% = \\frac{1}{3}$ dan $16\\frac{2}{3}\\% = \\frac{1}{6}$:\n$$\\begin{aligned} 33\\frac{1}{3}\\% \\times 270 + 16\\frac{2}{3}\\% \\times 180 &= \\frac{1}{3} \\times 270 + \\frac{1}{6} \\times 180 \\\\ &= 90 + 30 \\\\ &= 120 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01322",
+        "teks": "Nilai dari $32\\% \\times 25 + 48\\% \\times 50$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "28",
+          "30",
+          "32",
+          "34",
+          "36"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan sifat komutatif persen ($A\\% \\times B = B\\% \\times A$):\n$$\\begin{aligned} 32\\% \\times 25 + 48\\% \\times 50 &= 25\\% \\times 32 + 50\\% \\times 48 \\\\ &= \\frac{1}{4} \\times 32 + \\frac{1}{2} \\times 48 \\\\ &= 8 + 24 \\\\ &= 32 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01323",
+        "teks": "Nilai dari $\\frac{85^2 - 15^2}{85 + 15}$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "60",
+          "65",
+          "70",
+          "75",
+          "80"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan identitas selisih kuadrat $a^2 - b^2 = (a + b)(a - b)$:\n$$\\begin{aligned} \\frac{85^2 - 15^2}{85 + 15} &= \\frac{(85 + 15)(85 - 15)}{85 + 15} \\\\ &= 85 - 15 \\\\ &= 70 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01324",
+        "teks": "Hasil dari $545^2 - 455^2$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "80.000",
+          "85.000",
+          "90.000",
+          "95.000",
+          "100.000"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan identitas aljabar $a^2 - b^2 = (a + b)(a - b)$:\n$$\\begin{aligned} 545^2 - 455^2 &= (545 + 455)(545 - 455) \\\\ &= 1.000 \\times 90 \\\\ &= 90.000 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01325",
+        "teks": "Angka satuan dari hasil penjumlahan $2^{2027} + 8^{2025}$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "2",
+          "4",
+          "6",
+          "8",
+          "0"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Cari pola berulang angka satuan (periode 4):\n$$\\begin{aligned} 2^n &: 2, 4, 8, 6, \\dots \\quad (2027 \\bmod 4 = 3 \\Rightarrow \\text{satuan } 2^3 = 8) \\\\ 8^n &: 8, 4, 2, 6, \\dots \\quad (2025 \\bmod 4 = 1 \\Rightarrow \\text{satuan } 8^1 = 8) \\\\ \\text{Jumlah satuan} &= 8 + 8 = 16 \\Rightarrow \\text{angka satuan } 6 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01326",
+        "teks": "Nilai dari $\\sqrt[3]{110.592}$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "42",
+          "44",
+          "46",
+          "48",
+          "52"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Pisahkan tiga digit dari belakang: $110 \\mid 592$.\n$$\\begin{aligned} \\text{Puluhan} &: 4^3 = 64 \\le 110 < 5^3 = 125 \\Rightarrow 4 \\\\ \\text{Satuan} &: \\text{angka akhir } 2 \\text{ berpasangan dengan } 8 \\; (8^3 = 512) \\\\ \\sqrt[3]{110.592} &= 48 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01327",
+        "teks": "Suku berikutnya dari barisan bilangan $5, 11, 19, 29, 41, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "51",
+          "53",
+          "55",
+          "57",
+          "59"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Barisan menggunakan pola bertingkat dua dengan beda tingkat kedua tetap $+2$:\n$$\\begin{aligned} \\text{Suku} &: 5, \\; 11, \\; 19, \\; 29, \\; 41 \\\\ \\text{Selisih 1} &: +6, \\; +8, \\; +10, \\; +12 \\; (\\text{berikutnya } +14) \\\\ \\text{Suku ke-6} &= 41 + 14 = 55 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01328",
+        "teks": "Dua suku berikutnya dari barisan bilangan $3, 18, 6, 15, 12, 12, 24, 9, \\dots, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "36, 6",
+          "48, 6",
+          "48, 3",
+          "30, 6",
+          "42, 3"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Barisan menggunakan pola dua larik selang-seling:\n$$\\begin{aligned} \\text{Larik ganjil} &: 3, 6, 12, 24, \\dots \\; (\\times 2) \\Rightarrow 24 \\times 2 = 48 \\\\ \\text{Larik genap} &: 18, 15, 12, 9, \\dots \\; (-3) \\Rightarrow 9 - 3 = 6 \\end{aligned}$$\nJadi, dua suku berikutnya adalah $48, 6$."
+      },
+      {
+        "id": "CPNS_TIU_01329",
+        "teks": "Dua suku berikutnya dari barisan bilangan $10, 12, 15, 10, 16, 18, 10, 20, 21, 10, \\dots, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "22, 24",
+          "24, 24",
+          "24, 23",
+          "22, 25",
+          "26, 24"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Barisan menggunakan pola tiga larik:\n$$\\begin{aligned} \\text{Larik 1} &: 10, 10, 10, 10 \\; (\\text{tetap}) \\\\ \\text{Larik 2} &: 12, 16, 20, \\dots \\; (+4) \\Rightarrow 20 + 4 = 24 \\\\ \\text{Larik 3} &: 15, 18, 21, \\dots \\; (+3) \\Rightarrow 21 + 3 = 24 \\end{aligned}$$\nJadi, dua suku berikutnya adalah $24, 24$."
+      },
+      {
+        "id": "CPNS_TIU_01330",
+        "teks": "Suku berikutnya dari barisan bilangan $2, 3, 5, 8, 13, 21, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "29",
+          "32",
+          "34",
+          "35",
+          "37"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Barisan mengikuti pola Fibonacci, di mana setiap suku adalah jumlah dua suku tepat sebelumnya:\n$$\\begin{aligned} 2 + 3 &= 5 \\\\ 3 + 5 &= 8 \\\\ 5 + 8 &= 13 \\\\ 8 + 13 &= 21 \\\\ 13 + 21 &= 34 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01331",
+        "teks": "Suku berikutnya dari barisan bilangan $0, 7, 26, 63, 124, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "189",
+          "215",
+          "216",
+          "217",
+          "225"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Perhatikan pola pangkat tiga dikurangi satu ($n^3 - 1$):\n$$\\begin{aligned} U_1 &= 1^3 - 1 = 0 \\\\ U_2 &= 2^3 - 1 = 7 \\\\ U_3 &= 3^3 - 1 = 26 \\\\ U_4 &= 4^3 - 1 = 63 \\\\ U_5 &= 5^3 - 1 = 124 \\\\ U_6 &= 6^3 - 1 = 216 - 1 = 215 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01332",
+        "teks": "Suku berikutnya dari barisan bilangan $3, 6, 11, 18, 27, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "36",
+          "38",
+          "40",
+          "42",
+          "44"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Perhatikan pola kuadrat ditambah dua ($n^2 + 2$) atau selisih ganjil berurutan ($+3, +5, +7, +9, +11$):\n$$\\begin{aligned} U_6 &= 6^2 + 2 = 36 + 2 = 38 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01333",
+        "teks": "Suku berikutnya dari barisan bilangan $\\frac{1}{4}, \\frac{1}{2}, \\frac{3}{4}, 1, \\frac{5}{4}, \\dots$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$\\frac{5}{2}$",
+          "$\\frac{3}{2}$",
+          "$\\frac{7}{4}$",
+          "$2$",
+          "$\\frac{4}{3}$"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Ubah seluruh suku menjadi pecahan berpenyebut $4$: $\\frac{1}{4}, \\frac{2}{4}, \\frac{3}{4}, \\frac{4}{4}, \\frac{5}{4}, \\dots$. Setiap suku bertambah $\\frac{1}{4}$, sehingga suku ke-6 adalah $\\frac{6}{4} = \\frac{3}{2}$."
+      },
+      {
+        "id": "CPNS_TIU_01334",
+        "teks": "Diketahui $x^2 = 49$ dan $y = -7$. Jika $X = x$ dan $Y = y$, manakah hubungan yang benar antara kuantitas $X$ dan $Y$?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$X = -Y$",
+          "Informasi yang diberikan tidak cukup untuk memutuskan salah satu dari pilihan di atas"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Persamaan $x^2 = 49$ memiliki dua akar real, yaitu $x = 7$ atau $x = -7$.\n- Jika $x = 7$, maka $X > Y$ ($7 > -7$).\n- Jika $x = -7$, maka $X = Y$ ($-7 = -7$).\nKarena ada dua kemungkinan hubungan yang berbeda, informasi tidak cukup untuk menentukan hubungan tunggal $X$ dan $Y$."
+      },
+      {
+        "id": "CPNS_TIU_01335",
+        "teks": "Diketahui $X = (-3)^4$ dan $Y = -(3^4)$. Hubungan yang benar antara $X$ dan $Y$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$X + Y = 162$",
+          "Hubungan $X$ dan $Y$ tidak dapat ditentukan"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Perhatikan letak tanda kurung pada bilangan berpangkat:\n$$\\begin{aligned} X &= (-3)^4 = 81 \\\\ Y &= -(3^4) = -81 \\end{aligned}$$\nKarena $81 > -81$, maka $X > Y$."
+      },
+      {
+        "id": "CPNS_TIU_01336",
+        "teks": "Diketahui $X = \\frac{31}{35}$ dan $Y = \\frac{37}{41}$. Manakah pernyataan yang benar mengenai hubungan $X$ dan $Y$?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$2X = Y$",
+          "Hubungan $X$ dan $Y$ tidak dapat ditentukan"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Kedua pecahan bernilai positif, kurang dari $1$, dan memiliki selisih penyebut dan pembilang sama-sama $4$ ($35 - 31 = 4$ dan $41 - 37 = 4$). Makin besar pembilangnya, nilainya makin mendekati $1$, sehingga $\\frac{31}{35} < \\frac{37}{41}$ (cek silang: $31 \\times 41 = 1.271 < 35 \\times 37 = 1.295$). Jadi $X < Y$."
+      },
+      {
+        "id": "CPNS_TIU_01337",
+        "teks": "Diketahui bilangan real $x > 0$, dengan $X = \\frac{1}{x}$ dan $Y = x$. Hubungan antara $X$ dan $Y$ adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "$X > Y$",
+          "$X < Y$",
+          "$X = Y$",
+          "$X = 2Y$",
+          "Hubungan $X$ dan $Y$ tidak dapat ditentukan"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Lakukan uji 3 titik untuk $x > 0$:\n$$\\begin{aligned} x = 0{,}5 &\\Rightarrow X = 2 > Y = 0{,}5 \\\\ x = 1 &\\Rightarrow X = 1 = Y = 1 \\\\ x = 2 &\\Rightarrow X = 0{,}5 < Y = 2 \\end{aligned}$$\nKarena hasil perbandingannya berubah-ubah, hubungan $X$ dan $Y$ tidak dapat ditentukan."
+      },
+      {
+        "id": "CPNS_TIU_01338",
+        "teks": "Pembangunan jalan desa ditargetkan selesai dalam $30$ hari oleh $20$ pekerja. Setelah bekerja selama $12$ hari, pekerjaan terhenti selama $6$ hari karena keterlambatan pasokan material. Agar proyek selesai tepat waktu sesuai jadwal awal, banyak pekerja tambahan yang dibutuhkan adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "6 orang",
+          "8 orang",
+          "10 orang",
+          "12 orang",
+          "15 orang"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan rumus pekerja tambahan $T = \\frac{P \\cdot L_i}{S}$, dengan $P = 20$ pekerja, lama libur $L_i = 6$ hari, dan sisa hari efektif $S = 30 - 12 - 6 = 12$ hari:\n$$\\begin{aligned} T &= \\frac{20 \\times 6}{12} \\\\ &= \\frac{120}{12} = 10\\text{ orang} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01339",
+        "teks": "Pompa A dapat mengisi sebuah tandon air hingga penuh dalam waktu $12$ menit, sedangkan Pompa B dapat mengisinya hingga penuh dalam waktu $24$ menit. Jika kedua pompa dinyalakan bersama-sama, waktu yang dibutuhkan untuk mengisi tandon hingga penuh adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "6 menit",
+          "8 menit",
+          "9 menit",
+          "10 menit",
+          "18 menit"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Gunakan rumus kerja bersama dua komponen $W = \\frac{A \\times B}{A + B}$:\n$$\\begin{aligned} W &= \\frac{12 \\times 24}{12 + 24} \\\\ &= \\frac{288}{36} = 8\\text{ menit} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01340",
+        "teks": "Budi dapat mengecat pagar dalam waktu $10$ hari, Dedi dalam waktu $15$ hari, dan Eka dalam waktu $30$ hari. Jika mereka bertiga bekerja bersama-sama, pekerjaan tersebut akan selesai dalam waktu ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "4 hari",
+          "5 hari",
+          "6 hari",
+          "8 hari",
+          "10 hari"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Jumlahkan laju kerja ketiganya:\n$$\\begin{aligned} \\frac{1}{W} &= \\frac{1}{10} + \\frac{1}{15} + \\frac{1}{30} \\\\ &= \\frac{3 + 2 + 1}{30} = \\frac{6}{30} = \\frac{1}{5} \\\\ W &= 5\\text{ hari} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01341",
+        "teks": "Mobil X berangkat dari Kota M pukul $06.00$ dengan kecepatan rata-rata $50\\text{ km/jam}$. Satu jam kemudian, Mobil Y menyusul melalui jalur yang sama dengan kecepatan rata-rata $75\\text{ km/jam}$. Pada pukul berapakah Mobil Y tepat menyusul Mobil X?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "08.00",
+          "08.30",
+          "09.00",
+          "09.30",
+          "10.00"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Hitung selisih jarak awal saat Mobil Y berangkat pukul $07.00$:\n$$\\begin{aligned} \\Delta S &= 50 \\times 1 = 50\\text{ km} \\\\ t_{\\text{susul}} &= \\frac{\\Delta S}{V_2 - V_1} = \\frac{50}{75 - 50} = \\frac{50}{25} = 2\\text{ jam} \\end{aligned}$$\nWaktu menyusul $= 07.00 + 2\\text{ jam} = 09.00$."
+      },
+      {
+        "id": "CPNS_TIU_01342",
+        "teks": "Jarak antara Kota A dan Kota B adalah $290\\text{ km}$. Pada pukul $07.00$, Bus 1 berangkat dari Kota A menuju Kota B dengan kecepatan rata-rata $60\\text{ km/jam}$. Pada pukul $07.30$, Bus 2 berangkat dari Kota B menuju Kota A melalui rute yang sama dengan kecepatan rata-rata $70\\text{ km/jam}$. Pada pukul berapakah kedua bus tersebut berpapasan?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "08.30",
+          "09.00",
+          "09.30",
+          "10.00",
+          "10.30"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Hitung jarak yang sudah ditempuh Bus 1 hingga pukul $07.30$ ($0{,}5$ jam), lalu hitung waktu berpapasan pada sisa jarak:\n$$\\begin{aligned} S_{\\text{awal}} &= 60 \\times 0{,}5 = 30\\text{ km} \\\\ S_{\\text{sisa}} &= 290 - 30 = 260\\text{ km} \\\\ t_{\\text{papasan}} &= \\frac{260}{60 + 70} = \\frac{260}{130} = 2\\text{ jam} \\end{aligned}$$\nWaktu berpapasan $= 07.30 + 2\\text{ jam} = 09.30$."
+      },
+      {
+        "id": "CPNS_TIU_01343",
+        "teks": "Sebuah jaket seharga $\\text{Rp}400.000$ mendapat diskon ganda sebesar $30\\% + 20\\%$. Harga yang harus dibayar oleh pembeli adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Rp200.000",
+          "Rp216.000",
+          "Rp224.000",
+          "Rp240.000",
+          "Rp280.000"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Hitung persentase diskon total dengan rumus diskon ganda:\n$$\\begin{aligned} D_{\\text{total}} &= 30 + 20 - \\frac{30 \\times 20}{100} = 50 - 6 = 44\\% \\\\ \\text{Harga bayar} &= (100\\% - 44\\%) \\times 400.000 \\\\ &= 56\\% \\times 400.000 = \\text{Rp}224.000 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01344",
+        "teks": "Setelah mendapat potongan harga sebesar $20\\%$, harga sepasang sepatu menjadi $\\text{Rp}240.000$. Harga sepatu tersebut sebelum didiskon adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Rp280.000",
+          "Rp288.000",
+          "Rp300.000",
+          "Rp320.000",
+          "Rp360.000"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Harga setelah diskon $20\\%$ mewakili $80\\%$ dari harga awal:\n$$\\begin{aligned} 80\\% \\times H_{\\text{awal}} &= 240.000 \\\\ H_{\\text{awal}} &= \\frac{240.000}{0{,}8} = \\text{Rp}300.000 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01345",
+        "teks": "Ibu Ani menabung sebesar $\\text{Rp}8.000.000$ di bank dengan suku bunga tunggal $9\\%$ per tahun. Total tabungan Ibu Ani setelah $10$ bulan adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Rp8.450.000",
+          "Rp8.500.000",
+          "Rp8.600.000",
+          "Rp8.720.000",
+          "Rp8.800.000"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Hitung bunga tunggal $B = M \\cdot i \\cdot t$:\n$$\\begin{aligned} B &= 8.000.000 \\times \\frac{9}{100} \\times \\frac{10}{12} \\\\ &= 720.000 \\times \\frac{5}{6} = \\text{Rp}600.000 \\\\ \\text{Total tabungan} &= 8.000.000 + 600.000 = \\text{Rp}8.600.000 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01346",
+        "teks": "Rata-rata nilai ujian $12$ siswa kelas A adalah $75$, sedangkan rata-rata nilai ujian $8$ siswa kelas B adalah $85$. Rata-rata nilai gabungan seluruh siswa tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "78",
+          "79",
+          "80",
+          "81",
+          "82"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Gunakan rumus rata-rata gabungan:\n$$\\begin{aligned} \\bar{x}_{\\text{gab}} &= \\frac{12(75) + 8(85)}{12 + 8} \\\\ &= \\frac{900 + 680}{20} = \\frac{1.580}{20} = 79 \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01347",
+        "teks": "Dari $50$ pegawai di sebuah kantor, terdapat $32$ orang gemar bermain bulu tangkis, $28$ orang gemar tenis meja, dan $4$ orang tidak gemar keduanya. Banyak pegawai yang gemar bermain bulu tangkis sekaligus tenis meja adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "10 orang",
+          "12 orang",
+          "14 orang",
+          "16 orang",
+          "18 orang"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Gunakan prinsip inklusi-eksklusi $S = A + B - (A \\cap B) + \\text{Luar}$:\n$$\\begin{aligned} 50 &= 32 + 28 - x + 4 \\\\ 50 &= 64 - x \\\\ x &= 64 - 50 = 14\\text{ orang} \\end{aligned}$$"
+      },
+      {
+        "id": "CPNS_TIU_01348",
+        "teks": "Sebuah tangga sepanjang $13\\text{ meter}$ disandarkan pada dinding gedung vertikal. Jika jarak ujung bawah tangga ke dasar dinding adalah $5\\text{ meter}$, maka tinggi dinding yang dicapai oleh ujung atas tangga adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "8 meter",
+          "10 meter",
+          "11 meter",
+          "12 meter",
+          "14 meter"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Gunakan Tripel Pythagoras ($5\\text{-}12\\text{-}13$):\n$$\\begin{aligned} t &= \\sqrt{13^2 - 5^2} \\\\ &= \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ meter} \\end{aligned}$$"
       }
     ]
   }
