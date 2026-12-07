@@ -673,6 +673,9 @@ body.qz-fullscreen-lock #qz-app .qz-view.active{
 .qz-svg-wrap svg{max-width:100%;height:auto;display:block}
 .qz-img-wrap{display:flex;justify-content:center;align-items:center;margin:14px 0}
 .qz-img-wrap img{max-width:100%;height:auto;border-radius:14px;border:1px solid var(--gz-border)}
+.qz-question,.qz-explanation,.opt-text{overflow-wrap:break-word;min-width:0;max-width:100%}
+mjx-container[display="true"]{display:block!important;text-align:left!important;max-width:100%!important;overflow-x:auto!important;overflow-y:hidden!important;margin:10px 0!important;padding:2px 0}
+mjx-container{max-width:100%;overflow-wrap:break-word}
 
 .qz-options{display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
 .qz-opt-label{
@@ -1259,6 +1262,10 @@ function initMathJaxAndData() {
         inlineMath: [['$', '$'], ['\\(', '\\)']],
         displayMath: [['$$', '$$'], ['\\[', '\\]']],
         processEscapes: true
+      },
+      chtml: {
+        displayAlign: 'left',
+        displayIndent: '0'
       },
       options: {
         skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
