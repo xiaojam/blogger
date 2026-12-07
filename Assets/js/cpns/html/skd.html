@@ -669,8 +669,14 @@ body.qz-fullscreen-lock #qz-app .qz-view.active{
 .oj-table th:last-child,.oj-table td:last-child{border-right:none}
 .oj-table tr:last-child td{border-bottom:none}
 .oj-table th{background:var(--gz-soft-bg);font-family:var(--font-head);font-weight:800;color:var(--head-color)}
-.qz-svg-wrap{display:flex;justify-content:center;align-items:center;margin:14px 0;padding:12px;background:var(--gz-soft-bg);border:1px solid var(--gz-border);border-radius:16px;overflow-x:auto}
-.qz-svg-wrap svg{max-width:100%;height:auto;display:block}
+.qz-svg-wrap{display:block;text-align:center;margin:14px 0;padding:14px;background:var(--gz-soft-bg);border:1px solid var(--gz-border);border-radius:16px;overflow-x:auto}
+.qz-svg-wrap svg{width:100%;max-width:340px;min-width:220px;height:auto;display:block;margin:0 auto}
+body.qz-fullscreen-lock ins.adsbygoogle,
+body.qz-fullscreen-lock .google-auto-placed,
+body.qz-fullscreen-lock iframe[id^="google_ads"],
+body.qz-fullscreen-lock iframe[src*="googlesyndication"],
+body.qz-fullscreen-lock iframe[src*="doubleclick"],
+body.qz-fullscreen-lock #adbro{display:none!important;visibility:hidden!important;pointer-events:none!important;opacity:0!important;z-index:-1!important}
 .qz-img-wrap{display:flex;justify-content:center;align-items:center;margin:14px 0}
 .qz-img-wrap img{max-width:100%;height:auto;border-radius:14px;border:1px solid var(--gz-border)}
 .qz-question,.qz-explanation,.opt-text{overflow-wrap:break-word;min-width:0;max-width:100%}
@@ -1224,9 +1230,23 @@ document.addEventListener("webkitfullscreenchange", () => {
 });
 
 window.addEventListener("blur", () => {
-  if (isQuizActive) {
-    handleExamViolation("Sistem mendeteksi Anda berpindah jendela atau aplikasi lain. Jawaban otomatis dikumpulkan.");
-  }
+  if (!isQuizActive) return;
+  setTimeout(() => {
+    if (!isQuizActive) return;
+    const active = document.activeElement;
+    if (active && active.tagName === "IFRAME") {
+      const src = active.getAttribute("src") || "";
+      const adWrap = active.closest(".google-auto-placed, ins.adsbygoogle");
+      if (adWrap || /googlesyndication|doubleclick|googleads/i.test(src)) {
+        (adWrap || active).remove();
+        window.focus();
+        return;
+      }
+    }
+    if (!document.hasFocus()) {
+      handleExamViolation("Sistem mendeteksi Anda berpindah jendela atau aplikasi lain. Jawaban otomatis dikumpulkan.");
+    }
+  }, 120);
 });
 
 document.addEventListener("visibilitychange", () => {
@@ -1254,6 +1274,29 @@ window.addEventListener("beforeunload", (e) => {
 document.addEventListener("contextmenu", (e) => {
   if (isQuizActive) e.preventDefault();
 });
+
+// Block AdSense auto-placed / popup / vignette overlays during active exam mode
+if (typeof MutationObserver !== "undefined") {
+  const adGuardObserver = new MutationObserver((mutations) => {
+    if (!isQuizActive) return;
+    mutations.forEach((m) => {
+      m.addedNodes.forEach((node) => {
+        if (node.nodeType !== 1) return;
+        const isAd =
+          node.classList?.contains("google-auto-placed") ||
+          node.tagName === "INS" && node.classList?.contains("adsbygoogle") ||
+          node.id === "adbro" ||
+          (node.tagName === "IFRAME" && /googlesyndication|doubleclick/i.test(node.src || "")) ||
+          node.querySelector?.('ins.adsbygoogle, iframe[src*="googlesyndication"], iframe[src*="doubleclick"]');
+        if (isAd && !node.closest("#qz-app")) {
+          node.style.setProperty("display", "none", "important");
+          node.remove();
+        }
+      });
+    });
+  });
+  adGuardObserver.observe(document.documentElement, { childList: true, subtree: true });
+}
 
 function initMathJaxAndData() {
   if (!window.MathJax) {

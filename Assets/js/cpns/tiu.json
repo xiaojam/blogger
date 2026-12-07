@@ -2999,7 +2999,7 @@
           "2,0; 0,0625"
         ],
         "jawaban": 4,
-        "pembahasan": "- Sub-barisan posisi genap ($0,5\n- 0,25\n- 0,125\n- \\dots$) selalu dibagi $2$, sehingga angka genap berikutnya adalah $0,125 \\div 2 = 0,0625$. Sementara itu, sub-barisan posisi ganjil ($1\n- 1,5\n- 1,8\n- \\dots$) memiliki kenaikan yang berkurang $0,2$ tiap langkah ($+0,5$ lalu $+0,3$, berikutnya $+0,2$), sehingga suku ganjil berikutnya menjadi $1,8 + 0,2 = 2,0$."
+        "pembahasan": "- Sub-barisan posisi genap ($0{,}5,\\ 0{,}25,\\ 0{,}125,\\ \\ldots$) selalu dibagi $2$, sehingga angka genap berikutnya adalah $0{,}125 \\div 2 = 0{,}0625$.\n- Sub-barisan posisi ganjil ($1,\\ 1{,}5,\\ 1{,}8,\\ \\ldots$) memiliki kenaikan yang berkurang $0{,}2$ tiap langkah ($+0{,}5$, $+0{,}3$, lalu $+0{,}2$), sehingga suku ganjil berikutnya menjadi $1{,}8 + 0{,}2 = 2{,}0$."
       },
       {
         "id": "CPNS_TIU_00201",
@@ -3044,7 +3044,7 @@
           "23,4; 11,5"
         ],
         "jawaban": 1,
-        "pembahasan": "- Sub-barisan posisi ganjil ($\\dots, 21,4\n- 17,4\n- 13,4$) selalu berkurang tetap sebesar $-4$, sehingga suku pertama di awal deret adalah $21,4 + 4 = 25,4$. Sub-barisan posisi genap ($2,5\n- 4,5\n- 7,5\n- \\dots$) bertambah bertingkat $+2, +3, +4$, sehingga suku terakhir menjadi $7,5 + 4 = 11,5$."
+        "pembahasan": "- Sub-barisan posisi ganjil ($\\ldots,\\ 21{,}4,\\ 17{,}4,\\ 13{,}4$) selalu berkurang tetap sebesar $-4$, sehingga suku pertama di awal deret adalah $21{,}4 + 4 = 25{,}4$.\n- Sub-barisan posisi genap ($2{,}5,\\ 4{,}5,\\ 7{,}5,\\ \\ldots$) bertambah bertingkat $+2, +3, +4$, sehingga suku terakhir menjadi $7{,}5 + 4 = 11{,}5$."
       },
       {
         "id": "CPNS_TIU_00204",
@@ -4379,7 +4379,7 @@
           "$2X > 2Y$"
         ],
         "jawaban": 1,
-        "pembahasan": "Gunakan rumus hubungan jarak, kecepatan, dan waktu ($t = \\frac{s}{v}$) serta konversi satuan kecepatan ($1\\text{ m/s} = 3,6\\text{ km/jam}$):\n\nLangkah 1: Hitung waktu tempuh $X$ ($s = 60\\text{ km}$, $v_X = 60\\text{ km/jam}$):\n$X = \\frac{60\\text{ km}}{60\\text{ km/jam}} = 1\\text{ jam}$\n\nLangkah 2: Ubah kecepatan $Y$ dari $\\text{m/s}$ ke $\\text{km/jam}$, lalu hitung waktu tempuh $Y$:\n$v_Y = 15\\text{ m/s} \\times 3,6 = 54\\text{ km/jam}$\n$Y = \\frac{60\\text{ km}}{54\\text{ km/jam}} = 1\\frac{1}{9}\\text{ jam}$\n\nKarena $1\\text{ jam} < 1\\frac{1}{9}\\text{ jam}$, maka $X < Y$."
+        "pembahasan": "Gunakan rumus hubungan jarak, kecepatan, dan waktu ($t = \\frac{s}{v}$) serta konversi satuan kecepatan ($1\\text{ m/s} = 3,6\\text{ km/jam}$):\n\nLangkah 1: Hitung waktu tempuh $X$ ($s = 60\\text{ km}$, $v_X = 60\\text{ km/jam}$):\n\n$$\\begin{aligned}\nX &= \\frac{60\\text{ km}}{60\\text{ km/jam}} \\\\\n&= 1\\text{ jam}\n\\end{aligned}$$\n\nLangkah 2: Ubah kecepatan $Y$ dari $\\text{m/s}$ ke $\\text{km/jam}$, lalu hitung waktu tempuh $Y$:\n$v_Y = 15\\text{ m/s} \\times 3,6 = 54\\text{ km/jam}$\n\n$$\\begin{aligned}\nY &= \\frac{60\\text{ km}}{54\\text{ km/jam}} \\\\\n&= 1\\frac{1}{9}\\text{ jam}\n\\end{aligned}$$\n\nKarena $1\\text{ jam} < 1\\frac{1}{9}\\text{ jam}$, maka $X < Y$."
       },
       {
         "id": "CPNS_TIU_00293",
@@ -4829,7 +4829,7 @@
           "$35\\%$"
         ],
         "jawaban": 3,
-        "pembahasan": "Langkah 1: Hitung jumlah anak perempuan yang mengikuti permainan:\n$\\text{Perempuan tidak ikut} = \\frac{8}{11} \\times 220 = 160\\text{ anak}$\n$\\text{Perempuan ikut} = 220 - 160 = 60\\text{ anak}$\n\nLangkah 2: Hitung jumlah anak laki-laki yang mengikuti permainan:\n$\\text{Laki-laki tidak ikut} = \\frac{2}{3} \\times 180 = 120\\text{ anak}$\n$\\text{Laki-laki ikut} = 180 - 120 = 60\\text{ anak}$\n\nLangkah 3: Hitung persentase total anak yang ikut bermain terhadap seluruh anak:\n$\\text{Persentase ikut} = \\frac{\\text{Total anak ikut}}{\\text{Total seluruh anak}} \\times 100\\%$\n$= \\frac{60 + 60}{220 + 180} \\times 100\\%$\n$= \\frac{120}{400} \\times 100\\%$\n$= 30\\%$"
+        "pembahasan": "Langkah 1: Hitung jumlah anak perempuan yang mengikuti permainan:\n\n$$\\begin{aligned}\n\\text{Perempuan tidak ikut} &= \\frac{8}{11} \\times 220 \\\\\n&= 160\\text{ anak}\n\\end{aligned}$$\n$\\text{Perempuan ikut} = 220 - 160 = 60\\text{ anak}$\n\nLangkah 2: Hitung jumlah anak laki-laki yang mengikuti permainan:\n\n$$\\begin{aligned}\n\\text{Laki-laki tidak ikut} &= \\frac{2}{3} \\times 180 \\\\\n&= 120\\text{ anak}\n\\end{aligned}$$\n$\\text{Laki-laki ikut} = 180 - 120 = 60\\text{ anak}$\n\nLangkah 3: Hitung persentase total anak yang ikut bermain terhadap seluruh anak:\n$\\text{Persentase ikut} = \\frac{\\text{Total anak ikut}}{\\text{Total seluruh anak}} \\times 100\\%$\n$= \\frac{60 + 60}{220 + 180} \\times 100\\%$\n$= \\frac{120}{400} \\times 100\\%$\n$= 30\\%$"
       },
       {
         "id": "CPNS_TIU_00323",
@@ -4979,7 +4979,7 @@
           "$15.00$"
         ],
         "jawaban": 2,
-        "pembahasan": "Gunakan rumus waktu menyusul untuk dua kendaraan yang berangkat dari tempat sama ke arah yang sama:\n$t_{\\text{susul}} = \\frac{\\text{Selisih jarak keberangkatan}}{v_2 - v_1}$\n\nLangkah 1: Hitung jarak yang sudah ditempuh Robi selama selisih waktu $1\\text{ jam}$ ($08.00$ ke $09.00$):\n$$\\begin{aligned}\n\\text{Selisih jarak} &= v_1 \\times \\Delta t \\\\\n&= 40\\text{ km/jam} \\times 1\\text{ jam} \\\\\n&= 40\\text{ km}\n\\end{aligned}$$\n\nLangkah 2: Hitung lama waktu Irvan menyusul:\n$t_{\\text{susul}} = \\frac{40}{50 - 40}$\n$= \\frac{40}{10}$\n$= 4\\text{ jam}$\n\nLangkah 3: Tambahkan ke jam berangkat Irvan ($09.00$):\n$\\text{Waktu menyusul} = 09.00 + 4\\text{ jam} = 13.00$"
+        "pembahasan": "Gunakan rumus waktu menyusul untuk dua kendaraan yang berangkat dari tempat sama ke arah yang sama:\n$t_{\\text{susul}} = \\frac{\\text{Selisih jarak keberangkatan}}{v_2 - v_1}$\n\nLangkah 1: Hitung jarak yang sudah ditempuh Robi selama selisih waktu $1\\text{ jam}$ ($08.00$ ke $09.00$):\n$$\\begin{aligned}\n\\text{Selisih jarak} &= v_1 \\times \\Delta t \\\\\n&= 40\\text{ km/jam} \\times 1\\text{ jam} \\\\\n&= 40\\text{ km}\n\\end{aligned}$$\n\nLangkah 2: Hitung lama waktu Irvan menyusul:\n$t_{\\text{susul}} = \\frac{40}{50 - 40}$\n$= \\frac{40}{10}$\n$= 4\\text{ jam}$\n\nLangkah 3: Tambahkan ke jam berangkat Irvan ($09.00$):\n\n$$\\begin{aligned}\n\\text{Waktu menyusul} &= 09.00 + 4\\text{ jam} \\\\\n&= 13.00\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00333",
@@ -4994,7 +4994,7 @@
           "$14.00$"
         ],
         "jawaban": 2,
-        "pembahasan": "Gunakan rumus waktu berpapasan untuk dua kendaraan yang berangkat pada jam yang sama dari arah berlawanan:\n$t_{\\text{papasan}} = \\frac{\\text{Jarak total}}{v_1 + v_2}$\n\nMasukkan jarak total $= 320\\text{ km}$, $v_1 = 30\\text{ km/jam}$, dan $v_2 = 50\\text{ km/jam}$:\n$t_{\\text{papasan}} = \\frac{320}{30 + 50}$\n$= \\frac{320}{80}$\n$= 4\\text{ jam}$\n\nTambahkan ke jam keberangkatan mereka ($08.00$):\n$\\text{Waktu berpapasan} = 08.00 + 4\\text{ jam} = 12.00$"
+        "pembahasan": "Gunakan rumus waktu berpapasan untuk dua kendaraan yang berangkat pada jam yang sama dari arah berlawanan:\n$t_{\\text{papasan}} = \\frac{\\text{Jarak total}}{v_1 + v_2}$\n\nMasukkan jarak total $= 320\\text{ km}$, $v_1 = 30\\text{ km/jam}$, dan $v_2 = 50\\text{ km/jam}$:\n$t_{\\text{papasan}} = \\frac{320}{30 + 50}$\n$= \\frac{320}{80}$\n$= 4\\text{ jam}$\n\nTambahkan ke jam keberangkatan mereka ($08.00$):\n\n$$\\begin{aligned}\n\\text{Waktu berpapasan} &= 08.00 + 4\\text{ jam} \\\\\n&= 12.00\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00334",
@@ -5009,7 +5009,7 @@
           "$60\\text{ km/jam}$"
         ],
         "jawaban": 3,
-        "pembahasan": "Karena jarak pergi dan jarak pulang sama panjang ($S$), gunakan rumus kecepatan rata-rata harmonik:\n$v_{\\text{rata-rata}} = \\frac{\\text{Jarak total}}{\\text{Waktu total}} = \\frac{2 \\times v_1 \\times v_2}{v_1 + v_2}$\n\nMasukkan $v_1 = 60\\text{ km/jam}$ dan $v_2 = 50\\text{ km/jam}$:\n$v_{\\text{rata-rata}} = \\frac{2 \\times 60 \\times 50}{60 + 50}$\n$= \\frac{6.000}{110}$\n$= \\frac{600}{11}$\n$= 54,54\\text{ km/jam}$"
+        "pembahasan": "Karena jarak pergi dan jarak pulang sama panjang ($S$), gunakan rumus kecepatan rata-rata harmonik:\n\n$$\\begin{aligned}\nv_{\\text{rata-rata}} &= \\frac{\\text{Jarak total}}{\\text{Waktu total}} \\\\\n&= \\frac{2 \\times v_1 \\times v_2}{v_1 + v_2}\n\\end{aligned}$$\n\nMasukkan $v_1 = 60\\text{ km/jam}$ dan $v_2 = 50\\text{ km/jam}$:\n$v_{\\text{rata-rata}} = \\frac{2 \\times 60 \\times 50}{60 + 50}$\n$= \\frac{6.000}{110}$\n$= \\frac{600}{11}$\n$= 54,54\\text{ km/jam}$"
       },
       {
         "id": "CPNS_TIU_00335",
@@ -5189,7 +5189,7 @@
           "$180\\text{ kg}$"
         ],
         "jawaban": 2,
-        "pembahasan": "Gunakan perbandingan senilai antara jumlah ayam dan kebutuhan pakan ($\\frac{\\text{Pakan}_1}{\\text{Pakan}_2} = \\frac{\\text{Ayam}_1}{\\text{Ayam}_2}$). Sesuai langkah perhitungan pada kunci jawaban naskah soal:\n\nLangkah 1: Hitung kebutuhan pakan dalam $1$ hari untuk $160$ ayam:\n$\\frac{45}{x} = \\frac{120}{160}$\n$120x = 45 \\times 160$\n$x = \\frac{7.200}{120} = 60\\text{ kg/hari}$\n\nLangkah 2: Hitung kebutuhan untuk $3$ hari lalu kurangkan dengan persediaan pakan awal ($45\\text{ kg}$):\n$\\text{Pakan } 3\\text{ hari} = 60\\text{ kg} \\times 3 = 180\\text{ kg}$\n$\\text{Tambahan pakan} = 180 - 45 = 135\\text{ kg}$"
+        "pembahasan": "Gunakan perbandingan senilai antara jumlah ayam dan kebutuhan pakan ($\\frac{\\text{Pakan}_1}{\\text{Pakan}_2} = \\frac{\\text{Ayam}_1}{\\text{Ayam}_2}$). Sesuai langkah perhitungan pada kunci jawaban naskah soal:\n\nLangkah 1: Hitung kebutuhan pakan dalam $1$ hari untuk $160$ ayam:\n$\\frac{45}{x} = \\frac{120}{160}$\n$120x = 45 \\times 160$\n$x = \\frac{7.200}{120} = 60\\text{ kg/hari}$\n\nLangkah 2: Hitung kebutuhan untuk $3$ hari lalu kurangkan dengan persediaan pakan awal ($45\\text{ kg}$):\n\n$$\\begin{aligned}\n\\text{Pakan } 3\\text{ hari} &= 60\\text{ kg} \\times 3 \\\\\n&= 180\\text{ kg}\n\\end{aligned}$$\n$\\text{Tambahan pakan} = 180 - 45 = 135\\text{ kg}$"
       },
       {
         "id": "CPNS_TIU_00347",
@@ -5459,7 +5459,7 @@
           "$1 : 8$"
         ],
         "jawaban": 3,
-        "pembahasan": "Gunakan rumus luas lingkaran berdasarkan diameter $L = \\frac{1}{4}\\pi d^2$:\n$\\frac{L_1}{L_2} = \\frac{\\frac{1}{4}\\pi d_1^2}{\\frac{1}{4}\\pi d_2^2} = \\left(\\frac{d_1}{d_2}\\right)^2$\n\nMasukkan $d_1 = 8\\text{ cm}$ dan $d_2 = 16\\text{ cm}$:\n$\\frac{L_1}{L_2} = \\left(\\frac{8}{16}\\right)^2$\n$= \\left(\\frac{1}{2}\\right)^2$\n$= \\frac{1}{4} \\text{ atau } 1 : 4$"
+        "pembahasan": "Gunakan rumus luas lingkaran berdasarkan diameter $L = \\frac{1}{4}\\pi d^2$:\n\n$$\\begin{aligned}\n\\frac{L_1}{L_2} &= \\frac{\\frac{1}{4}\\pi d_1^2}{\\frac{1}{4}\\pi d_2^2} \\\\\n&= \\left(\\frac{d_1}{d_2}\\right)^2\n\\end{aligned}$$\n\nMasukkan $d_1 = 8\\text{ cm}$ dan $d_2 = 16\\text{ cm}$:\n$\\frac{L_1}{L_2} = \\left(\\frac{8}{16}\\right)^2$\n$= \\left(\\frac{1}{2}\\right)^2$\n$= \\frac{1}{4} \\text{ atau } 1 : 4$"
       },
       {
         "id": "CPNS_TIU_00365",
@@ -5834,7 +5834,7 @@
           "$60\\text{ kali}$"
         ],
         "jawaban": 2,
-        "pembahasan": "Gunakan rumus volume balok $V = p \\times l \\times t$ untuk membandingkan volume kolam dengan kapasitas bak truk:\n- $V_{\\text{kolam}} = 24 \\times 10 \\times 1 = 240\\text{ m}^3$\n- $V_{\\text{bak truk}} = 5 \\times 1,6 \\times 1 = 8\\text{ m}^3$\n\nBagi volume kolam dengan volume bak truk:\n$\\text{Banyak angkutan} = \\frac{V_{\\text{kolam}}}{V_{\\text{bak truk}}}$\n$= \\frac{240}{8}$\n$= 30\\text{ kali}$"
+        "pembahasan": "Gunakan rumus volume balok $V = p \\times l \\times t$ untuk membandingkan volume kolam dengan kapasitas bak truk:\n- \n$$\\begin{aligned}\nV_{\\text{kolam}} &= 24 \\times 10 \\times 1 \\\\\n&= 240\\text{ m}^3\n\\end{aligned}$$\n- $V_{\\text{bak truk}} = 5 \\times 1,6 \\times 1 = 8\\text{ m}^3$\n\nBagi volume kolam dengan volume bak truk:\n$\\text{Banyak angkutan} = \\frac{V_{\\text{kolam}}}{V_{\\text{bak truk}}}$\n$= \\frac{240}{8}$\n$= 30\\text{ kali}$"
       },
       {
         "id": "CPNS_TIU_00390",
@@ -8549,7 +8549,7 @@
           "$\\frac{1}{3}$"
         ],
         "jawaban": 3,
-        "pembahasan": "Misalkan produk Januari $= J$ dan Februari $= F$.\nMaka $0,07J + 0,08F = 0,078(J + F) \\implies 0,07J + 0,08F = 0,078J + 0,078F \\implies 0,002F = 0,008J \\implies \\frac{J}{F} = \\frac{2}{8} = \\frac{1}{4}$.\nJadi perbandingannya adalah $\\frac{1}{4}$ (atau perbandingan produk Januari terhadap total adalah $\\frac{1}{5}$, cek kembali proporsi: $\\frac{0,08 - 0,078}{0,078 - 0,07} = \\frac{0,002}{0,008} = \\frac{1}{4}$)."
+        "pembahasan": "Misalkan produk Januari $= J$ dan Februari $= F$.\nMaka \n$$\\begin{aligned}\n0,07J + 0,08F = 0,078(J + F) \\\\\n&\\implies\\; 0,07J + 0,08F = 0,078J + 0,078F \\\\\n&\\implies\\; 0,002F = 0,008J \\\\\n&\\implies\\; \\frac{J}{F} = \\frac{2}{8} \\\\\n&= \\frac{1}{4}\n\\end{aligned}$$\nJadi perbandingannya adalah $\\frac{1}{4}$ (atau perbandingan produk Januari terhadap total adalah $\\frac{1}{5}$, cek kembali proporsi: $\\frac{0,08 - 0,078}{0,078 - 0,07} = \\frac{0,002}{0,008} = \\frac{1}{4}$)."
       },
       {
         "id": "CPNS_TIU_00571",
@@ -8669,7 +8669,7 @@
           "65 orang"
         ],
         "jawaban": 2,
-        "pembahasan": "Murid akhir = murid awal + murid masuk - murid pindah \\implies $654 = 612$ + x - $31 \\implies 654 = 581$ + x \\implies x = $654 - 581 = 73$ orang."
+        "pembahasan": "Diketahui $\\text{Murid akhir} = \\text{murid awal} + \\text{murid masuk} - \\text{murid pindah}$:\n$$\\begin{aligned}\n654 &= 612 + x - 31 \\\\\n654 &= 581 + x \\\\\nx &= 654 - 581 \\\\\n&= 73\\text{ orang}\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00579",
@@ -8954,7 +8954,7 @@
           "1 : 4"
         ],
         "jawaban": 3,
-        "pembahasan": "$\\frac{2x - y}{x + y} = \\frac{2}{3} \\implies 3(2x - y) = 2(x + y) \\implies 6x - 3y = 2x + 2y \\implies 4x = 5y \\implies x : y = 5 : 4$."
+        "pembahasan": "$$\\begin{aligned}\n\\frac{2x - y}{x + y} = \\frac{2}{3} \\\\\n&\\implies\\; 3(2x - y) = 2(x + y) \\\\\n&\\implies\\; 6x - 3y = 2x + 2y \\\\\n&\\implies\\; 4x = 5y \\\\\n&\\implies\\; x : y = 5 : 4\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00598",
@@ -9119,7 +9119,7 @@
           "$5345$"
         ],
         "jawaban": 3,
-        "pembahasan": "Terdapat dua larik berselang-seling: $suku ganjil dikalikan 10 (5 \\implies 50 \\implies 500 \\implies 5000), sedangkan suku genap dikalikan 7 (7 \\implies 49 \\implies 343)$.\nJadi suku berikutnya adalah $500 \\times 10 = 5000$."
+        "pembahasan": "Terdapat dua larik berselang-seling: \n$$\\begin{aligned}\nsuku ganjil dikalikan 10 (5 \\\\\n&\\implies\\; 50 \\\\\n&\\implies\\; 500 \\\\\n&\\implies\\; 5000), sedangkan suku genap dikalikan 7 (7 \\\\\n&\\implies\\; 49 \\\\\n&\\implies\\; 343)\n\\end{aligned}$$\nJadi suku berikutnya adalah $500 \\times 10 = 5000$."
       },
       {
         "id": "CPNS_TIU_00609",
@@ -9374,7 +9374,7 @@
           "$31\\%$"
         ],
         "jawaban": 1,
-        "pembahasan": "Diskon I = $20\\%$.\nDiskon II = $15\\% \\times$ ($100\\% - 20\\%$) = $15\\% $\\times$ 80\\% = 12\\%$.\nTotal diskon = $20\\% + 12\\% = 32\\%$."
+        "pembahasan": "- Diskon I $= 20\\%$\n- Diskon II $= 15\\% \\times (100\\% - 20\\%) = 15\\% \\times 80\\% = 12\\%$\n- Total diskon $= 20\\% + 12\\% = 32\\%$"
       },
       {
         "id": "CPNS_TIU_00626",
@@ -9479,7 +9479,7 @@
           "80 meter"
         ],
         "jawaban": 3,
-        "pembahasan": "Jarak terdekat membentuk sisi miring segitiga siku-siku (tripel Pythagoras 3-4-5): $\\sqrt{180^2 + 240^2} = \\sqrt{32.400 + 57.600} = \\sqrt{90.000}$ = 300 meter."
+        "pembahasan": "Jarak terdekat membentuk sisi miring segitiga siku-siku (tripel Pythagoras 3-4-5): \n$$\\begin{aligned}\n\\sqrt{180^2 + 240^2} &= \\sqrt{32.400 + 57.600} \\\\\n&= \\sqrt{90.000}\n\\end{aligned}$$ = 300 meter."
       },
       {
         "id": "CPNS_TIU_00633",
@@ -9509,7 +9509,7 @@
           "23"
         ],
         "jawaban": 2,
-        "pembahasan": "Banyak cara pergi (X \\implies Y \\implies Z) = $3 \\times 4 = 12$ cara.\nBanyak cara pulang tanpa bus yang sama (Z \\implies Y \\implies X) = $(4 - 1) \\times (3 - 1) = 3 \\times 2 = 6$ cara.\nTotal cara = $12 \\times 6 = 72$ cara."
+        "pembahasan": "- Banyak cara pergi ($X \\to Y \\to Z$) $= 3 \\times 4 = 12\\text{ cara}$\n- Banyak cara pulang tanpa bus yang sama ($Z \\to Y \\to X$) $= (4 - 1) \\times (3 - 1) = 3 \\times 2 = 6\\text{ cara}$\n- Total cara $= 12 \\times 6 = 72\\text{ cara}$"
       },
       {
         "id": "CPNS_TIU_00635",
@@ -9734,7 +9734,7 @@
           "27 orang"
         ],
         "jawaban": 2,
-        "pembahasan": "Perbandingan berbalik nilai: $18 \\times 24 = P \\times 16 \\Rightarrow P = \\frac{18 \\times 24}{16} = \\frac{432}{16} = 27$ pekerja total.\nPekerja tambahan yang dibutuhkan adalah $27 - 18 = 9$ orang."
+        "pembahasan": "Perbandingan berbalik nilai: \n$$\\begin{aligned}\n18 \\times 24 = P \\times 16 \\\\\n&\\Rightarrow\\; P = \\frac{18 \\times 24}{16} \\\\\n&= \\frac{432}{16} \\\\\n&= 27\n\\end{aligned}$$ pekerja total.\nPekerja tambahan yang dibutuhkan adalah $27 - 18 = 9$ orang."
       },
       {
         "id": "CPNS_TIU_00650",
@@ -9749,7 +9749,7 @@
           "Rp420.000,00"
         ],
         "jawaban": 2,
-        "pembahasan": "Misalkan harga awal adalah $H$.\nSetelah diskon 20%, harga menjadi $0,8H$.\nSetelah diskon lagi 10%, harga menjadi $0,9 \\times 0,8H = 0,72H$.\nDiketahui $0,72H = 288.000 \\Rightarrow H = \\frac{288.000}{0,72} = 400.000$."
+        "pembahasan": "Misalkan harga awal adalah $H$.\nSetelah diskon 20%, harga menjadi $0,8H$.\nSetelah diskon lagi 10%, harga menjadi $0,9 \\times 0,8H = 0,72H$.\nDiketahui \n$$\\begin{aligned}\n0,72H = 288.000 \\\\\n&\\Rightarrow\\; H = \\frac{288.000}{0,72} = 400.000\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00651",
@@ -9794,7 +9794,7 @@
           "Hubungan $x$ dan $y$ tidak dapat ditentukan"
         ],
         "jawaban": 2,
-        "pembahasan": "Samakan penyebut untuk $x$: $x = \\frac{5}{60} + \\frac{3}{60} + \\frac{2}{60} = \\frac{10}{60} = \\frac{1}{6}$. Karena $y = \\frac{1}{6}$, maka $x = y$."
+        "pembahasan": "Samakan penyebut untuk $x$: \n$$\\begin{aligned}\nx &= \\frac{5}{60} + \\frac{3}{60} + \\frac{2}{60} \\\\\n&= \\frac{10}{60} \\\\\n&= \\frac{1}{6}\n\\end{aligned}$$ Karena $y = \\frac{1}{6}$, maka $x = y$."
       },
       {
         "id": "CPNS_TIU_00654",
@@ -9854,7 +9854,7 @@
           "960 liter"
         ],
         "jawaban": 1,
-        "pembahasan": "Volume total tangki = $120 \\times 80 \\times 100 = 960.000\\text{ cm}^3 = 960\\text{ liter}$.\nBagian yang belum terisi adalah $1 - \\frac{3}{4} = \\frac{1}{4}$ bagian, yaitu $\\frac{1}{4} \\times 960 = 240\\text{ liter}$."
+        "pembahasan": "Volume total tangki = \n$$\\begin{aligned}\n120 \\times 80 \\times 100 &= 960.000\\text{ cm}^3 \\\\\n&= 960\\text{ liter}\n\\end{aligned}$$\nBagian yang belum terisi adalah $1 - \\frac{3}{4} = \\frac{1}{4}$ bagian, yaitu $\\frac{1}{4} \\times 960 = 240\\text{ liter}$."
       },
       {
         "id": "CPNS_TIU_00658",
@@ -10049,7 +10049,7 @@
           "Rp50.000,00"
         ],
         "jawaban": 3,
-        "pembahasan": "Misalkan harga tiket anak = $A$ dan tiket dewasa = $D$.\nDiketahui $D = A + 30.000$ dan $D + 2A = 165.000$.\nSubstitusikan $D$: $(A + 30.000) + 2A = 165.000 \\Rightarrow 3A = 135.000 \\Rightarrow A = \\text{Rp}45.000,00$."
+        "pembahasan": "Misalkan harga tiket anak = $A$ dan tiket dewasa = $D$.\nDiketahui $D = A + 30.000$ dan $D + 2A = 165.000$.\nSubstitusikan $D$: \n$$\\begin{aligned}\n(A + 30.000) + 2A = 165.000 \\\\\n&\\Rightarrow\\; 3A = 135.000 \\\\\n&\\Rightarrow\\; A = \\text{Rp}45.000,00\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00671",
@@ -10139,7 +10139,7 @@
           "15% sampai 20%"
         ],
         "jawaban": 0,
-        "pembahasan": "Urutan 4 data yang diketahui: 4, 5, 7, 9. Misalkan data ke-5 adalah $x$.\nKasus 1: Jika $x \\le 5$, mediannya adalah 5, maka $\\frac{25 + x}{5} = 5 \\Rightarrow x = 0\\%$.\nKasus 2: Jika $5 < x < 7$, mediannya adalah $x$, maka $\\frac{25 + x}{5} = x \\Rightarrow 4x = 25 \\Rightarrow x = 6,25\\%$.\nKasus 3: Jika $x \\ge 7$, mediannya adalah 7, maka $\\frac{25 + x}{5} = 7 \\Rightarrow x = 10\\%$.\nJadi, nilai $x$ yang mungkin berada pada rentang 0% sampai 10%."
+        "pembahasan": "Urutan 4 data yang diketahui: 4, 5, 7, 9. Misalkan data ke-5 adalah $x$.\nKasus 1: Jika $x \\le 5$, mediannya adalah 5, maka $\\frac{25 + x}{5} = 5 \\Rightarrow x = 0\\%$.\nKasus 2: Jika $5 < x < 7$, mediannya adalah $x$, maka \n$$\\begin{aligned}\n\\frac{25 + x}{5} = x \\\\\n&\\Rightarrow\\; 4x = 25 \\\\\n&\\Rightarrow\\; x = 6,25\\%\n\\end{aligned}$$\nKasus 3: Jika $x \\ge 7$, mediannya adalah 7, maka $\\frac{25 + x}{5} = 7 \\Rightarrow x = 10\\%$.\nJadi, nilai $x$ yang mungkin berada pada rentang 0% sampai 10%."
       },
       {
         "id": "CPNS_TIU_00677",
@@ -10199,7 +10199,7 @@
           "$\\frac{89}{56}$"
         ],
         "jawaban": 3,
-        "pembahasan": "Gunakan prinsip inklusi-eksklusi untuk total himpunan = $1$:\n$1 = n(R) + n(S) + n(B) - n(\\text{2 ekskul}) - 2 \\cdot n(\\text{3 ekskul})$\n$1 = \\frac{1}{2} + \\frac{5}{7} + \\frac{3}{4} - n(\\text{2 ekskul}) - 2\\left(\\frac{1}{8}\\right)$\nSamakan penyebut ke per-28 (atau per-112): $1 = \\frac{14 + 20 + 21 - 7}{28} - n(\\text{2 ekskul}) \\Rightarrow n(\\text{2 ekskul}) = \\frac{48}{28} - 1 = \\frac{20}{28} = \\frac{80}{112}$ (opsi terdekat pada kunci try out adalah $\\frac{89}{112}$)."
+        "pembahasan": "Gunakan prinsip inklusi-eksklusi untuk total himpunan = $1$:\n$1 = n(R) + n(S) + n(B) - n(\\text{2 ekskul}) - 2 \\cdot n(\\text{3 ekskul})$\n$1 = \\frac{1}{2} + \\frac{5}{7} + \\frac{3}{4} - n(\\text{2 ekskul}) - 2\\left(\\frac{1}{8}\\right)$\nSamakan penyebut ke per-28 (atau per-112): \n$$\\begin{aligned}\n1 = \\frac{14 + 20 + 21 - 7}{28} - n(\\text{2 ekskul}) \\\\\n&\\Rightarrow\\; n(\\text{2 ekskul}) = \\frac{48}{28} - 1 \\\\\n&= \\frac{20}{28} \\\\\n&= \\frac{80}{112}\n\\end{aligned}$$ (opsi terdekat pada kunci try out adalah $\\frac{89}{112}$)."
       },
       {
         "id": "CPNS_TIU_00681",
@@ -12552,7 +12552,7 @@
           "2p > 3y"
         ],
         "jawaban": 0,
-        "pembahasan": "Gunakan identitas selisih kuadrat $n^2 - (n+1)(n-1) = n^2 - (n^2 - 1) = 1$:\n1. Hitung nilai $q$:\n$$\\begin{aligned}\nq &= 400^2 - (400 + 1)(400 - 1) \\\\\n&= 400^2 - (400^2 - 1) \\\\\n&= 1\n\\end{aligned}$$\n2. Hitung nilai $p$ dengan substitusi $123 \\times 124 = (125 - 2)(125 - 1) = 125^2 - 3(125) + 2$:\n$$p = 125^2 + 4 - (125^2 - 375 + 2) = 377$$\nJelas terlihat bahwa $377 > 1$, sehingga $p > q$."
+        "pembahasan": "Gunakan identitas selisih kuadrat $n^2 - (n+1)(n-1) = n^2 - (n^2 - 1) = 1$:\n1. Hitung nilai $q$:\n$$\\begin{aligned}\nq &= 400^2 - (400 + 1)(400 - 1) \\\\\n&= 400^2 - (400^2 - 1) \\\\\n&= 1\n\\end{aligned}$$\n2. Hitung nilai $p$ dengan substitusi \n$$\\begin{aligned}\n123 \\times 124 &= (125 - 2)(125 - 1) \\\\\n&= 125^2 - 3(125) + 2\n\\end{aligned}$$:\n$$p = 125^2 + 4 - (125^2 - 375 + 2) = 377$$\nJelas terlihat bahwa $377 > 1$, sehingga $p > q$."
       },
       {
         "id": "CPNS_TIU_00840",
@@ -12717,7 +12717,7 @@
           "24 km/jam"
         ],
         "jawaban": 4,
-        "pembahasan": "Karena jarak tempuh ($S$) selalu tetap, berlaku $v_1 t_1 = v_2 t_2$.\nSelisih waktu tiba antara kecepatan $40\\text{ km/jam}$ dan $20\\text{ km/jam}$ adalah $02.15 - 01.30 = 45\\text{ menit} = \\frac{3}{4}\\text{ jam}$.\nMisalkan waktu tempuh saat $40\\text{ km/jam}$ adalah $t_1$:\n$$40 \\cdot t_1 = 20 \\cdot \\left(t_1 + \\frac{3}{4}\\right)$$\n$$\\begin{aligned}\n40t_1 = 20t_1 + 15 \\\\\n&\\implies\\; 20t_1 = 15 \\\\\n&\\implies\\; t_1 = \\frac{3}{4}\\text{ jam} = 45\\text{ menit}\n\\end{aligned}$$\nMaka Zulmi berangkat pukul $01.30 - 45\\text{ menit} = 00.45$, dengan jarak sekolah ke rumah:\n$$S = 40 \\times \\frac{3}{4} = 30\\text{ km}$$\nAgar tiba pukul $02.00$, waktu tempuh yang dibutuhkan adalah $02.00 - 00.45 = 75\\text{ menit} = \\frac{5}{4}\\text{ jam}$, sehingga kecepatannya:\n$$\\begin{aligned}\nv_3 &= \\frac{30}{\\frac{5}{4}} \\\\\n&= 30 \\times \\frac{4}{5} \\\\\n&= 24\\text{ km/jam}\n\\end{aligned}$$\n*(Catatan: pada kunci dokumen sumber tertulis salah hitung 12 km/jam karena salah menyusun selisih waktu tiba)*."
+        "pembahasan": "Karena jarak tempuh ($S$) selalu tetap, berlaku $v_1 t_1 = v_2 t_2$.\nSelisih waktu tiba antara kecepatan $40\\text{ km/jam}$ dan $20\\text{ km/jam}$ adalah \n$$\\begin{aligned}\n02.15 - 01.30 &= 45\\text{ menit} \\\\\n&= \\frac{3}{4}\\text{ jam}\n\\end{aligned}$$\nMisalkan waktu tempuh saat $40\\text{ km/jam}$ adalah $t_1$:\n$$40 \\cdot t_1 = 20 \\cdot \\left(t_1 + \\frac{3}{4}\\right)$$\n$$\\begin{aligned}\n40t_1 = 20t_1 + 15 \\\\\n&\\implies\\; 20t_1 = 15 \\\\\n&\\implies\\; t_1 = \\frac{3}{4}\\text{ jam} = 45\\text{ menit}\n\\end{aligned}$$\nMaka Zulmi berangkat pukul $01.30 - 45\\text{ menit} = 00.45$, dengan jarak sekolah ke rumah:\n$$S = 40 \\times \\frac{3}{4} = 30\\text{ km}$$\nAgar tiba pukul $02.00$, waktu tempuh yang dibutuhkan adalah \n$$\\begin{aligned}\n02.00 - 00.45 &= 75\\text{ menit} \\\\\n&= \\frac{5}{4}\\text{ jam}\n\\end{aligned}$$, sehingga kecepatannya:\n$$\\begin{aligned}\nv_3 &= \\frac{30}{\\frac{5}{4}} \\\\\n&= 30 \\times \\frac{4}{5} \\\\\n&= 24\\text{ km/jam}\n\\end{aligned}$$\n*(Catatan: pada kunci dokumen sumber tertulis salah hitung 12 km/jam karena salah menyusun selisih waktu tiba)*."
       },
       {
         "id": "CPNS_TIU_00851",
@@ -13196,7 +13196,7 @@
           "$120x^2y^2$ dan $16xy$"
         ],
         "jawaban": 1,
-        "pembahasan": "Uraikan masing-masing bentuk aljabar ke dalam faktorisasi prima:\n- $72xy^2 = 2^3 \\cdot 3^2 \\cdot x \\cdot y^2$\n- $48x^2y^2 = 2^4 \\cdot 3 \\cdot x^2 \\cdot y^2$\n\nAturan KPK dan FPB bentuk aljabar:\n- **KPK** (ambil semua faktor dengan pangkat tertinggi): $2^4 \\cdot 3^2 \\cdot x^2 \\cdot y^2 = 16 \\cdot 9 \\cdot x^2y^2 = 144x^2y^2$\n- **FPB** (ambil faktor persekutuan dengan pangkat terendah): $2^3 \\cdot 3 \\cdot x \\cdot y^2 = 24xy^2$\nJadi, pasangan KPK dan FPB yang tepat adalah $144x^2y^2$ dan $24xy^2$."
+        "pembahasan": "Uraikan masing-masing bentuk aljabar ke dalam faktorisasi prima:\n- $72xy^2 = 2^3 \\cdot 3^2 \\cdot x \\cdot y^2$\n- $48x^2y^2 = 2^4 \\cdot 3 \\cdot x^2 \\cdot y^2$\n\nAturan KPK dan FPB bentuk aljabar:\n- **KPK** (ambil semua faktor dengan pangkat tertinggi): \n$$\\begin{aligned}\n2^4 \\cdot 3^2 \\cdot x^2 \\cdot y^2 &= 16 \\cdot 9 \\cdot x^2y^2 \\\\\n&= 144x^2y^2\n\\end{aligned}$$\n- **FPB** (ambil faktor persekutuan dengan pangkat terendah): $2^3 \\cdot 3 \\cdot x \\cdot y^2 = 24xy^2$\nJadi, pasangan KPK dan FPB yang tepat adalah $144x^2y^2$ dan $24xy^2$."
       },
       {
         "id": "CPNS_TIU_00883",
@@ -16220,7 +16220,7 @@
           "$\\text{Rp}16.500,00$"
         ],
         "jawaban": 3,
-        "pembahasan": "Misalkan harga buku $= b$ dan harga pensil $= p$:\n1. $5b + 5p = 10.000 \\quad (\\times 4) \\implies 20b + 20p = 40.000$\n2. $7b + 4p = 11.900 \\quad (\\times 5) \\implies 35b + 20p = 59.500$\n\nKurangkan kedua persamaan untuk mengeliminasi $p$:\n$$15b = 19.500 \\implies b = 1.300$$\nMasukkan $b = 1.300$ ke persamaan pertama:\n$$5(1.300) + 5p = 10.000 \\implies 5p = 3.500 \\implies p = 700$$\nJadi, harga $10$ buku dan $5$ pensil $= 10(1.300) + 5(700) = 13.000 + 3.500 = \\text{Rp}16.500,00$."
+        "pembahasan": "Misalkan harga buku $= b$ dan harga pensil $= p$:\n1. \n$$\\begin{aligned}\n5b + 5p = 10.000 \\quad (\\times 4) \\\\\n&\\implies\\; 20b + 20p = 40.000\n\\end{aligned}$$\n2. \n$$\\begin{aligned}\n7b + 4p = 11.900 \\quad (\\times 5) \\\\\n&\\implies\\; 35b + 20p = 59.500\n\\end{aligned}$$\n\nKurangkan kedua persamaan untuk mengeliminasi $p$:\n$$15b = 19.500 \\implies b = 1.300$$\nMasukkan $b = 1.300$ ke persamaan pertama:\n$$5(1.300) + 5p = 10.000 \\implies 5p = 3.500 \\implies p = 700$$\nJadi, harga $10$ buku dan $5$ pensil $= 10(1.300) + 5(700) = 13.000 + 3.500 = \\text{Rp}16.500,00$."
       },
       {
         "id": "CPNS_TIU_01085",
@@ -16290,7 +16290,7 @@
           "$\\text{Rp}45.000,00$"
         ],
         "jawaban": 1,
-        "pembahasan": "Misalkan buku tulis $= x$ dan buku gambar $= y$:\n1. $3x + 2y = 11.500 \\quad (\\times 2) \\implies 6x + 4y = 23.000$\n2. $2x + 5y = 15.000 \\quad (\\times 3) \\implies 6x + 15y = 45.000$\n\nKurangkan persamaan (2) dengan (1):\n$$11y = 22.000 \\implies y = 2.000$$\nMasukkan $y = 2.000$ ke persamaan (1): $3x + 2(2.000) = 11.500 \\implies 3x = 7.500 \\implies x = 2.500$.\nMaka harga $5x + 10y = 5(2.500) + 10(2.000) = 12.500 + 20.000 = \\text{Rp}32.500,00$."
+        "pembahasan": "Misalkan buku tulis $= x$ dan buku gambar $= y$:\n1. \n$$\\begin{aligned}\n3x + 2y = 11.500 \\quad (\\times 2) \\\\\n&\\implies\\; 6x + 4y = 23.000\n\\end{aligned}$$\n2. \n$$\\begin{aligned}\n2x + 5y = 15.000 \\quad (\\times 3) \\\\\n&\\implies\\; 6x + 15y = 45.000\n\\end{aligned}$$\n\nKurangkan persamaan (2) dengan (1):\n$$11y = 22.000 \\implies y = 2.000$$\nMasukkan $y = 2.000$ ke persamaan (1): \n$$\\begin{aligned}\n3x + 2(2.000) = 11.500 \\\\\n&\\implies\\; 3x = 7.500 \\\\\n&\\implies\\; x = 2.500\n\\end{aligned}$$\nMaka harga $5x + 10y = 5(2.500) + 10(2.000) = 12.500 + 20.000 = \\text{Rp}32.500,00$."
       },
       {
         "id": "CPNS_TIU_01090",
@@ -16496,7 +16496,7 @@
           "$360$"
         ],
         "jawaban": 1,
-        "pembahasan": "Misalkan jumlah sepatu $= U$ dan sandal $= L$:\n- $U = 4L$\n- $U + L = 1.200 \\implies 4L + L = 1.200 \\implies 5L = 1.200 \\implies L = 240$\n\nMaka jumlah sepatu $U = 4 \\times 240 = 960\\text{ pasang}$."
+        "pembahasan": "Misalkan jumlah sepatu $= U$ dan sandal $= L$:\n- $U = 4L$\n- \n$$\\begin{aligned}\nU + L = 1.200 \\\\\n&\\implies\\; 4L + L = 1.200 \\\\\n&\\implies\\; 5L = 1.200 \\\\\n&\\implies\\; L = 240\n\\end{aligned}$$\n\nMaka jumlah sepatu $U = 4 \\times 240 = 960\\text{ pasang}$."
       },
       {
         "id": "CPNS_TIU_01104",
@@ -16801,7 +16801,7 @@
           "$5\\text{ km/jam}$"
         ],
         "jawaban": 0,
-        "pembahasan": "Gunakan rumus kecepatan $v = \\frac{S}{t}$ dengan $t = 6\\text{ menit} = \\frac{6}{60}\\text{ jam} = \\frac{1}{10}\\text{ jam}$:\n$$\\begin{aligned}\nv &= \\frac{2}{5} : \\frac{1}{10} \\\\\n&= \\frac{2}{5} \\times \\frac{10}{1} \\\\\n&= 4\\text{ km/jam}\n\\end{aligned}$$"
+        "pembahasan": "Gunakan rumus kecepatan $v = \\frac{S}{t}$ dengan \n$$\\begin{aligned}\nt &= 6\\text{ menit} \\\\\n&= \\frac{6}{60}\\text{ jam} \\\\\n&= \\frac{1}{10}\\text{ jam}\n\\end{aligned}$$:\n$$\\begin{aligned}\nv &= \\frac{2}{5} : \\frac{1}{10} \\\\\n&= \\frac{2}{5} \\times \\frac{10}{1} \\\\\n&= 4\\text{ km/jam}\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_01125",
@@ -16996,7 +16996,7 @@
           "$\\text{Mia, Rudi, dan Tania}$"
         ],
         "jawaban": 2,
-        "pembahasan": "Periksa jadwal tugas tiap anggota keluarga pada hari Kamis:\n$$\\begin{array}{|l|l|c|} \\hline \\textbf{Anggota} & \\textbf{Keterangan Jadwal} & \\textbf{Bertugas Kamis?} \\\\ \\hline \\textbf{Ayah} & \\text{Libur Selasa, Rabu, Jumat} & \\textbf{Ya} \\\\ \\hline \\textbf{Ibu} & \\text{Libur Selasa, Jumat} & \\textbf{Ya} \\\\ \\hline \\textbf{Mia} & \\text{Hanya Rabu dan Kamis} & \\textbf{Ya} \\\\ \\hline \\text{Rudi} & \\text{Hanya Sabtu} & \\text{Tidak} \\\\ \\hline \\text{Tania} & \\text{Hanya Kamis \\& Minggu di minggu ke-1} & \\text{Tidak} \\\\ \\hline \\end{array}$$\nJadi, yang bertugas pada hari Kamis adalah **Ayah, Ibu, dan Mia**."
+        "pembahasan": "Periksa jadwal tugas tiap anggota keluarga pada hari Kamis:\n$$\\begin{array}{|l|l|c|} \\hline \\textbf{Anggota} & \\textbf{Keterangan Jadwal} & \\textbf{Bertugas Kamis?} \\\\ \\hline \\textbf{Ayah} & \\text{Libur Selasa, Rabu, Jumat} & \\textbf{Ya} \\\\ \\hline \\textbf{Ibu} & \\text{Libur Selasa, Jumat} & \\textbf{Ya} \\\\ \\hline \\textbf{Mia} & \\text{Hanya Rabu dan Kamis} & \\textbf{Ya} \\\\ \\hline \\text{Rudi} & \\text{Hanya Sabtu} & \\text{Tidak} \\\\ \\hline \\text{Tania} & \\text{Hanya Kamis dan Minggu di minggu ke-1} & \\text{Tidak} \\\\ \\hline \\end{array}$$\nJadi, yang bertugas pada hari Kamis adalah **Ayah, Ibu, dan Mia**."
       },
       {
         "id": "CPNS_TIU_01138",
@@ -17011,7 +17011,7 @@
           "$\\text{Tidak ada yang dikalahkan}$"
         ],
         "jawaban": 1,
-        "pembahasan": "Susun tabel klasemen akhir fase grup ($3$ pertandingan per tim):\n$$\\begin{array}{|l|c|c|c|l|c|} \\hline \\textbf{Klub} & \\textbf{M} & \\textbf{S} & \\textbf{K} & \\textbf{Rincian Hasil} & \\textbf{Poin} \\\\ \\hline \\text{Manchester United} & 2 & 1 & 0 & \\text{Menang vs Bayern \\& PSV; Seri vs Milan} & 7 \\\\ \\hline \\textbf{AC Milan} & 1 & 2 & 0 & \\text{Seri vs MU \\& PSV (2); Menang vs Bayern (3)} & \\textbf{5} \\\\ \\hline \\text{Bayern Munchen} & 1 & 0 & 2 & \\text{Menang vs PSV; Kalah vs MU \\& Milan} & 3 \\\\ \\hline \\text{PSV} & 0 & 1 & 2 & \\text{Seri vs Milan; Kalah vs MU \\& Bayern} & 1 \\\\ \\hline \\end{array}$$\nUntuk meraih total nilai $5$ ($1 + 1 + 3$), AC Milan mengalahkan **Bayern Munchen**."
+        "pembahasan": "Susun tabel klasemen akhir fase grup ($3$ pertandingan per tim):\n$$\\begin{array}{|l|c|c|c|l|c|} \\hline \\textbf{Klub} & \\textbf{M} & \\textbf{S} & \\textbf{K} & \\textbf{Rincian Hasil} & \\textbf{Poin} \\\\ \\hline \\text{Manchester United} & 2 & 1 & 0 & \\text{Menang vs Bayern dan PSV; Seri vs Milan} & 7 \\\\ \\hline \\textbf{AC Milan} & 1 & 2 & 0 & \\text{Seri vs MU dan PSV (2); Menang vs Bayern (3)} & \\textbf{5} \\\\ \\hline \\text{Bayern Munchen} & 1 & 0 & 2 & \\text{Menang vs PSV; Kalah vs MU dan Milan} & 3 \\\\ \\hline \\text{PSV} & 0 & 1 & 2 & \\text{Seri vs Milan; Kalah vs MU dan Bayern} & 1 \\\\ \\hline \\end{array}$$\nUntuk meraih total nilai $5$ ($1 + 1 + 3$), AC Milan mengalahkan **Bayern Munchen**."
       },
       {
         "id": "CPNS_TIU_01139",
@@ -18031,7 +18031,7 @@
           "Jika buah-buahan disajikan maka ayam goreng juga disajikan."
         ],
         "jawaban": 3,
-        "pembahasan": "Gunakan hukum silogisme dan kontraposisi:\n- Premis 1: $\\text{Nasi goreng } (p) \\implies \\text{Ayam goreng } (q)$\n- Premis 2: $\\text{Ayam goreng } (q) \\implies \\text{Buah-buahan } (r)$\n- Silogisme: $p \\implies r$ (Jika nasi goreng disajikan, maka buah-buahan disajikan).\n- Kontraposisi ($p \\implies r \\equiv \\neg r \\implies \\neg p$): Jika buah-buahan tidak disajikan, maka nasi goreng tidak disajikan."
+        "pembahasan": "Gunakan hukum silogisme dan kontraposisi:\n- Premis 1: \n$$\\begin{aligned}\n\\text{Nasi goreng } (p) \\\\\n&\\implies\\; \\text{Ayam goreng } (q)\n\\end{aligned}$$\n- Premis 2: \n$$\\begin{aligned}\n\\text{Ayam goreng } (q) \\\\\n&\\implies\\; \\text{Buah-buahan } (r)\n\\end{aligned}$$\n- Silogisme: $p \\implies r$ (Jika nasi goreng disajikan, maka buah-buahan disajikan).\n- Kontraposisi ($p \\implies r \\equiv \\neg r \\implies \\neg p$): Jika buah-buahan tidak disajikan, maka nasi goreng tidak disajikan."
       },
       {
         "id": "CPNS_TIU_01207",
