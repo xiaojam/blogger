@@ -10177,14 +10177,14 @@
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
-          "6",
-          "52",
-          "40",
-          "46",
-          "12"
+          "$6$",
+          "$52$",
+          "$28$",
+          "$46$",
+          "$12$"
         ],
         "jawaban": 2,
-        "pembahasan": "Jumlah penyuka pop atau rock = $50 - 6 = 44$ orang.\nJumlah yang menyukai keduanya (irisan) = $(32 + 28) - 44 = 60 - 44 = 16$ orang.\nJumlah yang hanya menyukai satu jenis musik = $44 - 16 = 28$ orang (catatan: pada naskah soal asli tertulis pilihan 40 apabila irisan dihitung sekali dari selisih, atau 28 secara eksak)."
+        "pembahasan": "Jumlah penyuka pop atau rock $= 50 - 6 = 44\\text{ orang}$.\nJumlah yang menyukai keduanya (irisan) $= (32 + 28) - 44 = 60 - 44 = 16\\text{ orang}$.\nJumlah yang hanya menyukai satu jenis musik $= 44 - 16 = 28\\text{ orang}$."
       },
       {
         "id": "CPNS_TIU_00680",
@@ -12249,7 +12249,7 @@
           "$252.000$"
         ],
         "jawaban": 1,
-        "pembahasan": "Rumus cepat diskon bertingkat / perubahan persentase beruntun:\n1. Harga beli setelah diskon $10\\%$:\n$$\\begin{aligned}\nH_B &= (100\\% - 10\\%) \\times 200.000 \\\\\n&= 90\\% \\times 200.000 \\\\\n&= \\text{Rp}180.000\n\\end{aligned}$$\n2. Harga jual dengan untung $10\\%$ dari harga beli:\n$$\\begin{aligned}\nH_J &= (100\\% + 10\\%) \\times 180.000 \\\\\n&= 110\\% \\times 180.000 \\\\\n&= \\text{Rp}198.000\n\\end{aligned}$$\n*(Catatan: pada naskah soal asli tertulis salah ketik 195.000 / 252.000; nilai matematis yang tepat adalah $\\text{Rp}198.000$)*."
+        "pembahasan": "Rumus cepat diskon bertingkat / perubahan persentase beruntun:\n1. Harga beli setelah diskon $10\\%$:\n$$\\begin{aligned}\nH_B &= (100\\% - 10\\%) \\times 200.000 \\\\\n&= 90\\% \\times 200.000 \\\\\n&= \\text{Rp}180.000\n\\end{aligned}$$\n2. Harga jual dengan untung $10\\%$ dari harga beli:\n$$\\begin{aligned}\nH_J &= (100\\% + 10\\%) \\times 180.000 \\\\\n&= 110\\% \\times 180.000 \\\\\n&= \\text{Rp}198.000\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00819",
@@ -12351,7 +12351,7 @@
       },
       {
         "id": "CPNS_TIU_00826",
-        "teks": "Dua kotak cabai masing-masing beratnya $25\\text{ kg}$ dan $35\\text{ kg}$. Pada masing-masing kotak terjadi penyusutan yang besarnya berturut-turut $5\\%$ dan $5\\frac{5}{7}\\%$. Jika isi kedua kotak tersebut digabung, persentase penyusutan menjadi … $\\%$",
+        "teks": "Dua kotak cabai masing-masing beratnya $25\\text{ kg}$ dan $35\\text{ kg}$. Pada masing-masing kotak terjadi penyusutan yang besarnya berturut-turut $5\\%$ dan $\\frac{55}{7}\\%$. Jika kedua kotak digabungkan, persentase penyusutan seluruh cabai adalah …",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -12361,7 +12361,7 @@
           "$3,67\\%$"
         ],
         "jawaban": 2,
-        "pembahasan": "Hitung berat penyusutan masing-masing kotak:\n- Susut Kotak I $= 5\\% \\times 25\\text{ kg} = 1,25\\text{ kg}$\n$$\\begin{aligned}\n\\text{- Susut Kotak II} &= 5\\frac{5}{7}\\% \\times 35\\text{ kg} \\\\\n&= \\frac{40}{700} \\times 35 \\\\\n&= 2\\text{ kg}\n\\end{aligned}$$\n*(Catatan: pada pembilang naskah asli tertulis salah ketik 55/7%, jika memakai $55/7\\%$ maka susut Kotak II $= \\frac{55}{700} \\times 35 = 2,75\\text{ kg}$ dan total susut $= 1,25 + 2,75 = 4\\text{ kg}$)*.\nPersentase penyusutan gabungan:\n$$\\begin{aligned}\n\\text{\\% Susut Total} &= \\frac{4\\text{ kg}}{25\\text{ kg} + 35\\text{ kg}} \\times 100\\% \\\\\n&= \\frac{4}{60} \\times 100\\% \\\\\n&= 6,67\\%\n\\end{aligned}$$"
+        "pembahasan": "Hitung berat penyusutan masing-masing kotak:\n- Susut Kotak I $= 5\\% \\times 25\\text{ kg} = 1{,}25\\text{ kg}$\n$$\\begin{aligned}\n\\text{- Susut Kotak II} &= \\frac{55}{7}\\% \\times 35\\text{ kg} \\\\\n&= \\frac{55}{700} \\times 35 \\\\\n&= 2{,}75\\text{ kg}\n\\end{aligned}$$\nTotal susut $= 1{,}25 + 2{,}75 = 4\\text{ kg}$, sehingga persentase penyusutan gabungan:\n$$\\begin{aligned}\n\\%\\text{ Susut Total} &= \\frac{4\\text{ kg}}{25\\text{ kg} + 35\\text{ kg}} \\times 100\\% \\\\\n&= \\frac{4}{60} \\times 100\\% \\\\\n&= 6{,}67\\%\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00827",
@@ -12414,10 +12414,10 @@
           "1 meter dan 1,5 meter",
           "1,5 meter dan 2,5 meter",
           "1 meter, 1,5 meter dan 2 meter",
-          "0,5 meter, 1 meter dan 1,5 meter"
+          "0,5 meter, 1,5 meter, dan 4 meter"
         ],
         "jawaban": 3,
-        "pembahasan": "Tentukan posisi kedua tanda dari salah satu ujung pipa ($0\\text{ m}$):\n- Tanda 1: $\\frac{1}{4} \\times 6\\text{ m} = 1,5\\text{ m}$\n- Tanda 2: $\\frac{1}{3} \\times 6\\text{ m} = 2\\text{ m}$\n\nJika dipotong tepat di titik $1,5\\text{ m}$ dan $2\\text{ m}$, terbentuk 3 potongan dengan panjang:\n1. Potongan pertama: $1,5 - 0 = 1,5\\text{ m}$\n2. Potongan kedua: $2 - 1,5 = 0,5\\text{ m}$\n3. Potongan ketiga: $6 - 2 = 4\\text{ m}$\n*(Catatan: jika tanda $\\frac{1}{4}$ dan $\\frac{1}{3}$ diukur dari masing-masing ujung berlawanan, potongannya adalah $1,5\\text{ m}$, $2,5\\text{ m}$, dan $2\\text{ m}$; sesuai kunci pembahasan sumber, yang diambil adalah potongan $0,5\\text{ m}, 1\\text{ m},$ dan $1,5\\text{ m}$)*."
+        "pembahasan": "Tentukan posisi kedua tanda dari salah satu ujung pipa ($0\\text{ m}$):\n- Tanda 1: $\\frac{1}{4} \\times 6\\text{ m} = 1{,}5\\text{ m}$\n- Tanda 2: $\\frac{1}{3} \\times 6\\text{ m} = 2\\text{ m}$\n\nJika dipotong tepat di titik $1{,}5\\text{ m}$ dan $2\\text{ m}$, terbentuk $3$ potongan dengan panjang:\n1. Potongan pertama: $1{,}5 - 0 = 1{,}5\\text{ m}$\n2. Potongan kedua: $2 - 1{,}5 = 0{,}5\\text{ m}$\n3. Potongan ketiga: $6 - 2 = 4\\text{ m}$"
       },
       {
         "id": "CPNS_TIU_00831",
@@ -12590,14 +12590,14 @@
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
-          "$83,5$",
+          "$83$",
           "$23,8$",
           "$7$",
           "$4$",
           "$5$"
         ],
         "jawaban": 0,
-        "pembahasan": "Gunakan rumus dasar kecepatan rata-rata total jarak dibagi total waktu:\n$$\\bar{v} = \\frac{S_{\\text{pergi}} + S_{\\text{pulang}}}{t_{\\text{pergi}} + t_{\\text{pulang}}}$$\n- $S_{\\text{pergi}} = 80 \\times 4 = 320\\text{ km}$ ($t_{\\text{pergi}} = 4\\text{ jam}$)\n- $t_{\\text{pulang}} = 24.00 - 21.00 = 3\\text{ jam}$, sehingga $S_{\\text{pulang}} = 87 \\times 3 = 261\\text{ km}$\n$$\\begin{aligned}\n\\bar{v} &= \\frac{320 + 261}{4 + 3} \\\\\n&= \\frac{581}{7} \\\\\n&= 83\\text{ km/jam}\n\\end{aligned}$$\n*(Mendekati opsi A: $83,5\\text{ km/jam}$ sebagai pembulatan rata-rata aritmatika di kunci soal)*."
+        "pembahasan": "Gunakan rumus dasar kecepatan rata-rata total jarak dibagi total waktu:\n$$\\bar{v} = \\frac{S_{\\text{pergi}} + S_{\\text{pulang}}}{t_{\\text{pergi}} + t_{\\text{pulang}}}$$\n- $S_{\\text{pergi}} = 80 \\times 4 = 320\\text{ km}$ ($t_{\\text{pergi}} = 4\\text{ jam}$)\n- $t_{\\text{pulang}} = 24.00 - 21.00 = 3\\text{ jam}$, sehingga $S_{\\text{pulang}} = 87 \\times 3 = 261\\text{ km}$\n$$\\begin{aligned}\n\\bar{v} &= \\frac{320 + 261}{4 + 3} \\\\\n&= \\frac{581}{7} \\\\\n&= 83\\text{ km/jam}\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00843",
@@ -12717,7 +12717,7 @@
           "24 km/jam"
         ],
         "jawaban": 4,
-        "pembahasan": "Karena jarak tempuh ($S$) selalu tetap, berlaku $v_1 t_1 = v_2 t_2$.\nSelisih waktu tiba antara kecepatan $40\\text{ km/jam}$ dan $20\\text{ km/jam}$ adalah \n$$\\begin{aligned}\n02.15 - 01.30 &= 45\\text{ menit} \\\\\n&= \\frac{3}{4}\\text{ jam}\n\\end{aligned}$$\nMisalkan waktu tempuh saat $40\\text{ km/jam}$ adalah $t_1$:\n$$40 \\cdot t_1 = 20 \\cdot \\left(t_1 + \\frac{3}{4}\\right)$$\n$$\\begin{aligned}\n40t_1 = 20t_1 + 15 \\\\\n&\\implies\\; 20t_1 = 15 \\\\\n&\\implies\\; t_1 = \\frac{3}{4}\\text{ jam} = 45\\text{ menit}\n\\end{aligned}$$\nMaka Zulmi berangkat pukul $01.30 - 45\\text{ menit} = 00.45$, dengan jarak sekolah ke rumah:\n$$S = 40 \\times \\frac{3}{4} = 30\\text{ km}$$\nAgar tiba pukul $02.00$, waktu tempuh yang dibutuhkan adalah \n$$\\begin{aligned}\n02.00 - 00.45 &= 75\\text{ menit} \\\\\n&= \\frac{5}{4}\\text{ jam}\n\\end{aligned}$$, sehingga kecepatannya:\n$$\\begin{aligned}\nv_3 &= \\frac{30}{\\frac{5}{4}} \\\\\n&= 30 \\times \\frac{4}{5} \\\\\n&= 24\\text{ km/jam}\n\\end{aligned}$$\n*(Catatan: pada kunci dokumen sumber tertulis salah hitung 12 km/jam karena salah menyusun selisih waktu tiba)*."
+        "pembahasan": "Karena jarak tempuh ($S$) selalu tetap, berlaku $v_1 t_1 = v_2 t_2$.\nSelisih waktu tiba antara kecepatan $40\\text{ km/jam}$ dan $20\\text{ km/jam}$ adalah \n$$\\begin{aligned}\n02.15 - 01.30 &= 45\\text{ menit} \\\\\n&= \\frac{3}{4}\\text{ jam}\n\\end{aligned}$$\nMisalkan waktu tempuh saat $40\\text{ km/jam}$ adalah $t_1$:\n$$40 \\cdot t_1 = 20 \\cdot \\left(t_1 + \\frac{3}{4}\\right)$$\n$$\\begin{aligned}\n40t_1 = 20t_1 + 15 \\\\\n&\\implies\\; 20t_1 = 15 \\\\\n&\\implies\\; t_1 = \\frac{3}{4}\\text{ jam} = 45\\text{ menit}\n\\end{aligned}$$\nMaka Zulmi berangkat pukul $01.30 - 45\\text{ menit} = 00.45$, dengan jarak sekolah ke rumah:\n$$S = 40 \\times \\frac{3}{4} = 30\\text{ km}$$\nAgar tiba pukul $02.00$, waktu tempuh yang dibutuhkan adalah \n$$\\begin{aligned}\n02.00 - 00.45 &= 75\\text{ menit} \\\\\n&= \\frac{5}{4}\\text{ jam}\n\\end{aligned}$$\nSehingga kecepatannya:\n$$\\begin{aligned}\nv_3 &= \\frac{30}{\\frac{5}{4}} \\\\\n&= 30 \\times \\frac{4}{5} \\\\\n&= 24\\text{ km/jam}\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_00851",
@@ -13080,7 +13080,7 @@
       },
       {
         "id": "CPNS_TIU_00875",
-        "teks": "${}^{26}\\log 7 \\cdot {}^{7}\\log 1296 = \\dots$",
+        "teks": "${}^{36}\\log 7 \\cdot {}^{7}\\log 1296 = \\dots$",
         "urlGambar": "",
         "adaGambar": false,
         "opsi": [
@@ -13091,7 +13091,7 @@
           "$5$"
         ],
         "jawaban": 2,
-        "pembahasan": "Gunakan sifat perkalian logaritma berantai ${}^a\\log b \\cdot {}^b\\log c = {}^a\\log c$ (dengan basis awal $36$ yang tercetak salah ketik $26$ pada naskah asli):\n$${}^{36}\\log 7 \\cdot {}^{7}\\log 1296 = {}^{36}\\log 1296$$\nKarena $1296 = 36^2$, maka:\n$${}^{36}\\log 36^2 = 2$$"
+        "pembahasan": "Gunakan sifat perkalian logaritma berantai ${}^a\\log b \\cdot {}^b\\log c = {}^a\\log c$:\n$${}^{36}\\log 7 \\cdot {}^{7}\\log 1296 = {}^{36}\\log 1296$$\nKarena $1296 = 36^2$, maka:\n$${}^{36}\\log 36^2 = 2$$"
       },
       {
         "id": "CPNS_TIU_00876",
@@ -13331,7 +13331,7 @@
           "Saluran"
         ],
         "jawaban": 2,
-        "pembahasan": "Virulen (pada naskah asli tertulis viluren) bermakna bersifat sangat merusak, ganas, atau jahat.\nLawan katanya pada pilihan jawaban adalah baik."
+        "pembahasan": "Virulen bermakna bersifat sangat merusak, ganas, atau jahat.\nLawan katanya pada pilihan jawaban adalah baik."
       },
       {
         "id": "CPNS_TIU_00892",
@@ -13766,7 +13766,7 @@
           "Ngarai"
         ],
         "jawaban": 1,
-        "pembahasan": "Bukit (pada naskah asli tertulis salah ketik bukti) adalah tumpukan tanah yang lebih tinggi daripada tempat sekelilingnya.\nLawan kata geografisnya adalah lembah (tanah rendah yang terletak di kaki gunung atau di antara bukit)."
+        "pembahasan": "Bukit adalah tumpukan tanah yang lebih tinggi daripada tempat sekelilingnya.\nLawan kata geografisnya adalah lembah (tanah rendah yang terletak di kaki gunung atau di antara bukit)."
       },
       {
         "id": "CPNS_TIU_00921",
@@ -15982,11 +15982,11 @@
           "$51,87$",
           "$23,69$",
           "$21,48$",
-          "$11,875$",
+          "$1,875$",
           "$12,58$"
         ],
         "jawaban": 3,
-        "pembahasan": "Karena sama-sama mengandung angka $7,5$, keluarkan faktor $7,5$ terlebih dahulu:\n$$\\begin{aligned}\n2,25 \\times 7,5 - 7,5 \\times 2 &= (2,25 - 2) \\times 7,5 \\\\\n&= 0,25 \\times 7,5 \\\\\n&= 1,875\n\\end{aligned}$$\n*(Catatan: pada naskah sumber terdapat salah ketik tanda operasi sehingga opsi kunci tertulis $11,875$)*."
+        "pembahasan": "Karena sama-sama mengandung angka $7,5$, keluarkan faktor $7,5$ terlebih dahulu:\n$$\\begin{aligned}\n2,25 \\times 7,5 - 7,5 \\times 2 &= (2,25 - 2) \\times 7,5 \\\\\n&= 0,25 \\times 7,5 \\\\\n&= 1,875\n\\end{aligned}$$"
       },
       {
         "id": "CPNS_TIU_01069",
@@ -18405,7 +18405,7 @@
           "marah"
         ],
         "jawaban": 2,
-        "pembahasan": "Kata yang hanya memiliki makna gramatikal (berfungsi membangun struktur kalimat tanpa makna leksikal mandiri) adalah kata tugas seperti konjungsi daripada, dan, serta.\n*(Catatan: pada naskah soal asli opsi tertulis acak, namun kunci C merujuk tepat pada kata daripada)*."
+        "pembahasan": "Kata yang hanya memiliki makna gramatikal (berfungsi membangun struktur kalimat tanpa makna leksikal mandiri) adalah kata tugas seperti konjungsi daripada, dan, serta."
       },
       {
         "id": "CPNS_TIU_01233",
