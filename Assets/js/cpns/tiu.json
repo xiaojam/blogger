@@ -26182,6 +26182,1056 @@
         ],
         "jawaban": 0,
         "pembahasan": "Jumlah persegi kecil pada kolom 3 merupakan hasil penjumlahan kolom 1 dan kolom 2 ($1+1=2$; $1+2=3$; maka $2+3=5$)."
+      },
+      {
+        "id": "CPNS_TIU_01751",
+        "teks": "Perhatikan tabel kinerja layanan empat cabang berikut.\n\n| Cabang | Berkas Masuk | Selesai Tepat Waktu | Waktu Tunggu |\n| :---: | :---: | :---: | :---: |\n| A | 400 | 360 | 20 menit |\n| B | 500 | 425 | 28 menit |\n| C | 300 | 285 | 15 menit |\n| D | 250 | 200 | 32 menit |\n\nCabang yang memiliki persentase penyelesaian tepat waktu tertinggi adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Cabang D (80%)",
+          "Cabang A dan C sama",
+          "Cabang C (95%)",
+          "Cabang B (85%)",
+          "Cabang A (90%)"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Persentase selesai tepat waktu: A $= 360/400 = 90\\%$, B $= 425/500 = 85\\%$, C $= 285/300 = 95\\%$, D $= 200/250 = 80\\%$. Tertinggi adalah Cabang C."
+      },
+      {
+        "id": "CPNS_TIU_01752",
+        "teks": "Berdasarkan tabel kinerja empat cabang berikut.\n\n| Cabang | Berkas Masuk | Selesai Tepat Waktu | Waktu Tunggu |\n| :---: | :---: | :---: | :---: |\n| A | 400 | 360 | 20 menit |\n| B | 500 | 425 | 28 menit |\n| C | 300 | 285 | 15 menit |\n| D | 250 | 200 | 32 menit |\n\nBerapakah total berkas yang belum selesai tepat waktu dari seluruh cabang?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "155 berkas",
+          "205 berkas",
+          "190 berkas",
+          "180 berkas",
+          "165 berkas"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Belum tepat waktu: A $= 40$, B $= 75$, C $= 15$, D $= 50$. Total $= 40 + 75 + 15 + 50 = 180$ berkas."
+      },
+      {
+        "id": "CPNS_TIU_01753",
+        "teks": "Cermati tabel kinerja layanan berikut.\n\n| Cabang | Berkas Masuk | Selesai Tepat Waktu | Waktu Tunggu |\n| :---: | :---: | :---: | :---: |\n| A | 400 | 360 | 20 menit |\n| B | 500 | 425 | 28 menit |\n| C | 300 | 285 | 15 menit |\n| D | 250 | 200 | 32 menit |\n\nKesimpulan induktif yang paling didukung pola waktu tunggu terhadap persentase tepat waktu pada tabel tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Persentase tepat waktu hanya dipengaruhi oleh lokasi gedung cabang",
+          "Cabang dengan waktu tunggu lebih singkat cenderung mencatat persentase tepat waktu lebih tinggi",
+          "Cabang D memiliki jumlah petugas paling sedikit di seluruh wilayah kerja",
+          "Jumlah berkas masuk terbanyak selalu menghasilkan waktu tunggu paling singkat",
+          "Seluruh cabang di luar tabel pasti memiliki waktu tunggu di bawah 15 menit"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Urutan waktu tunggu C(15) < A(20) < B(28) < D(32) berlawanan tepat dengan urutan persentase tepat waktu C(95%) > A(90%) > B(85%) > D(80%)."
+      },
+      {
+        "id": "CPNS_TIU_01754",
+        "teks": "Merujuk tabel kinerja empat cabang berikut.\n\n| Cabang | Berkas Masuk | Selesai Tepat Waktu | Waktu Tunggu |\n| :---: | :---: | :---: | :---: |\n| A | 400 | 360 | 20 menit |\n| B | 500 | 425 | 28 menit |\n| C | 300 | 285 | 15 menit |\n| D | 250 | 200 | 32 menit |\n\nPersentase berkas selesai tepat waktu gabungan dari Cabang A dan Cabang B adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "88,0%",
+          "87,5%",
+          "85,0%",
+          "86,5%",
+          "87,2%"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Total selesai tepat waktu A+B $= 360 + 425 = 785$. Total berkas masuk $= 400 + 500 = 900$. Persentase $= \\frac{785}{900} \\times 100\\% = 87{,}22\\% \\approx 87{,}2\\%$."
+      },
+      {
+        "id": "CPNS_TIU_01755",
+        "teks": "Tabel berikut mencatat volume penjualan (dalam unit) empat produk selama satu tahun.\n\n| Produk | Kuartal I | Kuartal II | Kuartal III | Kuartal IV |\n| :---: | :---: | :---: | :---: | :---: |\n| P | 120 | 150 | 180 | 210 |\n| Q | 200 | 180 | 160 | 140 |\n| R | 80 | 100 | 100 | 120 |\n| S | 150 | 150 | 200 | 250 |\n\nPersentase kenaikan penjualan Produk P dari Kuartal I ke Kuartal IV adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "75%",
+          "80%",
+          "60%",
+          "65%",
+          "70%"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Kenaikan $= \\frac{210 - 120}{120} \\times 100\\% = \\frac{90}{120} \\times 100\\% = 75\\%$."
+      },
+      {
+        "id": "CPNS_TIU_01756",
+        "teks": "Perhatikan tabel penjualan berikut.\n\n| Produk | Kuartal I | Kuartal II | Kuartal III | Kuartal IV |\n| :---: | :---: | :---: | :---: | :---: |\n| P | 120 | 150 | 180 | 210 |\n| Q | 200 | 180 | 160 | 140 |\n| R | 80 | 100 | 100 | 120 |\n| S | 150 | 150 | 200 | 250 |\n\nProduk manakah yang mencatatkan total penjualan tahunan tertinggi?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Produk S (750 unit)",
+          "Produk P dan Q sama (680 unit)",
+          "Produk R (400 unit)",
+          "Produk Q (680 unit)",
+          "Produk P (660 unit)"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Total tahunan: P $= 660$, Q $= 680$, R $= 400$, S $= 750$. Tertinggi adalah Produk S."
+      },
+      {
+        "id": "CPNS_TIU_01757",
+        "teks": "Amati tabel penjualan empat produk berikut.\n\n| Produk | Kuartal I | Kuartal II | Kuartal III | Kuartal IV |\n| :---: | :---: | :---: | :---: | :---: |\n| P | 120 | 150 | 180 | 210 |\n| Q | 200 | 180 | 160 | 140 |\n| R | 80 | 100 | 100 | 120 |\n| S | 150 | 150 | 200 | 250 |\n\nSelisih antara total penjualan seluruh produk pada Kuartal IV dan Kuartal I adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "190 unit",
+          "170 unit",
+          "160 unit",
+          "180 unit",
+          "150 unit"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Kuartal IV $= 210 + 140 + 120 + 250 = 720$. Kuartal I $= 120 + 200 + 80 + 150 = 550$. Selisih $= 170$ unit."
+      },
+      {
+        "id": "CPNS_TIU_01758",
+        "teks": "Berdasarkan tabel penjualan berikut.\n\n| Produk | Kuartal I | Kuartal II | Kuartal III | Kuartal IV |\n| :---: | :---: | :---: | :---: | :---: |\n| P | 120 | 150 | 180 | 210 |\n| Q | 200 | 180 | 160 | 140 |\n| R | 80 | 100 | 100 | 120 |\n| S | 150 | 150 | 200 | 250 |\n\nJika tren Produk Q berlanjut turun dengan selisih konstan per kuartal, perkiraan penjualan Produk Q pada Kuartal V adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "125 unit",
+          "120 unit",
+          "100 unit",
+          "110 unit",
+          "130 unit"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Produk Q turun tetap sebesar $20$ unit tiap kuartal ($200, 180, 160, 140 \\to 120$)."
+      },
+      {
+        "id": "CPNS_TIU_01759",
+        "teks": "Cermati tabel anggaran dan realisasi empat unit berikut.\n\n| Unit | Pagu (juta Rp) | Realisasi (juta Rp) | Output (kegiatan) |\n| :---: | :---: | :---: | :---: |\n| Keuangan | 400 | 380 | 19 |\n| SDM | 300 | 270 | 18 |\n| Humas | 250 | 200 | 10 |\n| TI | 500 | 450 | 15 |\n\nUnit manakah yang memiliki biaya rata-rata paling hemat per kegiatan?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Unit Keuangan dan SDM sama",
+          "Unit TI (Rp30 juta/kegiatan)",
+          "Unit Humas (Rp20 juta/kegiatan)",
+          "Unit SDM (Rp15 juta/kegiatan)",
+          "Unit Keuangan (Rp20 juta/kegiatan)"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Biaya/kegiatan: Keuangan $= 380/19 = 20$, SDM $= 270/18 = 15$, Humas $= 200/10 = 20$, TI $= 450/15 = 30$. Paling hemat adalah SDM."
+      },
+      {
+        "id": "CPNS_TIU_01760",
+        "teks": "Perhatikan tabel anggaran berikut.\n\n| Unit | Pagu (juta Rp) | Realisasi (juta Rp) | Output (kegiatan) |\n| :---: | :---: | :---: | :---: |\n| Keuangan | 400 | 380 | 19 |\n| SDM | 300 | 270 | 18 |\n| Humas | 250 | 200 | 10 |\n| TI | 500 | 450 | 15 |\n\nPersentase serapan anggaran keseluruhan dari keempat unit tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "89,7%",
+          "88,0%",
+          "89,0%",
+          "91,2%",
+          "90,0%"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Total realisasi $= 380 + 270 + 200 + 450 = 1.300$. Total pagu $= 400 + 300 + 250 + 500 = 1.450$. Serapan $= \\frac{1300}{1450} \\times 100\\% = 89{,}66\\% \\approx 89{,}7\\%$."
+      },
+      {
+        "id": "CPNS_TIU_01761",
+        "teks": "Merujuk tabel anggaran empat unit berikut.\n\n| Unit | Pagu (juta Rp) | Realisasi (juta Rp) | Output (kegiatan) |\n| :---: | :---: | :---: | :---: |\n| Keuangan | 400 | 380 | 19 |\n| SDM | 300 | 270 | 18 |\n| Humas | 250 | 200 | 10 |\n| TI | 500 | 450 | 15 |\n\nRasio antara sisa anggaran yang belum terserap pada Unit TI dan Unit Keuangan adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "4 : 1",
+          "5 : 2",
+          "3 : 2",
+          "5 : 3",
+          "2 : 1"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Sisa TI $= 500 - 450 = 50$. Sisa Keuangan $= 400 - 380 = 20$. Rasio $= 50 : 20 = 5 : 2$."
+      },
+      {
+        "id": "CPNS_TIU_01762",
+        "teks": "Berdasarkan tabel anggaran berikut.\n\n| Unit | Pagu (juta Rp) | Realisasi (juta Rp) | Output (kegiatan) |\n| :---: | :---: | :---: | :---: |\n| Keuangan | 400 | 380 | 19 |\n| SDM | 300 | 270 | 18 |\n| Humas | 250 | 200 | 10 |\n| TI | 500 | 450 | 15 |\n\nPernyataan berikut yang tidak sesuai dengan data pada tabel adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Unit TI memiliki sisa pagu terbesar secara nominal",
+          "Unit SDM menyerap tepat 90% dari pagunya",
+          "Unit Keuangan mencatat serapan sebesar 95%",
+          "Unit Humas memiliki serapan anggaran paling tinggi",
+          "Total output keempat unit adalah 62 kegiatan"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Serapan Humas $= 200/250 = 80\\%$, justru paling rendah dibanding Keuangan ($95\\%$), SDM ($90\\%$), dan TI ($90\\%$)."
+      },
+      {
+        "id": "CPNS_TIU_01763",
+        "teks": "Perhatikan tabel nilai lima kandidat berikut.\n\n| Kandidat | Tes Tulis | Wawancara | Pengalaman |\n| :---: | :---: | :---: | :---: |\n| K1 | 85 | 78 | 4 tahun |\n| K2 | 76 | 88 | 3 tahun |\n| K3 | 82 | 84 | 5 tahun |\n| K4 | 90 | 72 | 2 tahun |\n| K5 | 80 | 86 | 4 tahun |\n\nJika syarat lolos adalah Tes Tulis minimal 80, Wawancara minimal 80, dan Pengalaman minimal 4 tahun, kandidat mana saja yang lolos?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "K3 dan K5",
+          "K2, K3, dan K5",
+          "K1, K3, dan K5",
+          "K3 dan K4",
+          "K1 dan K5"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Filter bertahap: Tulis $\\ge 80$ menyisakan K1, K3, K4, K5. Wawancara $\\ge 80$ menyisakan K3 dan K5. Keduanya memiliki pengalaman $\\ge 4$ tahun."
+      },
+      {
+        "id": "CPNS_TIU_01764",
+        "teks": "Cermati tabel seleksi kandidat berikut.\n\n| Kandidat | Tes Tulis | Wawancara | Pengalaman |\n| :---: | :---: | :---: | :---: |\n| K1 | 85 | 78 | 4 tahun |\n| K2 | 76 | 88 | 3 tahun |\n| K3 | 82 | 84 | 5 tahun |\n| K4 | 90 | 72 | 2 tahun |\n| K5 | 80 | 86 | 4 tahun |\n\nJika nilai akhir dihitung dengan bobot 60% Tes Tulis dan 40% Wawancara, kandidat manakah yang meraih nilai akhir tertinggi?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "K3 dan K4 sama (82,8)",
+          "K5 (82,4)",
+          "K2 (80,8)",
+          "K3 saja (83,0)",
+          "K1 (82,2)"
+        ],
+        "jawaban": 0,
+        "pembahasan": "K1: $51+31{,}2=82{,}2$; K2: $45{,}6+35{,}2=80{,}8$; K3: $49{,}2+33{,}6=82{,}8$; K4: $54+28{,}8=82{,}8$; K5: $48+34{,}4=82{,}4$. K3 dan K4 seri di $82{,}8$."
+      },
+      {
+        "id": "CPNS_TIU_01765",
+        "teks": "Amati tabel lima kandidat berikut.\n\n| Kandidat | Tes Tulis | Wawancara | Pengalaman |\n| :---: | :---: | :---: | :---: |\n| K1 | 85 | 78 | 4 tahun |\n| K2 | 76 | 88 | 3 tahun |\n| K3 | 82 | 84 | 5 tahun |\n| K4 | 90 | 72 | 2 tahun |\n| K5 | 80 | 86 | 4 tahun |\n\nRata-rata nilai Tes Tulis kelima kandidat tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "81,8",
+          "83,0",
+          "83,4",
+          "82,6",
+          "82,2"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Jumlah Tes Tulis $= 85 + 76 + 82 + 90 + 80 = 413$. Rata-rata $= \\frac{413}{5} = 82{,}6$."
+      },
+      {
+        "id": "CPNS_TIU_01766",
+        "teks": "Merujuk tabel nilai kandidat berikut.\n\n| Kandidat | Tes Tulis | Wawancara | Pengalaman |\n| :---: | :---: | :---: | :---: |\n| K1 | 85 | 78 | 4 tahun |\n| K2 | 76 | 88 | 3 tahun |\n| K3 | 82 | 84 | 5 tahun |\n| K4 | 90 | 72 | 2 tahun |\n| K5 | 80 | 86 | 4 tahun |\n\nSelisih antara rata-rata nilai Wawancara dan rata-rata nilai Tes Tulis adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "1,4",
+          "0,8",
+          "1,0",
+          "1,2",
+          "0,6"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Jumlah Wawancara $= 78 + 88 + 84 + 72 + 86 = 408$, rata-rata $= 81{,}6$. Selisih $= 82{,}6 - 81{,}6 = 1{,}0$."
+      },
+      {
+        "id": "CPNS_TIU_01767",
+        "teks": "Tabel berikut menyajikan data peserta pelatihan dari empat wilayah.\n\n| Wilayah | Pria | Wanita | Lulus |\n| :---: | :---: | :---: | :---: |\n| Jawa | 60 | 40 | 88 |\n| Sumatra | 45 | 35 | 64 |\n| Kalimantan | 25 | 15 | 30 |\n| Sulawesi | 30 | 30 | 51 |\n\nWilayah manakah yang memiliki persentase peserta wanita terbesar?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Jawa dan Sulawesi sama",
+          "Jawa (40%)",
+          "Kalimantan (37,5%)",
+          "Sulawesi (50%)",
+          "Sumatra (43,8%)"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Persentase wanita: Jawa $= 40/100=40\\%$, Sumatra $= 35/80=43{,}75\\%$, Kalimantan $= 15/40=37{,}5\\%$, Sulawesi $= 30/60=50\\%$."
+      },
+      {
+        "id": "CPNS_TIU_01768",
+        "teks": "Perhatikan tabel peserta pelatihan berikut.\n\n| Wilayah | Pria | Wanita | Lulus |\n| :---: | :---: | :---: | :---: |\n| Jawa | 60 | 40 | 88 |\n| Sumatra | 45 | 35 | 64 |\n| Kalimantan | 25 | 15 | 30 |\n| Sulawesi | 30 | 30 | 51 |\n\nTotal peserta yang belum lulus dari keempat wilayah adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "47 peserta",
+          "52 peserta",
+          "45 peserta",
+          "42 peserta",
+          "49 peserta"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Total peserta $= 100 + 80 + 40 + 60 = 280$. Total lulus $= 88 + 64 + 30 + 51 = 233$. Belum lulus $= 280 - 233 = 47$ peserta."
+      },
+      {
+        "id": "CPNS_TIU_01769",
+        "teks": "Amati tabel peserta pelatihan berikut.\n\n| Wilayah | Pria | Wanita | Lulus |\n| :---: | :---: | :---: | :---: |\n| Jawa | 60 | 40 | 88 |\n| Sumatra | 45 | 35 | 64 |\n| Kalimantan | 25 | 15 | 30 |\n| Sulawesi | 30 | 30 | 51 |\n\nJika dibandingkan antara tingkat kelulusan Jawa ($P$) dan Sulawesi ($Q$), hubungan yang tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "P = Q",
+          "P < Q",
+          "Hubungan tidak dapat ditentukan",
+          "P > Q",
+          "P = 2Q"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Jawa $P = 88/100 = 88\\%$, sedangkan Sulawesi $Q = 51/60 = 85\\%$. Maka $P > Q$."
+      },
+      {
+        "id": "CPNS_TIU_01770",
+        "teks": "Berdasarkan tabel peserta pelatihan berikut.\n\n| Wilayah | Pria | Wanita | Lulus |\n| :---: | :---: | :---: | :---: |\n| Jawa | 60 | 40 | 88 |\n| Sumatra | 45 | 35 | 64 |\n| Kalimantan | 25 | 15 | 30 |\n| Sulawesi | 30 | 30 | 51 |\n\nBerapakah rasio jumlah peserta pria terhadap peserta wanita secara keseluruhan?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "5 : 4",
+          "4 : 3",
+          "7 : 5",
+          "8 : 5",
+          "3 : 2"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Total pria $= 60 + 45 + 25 + 30 = 160$. Total wanita $= 40 + 35 + 15 + 30 = 120$. Rasio $= 160 : 120 = 4 : 3$."
+      },
+      {
+        "id": "CPNS_TIU_01771",
+        "teks": "<svg viewBox=\"0 0 466 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"48.0\" y2=\"28.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"48.0\" cy=\"28.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"98\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"140.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"163.0\" y1=\"48.0\" x2=\"166.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"156.3\" y1=\"64.3\" x2=\"158.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"71.0\" x2=\"140.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"123.7\" y1=\"64.3\" x2=\"121.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"117.0\" y1=\"48.0\" x2=\"114.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"123.7\" y1=\"31.7\" x2=\"121.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"25.0\" x2=\"140.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"156.3\" y1=\"31.7\" x2=\"158.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"48.0\" x2=\"154.1\" y2=\"33.9\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"154.1\" cy=\"33.9\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"140.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"190\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"232.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"255.0\" y1=\"48.0\" x2=\"258.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"248.3\" y1=\"64.3\" x2=\"250.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"232.0\" y1=\"71.0\" x2=\"232.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"215.7\" y1=\"64.3\" x2=\"213.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"209.0\" y1=\"48.0\" x2=\"206.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"215.7\" y1=\"31.7\" x2=\"213.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"232.0\" y1=\"25.0\" x2=\"232.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"248.3\" y1=\"31.7\" x2=\"250.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"232.0\" y1=\"48.0\" x2=\"246.1\" y2=\"62.1\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"246.1\" cy=\"62.1\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"232.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"282\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"324.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"347.0\" y1=\"48.0\" x2=\"350.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"340.3\" y1=\"64.3\" x2=\"342.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"324.0\" y1=\"71.0\" x2=\"324.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"307.7\" y1=\"64.3\" x2=\"305.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"301.0\" y1=\"48.0\" x2=\"298.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"307.7\" y1=\"31.7\" x2=\"305.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"324.0\" y1=\"25.0\" x2=\"324.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"340.3\" y1=\"31.7\" x2=\"342.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"324.0\" y1=\"48.0\" x2=\"304.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"304.0\" cy=\"48.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"324.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"374\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"416\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"68.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"68.0\" cy=\"48.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"68.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"68.0\" cy=\"48.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"33.9\" y2=\"33.9\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"33.9\" cy=\"33.9\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"62.1\" y2=\"33.9\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"62.1\" cy=\"33.9\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"62.1\" y2=\"62.1\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"62.1\" cy=\"62.1\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Sudut jarum bertambah secara bertingkat searah jarum jam: $+45^\\circ, +90^\\circ, +135^\\circ, +180^\\circ$ ($0^\\circ \\to 45^\\circ \\to 135^\\circ \\to 270^\\circ \\to 90^\\circ$). Ujung lingkaran bergantian kosong–penuh–kosong–penuh–kosong."
+      },
+      {
+        "id": "CPNS_TIU_01772",
+        "teks": "<svg viewBox=\"0 0 466 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"98\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"122.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"122.0\" y1=\"48.0\" x2=\"158.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"133.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"147.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"133.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"147.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"133.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"147.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"190\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"214.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"214.0\" y1=\"48.0\" x2=\"250.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"224.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"232.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"240.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"224.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"232.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"240.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"282\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"306.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"306.0\" y1=\"48.0\" x2=\"342.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"317.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"331.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"317.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"331.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"317.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"331.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"374\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"416\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"41.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/></svg>"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Titik bagian atas bertambah $1$ ($1, 2, 3, 4 \\to 5$), sedangkan titik bagian bawah berkurang $1$ ($5, 4, 3, 2 \\to 1$). Jumlah titik selalu $6$."
+      },
+      {
+        "id": "CPNS_TIU_01773",
+        "teks": "<svg viewBox=\"0 0 466 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"98\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"118.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"140.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"140.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"118.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"190\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"210.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"232.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"232.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"210.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"282\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"302.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"324.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"324.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"302.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"374\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"416\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Dua kotak hitam yang berdampingan berputar $1$ langkah searah jarum jam: atas $\\to$ kanan $\\to$ bawah $\\to$ kiri $\\to$ kembali ke atas."
+      },
+      {
+        "id": "CPNS_TIU_01774",
+        "teks": "<svg viewBox=\"0 0 466 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g><polygon points=\"30.0,26.0 66.0,26.0 48.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"30.0,70.0 66.0,70.0 48.0,48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><rect x=\"98\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 140.0 48.0)\"><polygon points=\"122.0,26.0 158.0,26.0 140.0,48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"122.0,70.0 158.0,70.0 140.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><rect x=\"190\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(180 232.0 48.0)\"><polygon points=\"214.0,26.0 250.0,26.0 232.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"214.0,70.0 250.0,70.0 232.0,48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><rect x=\"282\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(270 324.0 48.0)\"><polygon points=\"306.0,26.0 342.0,26.0 324.0,48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"306.0,70.0 342.0,70.0 324.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g><rect x=\"374\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"416\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g><polygon points=\"30.0,26.0 66.0,26.0 48.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"30.0,70.0 66.0,70.0 48.0,48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g><polygon points=\"30.0,26.0 66.0,26.0 48.0,48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"30.0,70.0 66.0,70.0 48.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 48.0 48.0)\"><polygon points=\"30.0,26.0 66.0,26.0 48.0,48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"30.0,70.0 66.0,70.0 48.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 48.0 48.0)\"><polygon points=\"30.0,26.0 66.0,26.0 48.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"30.0,70.0 66.0,70.0 48.0,48.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g><polygon points=\"30.0,26.0 66.0,26.0 48.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"30.0,70.0 66.0,70.0 48.0,48.0\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Jam pasir berputar $90^\\circ$ searah jarum jam dan sisi yang terisi hitam bertukar tempat di tiap langkah. Pada posisi tegak ke-5 ($0^\\circ$), segitiga atas kembali penuh."
+      },
+      {
+        "id": "CPNS_TIU_01775",
+        "teks": "<svg viewBox=\"0 0 466 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(0 48.0 48.0)\"><polyline points=\"33.0,55.0 48.0,43.0 63.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"98\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 140.0 48.0)\"><polyline points=\"125.0,49.5 140.0,37.5 155.0,49.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"125.0,60.5 140.0,48.5 155.0,60.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"190\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(180 232.0 48.0)\"><polyline points=\"217.0,44.0 232.0,32.0 247.0,44.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"217.0,55.0 232.0,43.0 247.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"217.0,66.0 232.0,54.0 247.0,66.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"282\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(270 324.0 48.0)\"><polyline points=\"309.0,55.0 324.0,43.0 339.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"374\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"416\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(0 48.0 48.0)\"><polyline points=\"33.0,44.0 48.0,32.0 63.0,44.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,55.0 48.0,43.0 63.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,66.0 48.0,54.0 63.0,66.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(0 48.0 48.0)\"><polyline points=\"33.0,49.5 48.0,37.5 63.0,49.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,60.5 48.0,48.5 63.0,60.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 48.0 48.0)\"><polyline points=\"33.0,49.5 48.0,37.5 63.0,49.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,60.5 48.0,48.5 63.0,60.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(180 48.0 48.0)\"><polyline points=\"33.0,49.5 48.0,37.5 63.0,49.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,60.5 48.0,48.5 63.0,60.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(0 48.0 48.0)\"><polyline points=\"33.0,55.0 48.0,43.0 63.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Arah sudut panah (chevron) berputar $90^\\circ$ searah jarum jam ($0^\\circ \\to 90^\\circ \\to 180^\\circ \\to 270^\\circ \\to 0^\\circ$), sedangkan jumlahnya mengikuti siklus $1, 2, 3, 1 \\to 2$."
+      },
+      {
+        "id": "CPNS_TIU_01776",
+        "teks": "<svg viewBox=\"0 0 420 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"34.0\" y1=\"22.0\" x2=\"34.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"34.0\" y=\"26.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"34.0\" y=\"38.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"101\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"112\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"168.0\" y1=\"22.0\" x2=\"168.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"142.0\" y=\"26.0\" width=\"26\" height=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"142.0\" y=\"38.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"210\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">::</text><rect x=\"224\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"252.0\" y1=\"22.0\" x2=\"252.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"252.0\" y=\"26.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"252.0\" y=\"38.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"252.0\" y=\"50.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"319\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"330\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"372\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"34.0\" y1=\"22.0\" x2=\"34.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"34.0\" y=\"26.0\" width=\"26\" height=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"34.0\" y=\"38.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"34.0\" y=\"50.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"62.0\" y1=\"22.0\" x2=\"62.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"36.0\" y=\"26.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"36.0\" y=\"38.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"36.0\" y=\"50.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"62.0\" y1=\"22.0\" x2=\"62.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"36.0\" y=\"26.0\" width=\"26\" height=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"36.0\" y=\"38.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"62.0\" y1=\"22.0\" x2=\"62.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"36.0\" y=\"26.0\" width=\"26\" height=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"36.0\" y=\"38.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"36.0\" y=\"50.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"36.0\" y=\"62.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"62.0\" y1=\"22.0\" x2=\"62.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><rect x=\"36.0\" y=\"26.0\" width=\"26\" height=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"36.0\" y=\"38.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"36.0\" y=\"50.0\" width=\"26\" height=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Aturan analogi: cerminkan bendera secara horizontal (kiri $\\leftrightarrow$ kanan) dan isi pita paling atas menjadi hitam penuh."
+      },
+      {
+        "id": "CPNS_TIU_01777",
+        "teks": "<svg viewBox=\"0 0 420 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><text x=\"101\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"112\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"136.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"136.0\" y1=\"48.0\" x2=\"172.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"146.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"154.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"162.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"147.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"161.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><text x=\"210\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">::</text><rect x=\"224\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"248.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"248.0\" y1=\"48.0\" x2=\"284.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"259.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"273.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"259.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"273.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"259.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"273.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><text x=\"319\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"330\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"372\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"41.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"41.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"41.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Aturan analogi: tukar posisi angka atas dan bawah, lalu tambahkan $1$ pada bagian bawah yang baru ($(1,3) \\to (3,2)$, sehingga $(2,4) \\to (4,3)$)."
+      },
+      {
+        "id": "CPNS_TIU_01778",
+        "teks": "<svg viewBox=\"0 0 420 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"48.0\" y2=\"28.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"48.0\" cy=\"28.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/><text x=\"101\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"112\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"154.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"177.0\" y1=\"48.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"170.3\" y1=\"64.3\" x2=\"172.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"154.0\" y1=\"71.0\" x2=\"154.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"137.7\" y1=\"64.3\" x2=\"135.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"131.0\" y1=\"48.0\" x2=\"128.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"137.7\" y1=\"31.7\" x2=\"135.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"154.0\" y1=\"25.0\" x2=\"154.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"170.3\" y1=\"31.7\" x2=\"172.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"154.0\" y1=\"48.0\" x2=\"168.1\" y2=\"62.1\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"168.1\" cy=\"62.1\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"154.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/><text x=\"210\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">::</text><rect x=\"224\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"266.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"289.0\" y1=\"48.0\" x2=\"292.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"282.3\" y1=\"64.3\" x2=\"284.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"266.0\" y1=\"71.0\" x2=\"266.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"249.7\" y1=\"64.3\" x2=\"247.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"243.0\" y1=\"48.0\" x2=\"240.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"249.7\" y1=\"31.7\" x2=\"247.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"266.0\" y1=\"25.0\" x2=\"266.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"282.3\" y1=\"31.7\" x2=\"284.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"266.0\" y1=\"48.0\" x2=\"286.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"286.0\" cy=\"48.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"266.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/><text x=\"319\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"330\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"372\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"33.9\" y2=\"33.9\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"33.9\" cy=\"33.9\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"33.9\" y2=\"62.1\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"33.9\" cy=\"62.1\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"33.9\" y2=\"62.1\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"33.9\" cy=\"62.1\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"48.0\" y2=\"68.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"48.0\" cy=\"68.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"28.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"48.0\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Aturan analogi: putar jarum $135^\\circ$ searah jarum jam dan ubah ujung lingkaran menjadi hitam penuh ($90^\\circ + 135^\\circ = 225^\\circ$)."
+      },
+      {
+        "id": "CPNS_TIU_01779",
+        "teks": "<svg viewBox=\"0 0 420 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22.0\" height=\"44\" fill=\"rgba(128,128,128,0.5)\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48.0\" y1=\"26.0\" x2=\"48.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"101\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"112\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"132.0\" y=\"26.0\" width=\"44\" height=\"22.0\" fill=\"rgba(128,128,128,0.5)\"/><rect x=\"132.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"132.0\" y1=\"48.0\" x2=\"176.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"210\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">::</text><rect x=\"224\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"244,26 288,26 288,70\" fill=\"currentColor\"/><rect x=\"244.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"244.0\" y1=\"26.0\" x2=\"288.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"319\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"330\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"372\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"26.0\" y1=\"26.0\" x2=\"70.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"26.0\" x2=\"26.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"26,26 70,26 70,70\" fill=\"currentColor\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"26.0\" y1=\"26.0\" x2=\"70.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22.0\" height=\"44\" fill=\"rgba(128,128,128,0.5)\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48.0\" y1=\"26.0\" x2=\"48.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"26.0\" x2=\"26.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"26,26 70,26 26,70\" fill=\"currentColor\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"26.0\" x2=\"26.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Aturan analogi: putar garis pembelah beserta bagian arsir sebesar $90^\\circ$ searah jarum jam (vertikal kiri $\\to$ horizontal atas, diagonal `\\` kanan atas $\\to$ diagonal `/` kiri atas)."
+      },
+      {
+        "id": "CPNS_TIU_01780",
+        "teks": "<svg viewBox=\"0 0 420 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"101\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"112\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"132.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"154.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"154.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"132.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"210\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">::</text><rect x=\"224\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"244.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"266.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"266.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"244.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"319\" y=\"54\" text-anchor=\"middle\" font-size=\"22\" font-weight=\"700\" fill=\"currentColor\">:</text><rect x=\"330\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"372\" y=\"58\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Aturan analogi: balik warna keempat sub-kotak (hitam menjadi putih, putih menjadi hitam). Hanya satu kotak kosong (kanan bawah) yang berubah menjadi hitam."
+      },
+      {
+        "id": "CPNS_TIU_01781",
+        "teks": "<svg viewBox=\"0 0 270 270\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"29.0\" y=\"19.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"29.0\" y1=\"47.0\" x2=\"65.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"47.0\" cy=\"33.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"56.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"54.0\" cy=\"66.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"94\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"117.0\" y=\"19.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"117.0\" y1=\"47.0\" x2=\"153.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"128.0\" cy=\"28.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"142.0\" cy=\"38.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"135.0\" cy=\"61.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"182\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"205.0\" y=\"19.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"205.0\" y1=\"47.0\" x2=\"241.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"215.0\" cy=\"28.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"223.0\" cy=\"33.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"231.0\" cy=\"38.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"215.0\" cy=\"56.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"223.0\" cy=\"61.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"231.0\" cy=\"66.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"6\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"29.0\" y=\"107.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"29.0\" y1=\"135.0\" x2=\"65.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"116.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"54.0\" cy=\"126.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"94\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"117.0\" y=\"107.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"117.0\" y1=\"135.0\" x2=\"153.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"135.0\" cy=\"121.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"127.0\" cy=\"144.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"135.0\" cy=\"149.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"143.0\" cy=\"154.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"182\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"205.0\" y=\"107.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"205.0\" y1=\"135.0\" x2=\"241.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"215.0\" cy=\"116.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"223.0\" cy=\"121.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"231.0\" cy=\"126.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"215.0\" cy=\"144.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"223.0\" cy=\"149.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"231.0\" cy=\"154.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"6\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"29.0\" y=\"195.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"29.0\" y1=\"223.0\" x2=\"65.0\" y2=\"223.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"47.0\" cy=\"209.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"47.0\" cy=\"237.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"94\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"117.0\" y=\"195.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"117.0\" y1=\"223.0\" x2=\"153.0\" y2=\"223.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"127.0\" cy=\"204.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"135.0\" cy=\"209.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"143.0\" cy=\"214.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"128.0\" cy=\"232.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"142.0\" cy=\"242.0\" r=\"2.6\" fill=\"currentColor\"/><rect x=\"182\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"223\" y=\"233\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"41.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"41.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"41.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"55.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"30.0\" y=\"20.0\" width=\"36\" height=\"56\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"48.0\" x2=\"66.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"40.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"29.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"34.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"39.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"40.0\" cy=\"57.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"48.0\" cy=\"62.0\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"56.0\" cy=\"67.0\" r=\"2.6\" fill=\"currentColor\"/></svg>"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Jumlah titik domino kolom 3 sama dengan penjumlahan titik kolom 1 dan 2 per bagian: atas $1+3=4$, bawah $1+2=3$."
+      },
+      {
+        "id": "CPNS_TIU_01782",
+        "teks": "<svg viewBox=\"0 0 270 270\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"25.0\" y=\"25.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"47.0\" y=\"25.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"47.0\" y=\"47.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"25.0\" y=\"47.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"94\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"113.0\" y=\"25.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"135.0\" y=\"25.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"135.0\" y=\"47.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"113.0\" y=\"47.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"182\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"201.0\" y=\"25.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"223.0\" y=\"25.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"223.0\" y=\"47.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"201.0\" y=\"47.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"6\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"25.0\" y=\"113.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"47.0\" y=\"113.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"47.0\" y=\"135.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"25.0\" y=\"135.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"94\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"113.0\" y=\"113.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"135.0\" y=\"113.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"135.0\" y=\"135.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"113.0\" y=\"135.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"182\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"201.0\" y=\"113.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"223.0\" y=\"113.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"223.0\" y=\"135.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"201.0\" y=\"135.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"6\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"25.0\" y=\"201.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"47.0\" y=\"201.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"47.0\" y=\"223.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"25.0\" y=\"223.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"94\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"113.0\" y=\"201.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"135.0\" y=\"201.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"135.0\" y=\"223.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"113.0\" y=\"223.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"182\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"223\" y=\"233\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"26.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"48.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"26.0\" y=\"48.0\" width=\"22\" height=\"22\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.8\"/></svg>"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Aturan XOR per baris: sub-kotak yang sama-sama hitam di kolom 1 dan 2 menjadi putih di kolom 3, sedangkan yang berbeda menjadi hitam. Baris 3 menghasilkan hanya kiri atas yang putih."
+      },
+      {
+        "id": "CPNS_TIU_01783",
+        "teks": "<svg viewBox=\"0 0 270 270\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"47.0\" cy=\"47.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"47.0\" x2=\"73.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"63.3\" y1=\"63.3\" x2=\"65.4\" y2=\"65.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"70.0\" x2=\"47.0\" y2=\"73.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"30.7\" y1=\"63.3\" x2=\"28.6\" y2=\"65.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"24.0\" y1=\"47.0\" x2=\"21.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"30.7\" y1=\"30.7\" x2=\"28.6\" y2=\"28.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"24.0\" x2=\"47.0\" y2=\"21.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"63.3\" y1=\"30.7\" x2=\"65.4\" y2=\"28.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"47.0\" x2=\"47.0\" y2=\"27.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"47.0\" cy=\"27.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"47.0\" cy=\"47.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"94\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"47.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"47.0\" x2=\"161.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"63.3\" x2=\"153.4\" y2=\"65.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"70.0\" x2=\"135.0\" y2=\"73.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"118.7\" y1=\"63.3\" x2=\"116.6\" y2=\"65.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"112.0\" y1=\"47.0\" x2=\"109.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"118.7\" y1=\"30.7\" x2=\"116.6\" y2=\"28.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"24.0\" x2=\"135.0\" y2=\"21.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"30.7\" x2=\"153.4\" y2=\"28.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"47.0\" x2=\"149.1\" y2=\"32.9\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"149.1\" cy=\"32.9\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"135.0\" cy=\"47.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"182\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"223.0\" cy=\"47.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"246.0\" y1=\"47.0\" x2=\"249.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"239.3\" y1=\"63.3\" x2=\"241.4\" y2=\"65.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"223.0\" y1=\"70.0\" x2=\"223.0\" y2=\"73.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"206.7\" y1=\"63.3\" x2=\"204.6\" y2=\"65.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"200.0\" y1=\"47.0\" x2=\"197.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"206.7\" y1=\"30.7\" x2=\"204.6\" y2=\"28.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"223.0\" y1=\"24.0\" x2=\"223.0\" y2=\"21.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"239.3\" y1=\"30.7\" x2=\"241.4\" y2=\"28.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"223.0\" y1=\"47.0\" x2=\"243.0\" y2=\"47.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"243.0\" cy=\"47.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"223.0\" cy=\"47.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"6\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"47.0\" cy=\"135.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"135.0\" x2=\"73.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"63.3\" y1=\"151.3\" x2=\"65.4\" y2=\"153.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"158.0\" x2=\"47.0\" y2=\"161.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"30.7\" y1=\"151.3\" x2=\"28.6\" y2=\"153.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"24.0\" y1=\"135.0\" x2=\"21.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"30.7\" y1=\"118.7\" x2=\"28.6\" y2=\"116.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"112.0\" x2=\"47.0\" y2=\"109.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"63.3\" y1=\"118.7\" x2=\"65.4\" y2=\"116.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"135.0\" x2=\"67.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"67.0\" cy=\"135.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"47.0\" cy=\"135.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"94\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"135.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"135.0\" x2=\"161.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"151.3\" x2=\"153.4\" y2=\"153.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"158.0\" x2=\"135.0\" y2=\"161.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"118.7\" y1=\"151.3\" x2=\"116.6\" y2=\"153.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"112.0\" y1=\"135.0\" x2=\"109.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"118.7\" y1=\"118.7\" x2=\"116.6\" y2=\"116.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"112.0\" x2=\"135.0\" y2=\"109.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"118.7\" x2=\"153.4\" y2=\"116.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"135.0\" x2=\"149.1\" y2=\"149.1\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"149.1\" cy=\"149.1\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"135.0\" cy=\"135.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"182\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"223.0\" cy=\"135.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"246.0\" y1=\"135.0\" x2=\"249.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"239.3\" y1=\"151.3\" x2=\"241.4\" y2=\"153.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"223.0\" y1=\"158.0\" x2=\"223.0\" y2=\"161.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"206.7\" y1=\"151.3\" x2=\"204.6\" y2=\"153.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"200.0\" y1=\"135.0\" x2=\"197.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"206.7\" y1=\"118.7\" x2=\"204.6\" y2=\"116.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"223.0\" y1=\"112.0\" x2=\"223.0\" y2=\"109.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"239.3\" y1=\"118.7\" x2=\"241.4\" y2=\"116.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"223.0\" y1=\"135.0\" x2=\"223.0\" y2=\"155.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"223.0\" cy=\"155.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"223.0\" cy=\"135.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"6\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"47.0\" cy=\"223.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"223.0\" x2=\"73.0\" y2=\"223.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"63.3\" y1=\"239.3\" x2=\"65.4\" y2=\"241.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"246.0\" x2=\"47.0\" y2=\"249.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"30.7\" y1=\"239.3\" x2=\"28.6\" y2=\"241.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"24.0\" y1=\"223.0\" x2=\"21.0\" y2=\"223.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"30.7\" y1=\"206.7\" x2=\"28.6\" y2=\"204.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"200.0\" x2=\"47.0\" y2=\"197.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"63.3\" y1=\"206.7\" x2=\"65.4\" y2=\"204.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"47.0\" y1=\"223.0\" x2=\"47.0\" y2=\"243.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"47.0\" cy=\"243.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"47.0\" cy=\"223.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"94\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"135.0\" cy=\"223.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"158.0\" y1=\"223.0\" x2=\"161.0\" y2=\"223.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"239.3\" x2=\"153.4\" y2=\"241.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"246.0\" x2=\"135.0\" y2=\"249.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"118.7\" y1=\"239.3\" x2=\"116.6\" y2=\"241.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"112.0\" y1=\"223.0\" x2=\"109.0\" y2=\"223.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"118.7\" y1=\"206.7\" x2=\"116.6\" y2=\"204.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"200.0\" x2=\"135.0\" y2=\"197.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"151.3\" y1=\"206.7\" x2=\"153.4\" y2=\"204.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"135.0\" y1=\"223.0\" x2=\"120.9\" y2=\"237.1\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"120.9\" cy=\"237.1\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"135.0\" cy=\"223.0\" r=\"2.8\" fill=\"currentColor\"/><rect x=\"182\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"223\" y=\"233\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"48.0\" y2=\"28.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"48.0\" cy=\"28.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"28.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"28.0\" cy=\"48.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"48.0\" y2=\"68.0\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"48.0\" cy=\"68.0\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"33.9\" y2=\"33.9\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"33.9\" cy=\"33.9\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"71.0\" y1=\"48.0\" x2=\"74.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"64.3\" x2=\"66.4\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"71.0\" x2=\"48.0\" y2=\"74.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"64.3\" x2=\"29.6\" y2=\"66.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"25.0\" y1=\"48.0\" x2=\"22.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"31.7\" y1=\"31.7\" x2=\"29.6\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"25.0\" x2=\"48.0\" y2=\"22.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"64.3\" y1=\"31.7\" x2=\"66.4\" y2=\"29.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"48.0\" y1=\"48.0\" x2=\"33.9\" y2=\"62.1\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"33.9\" cy=\"62.1\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"48.0\" cy=\"48.0\" r=\"2.8\" fill=\"currentColor\"/></svg>"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Sudut jarum bertambah $+45^\\circ$ ke kanan dan $+90^\\circ$ ke bawah. Baris 3 kolom 3 $= (180 + 90)^\\circ = 270^\\circ$ (arah kiri)."
+      },
+      {
+        "id": "CPNS_TIU_01784",
+        "teks": "<svg viewBox=\"0 0 270 270\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"25.0\" y=\"25.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"69.0\" y2=\"69.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"94\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"113.0\" y=\"25.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"157.0\" y1=\"25.0\" x2=\"113.0\" y2=\"69.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"182\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"201.0\" y=\"25.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"201.0\" y1=\"25.0\" x2=\"245.0\" y2=\"69.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><line x1=\"245.0\" y1=\"25.0\" x2=\"201.0\" y2=\"69.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"6\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"25.0\" y=\"113.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"47.0\" y1=\"113.0\" x2=\"47.0\" y2=\"157.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"94\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"113.0\" y=\"113.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"113.0\" y1=\"135.0\" x2=\"157.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"182\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"201.0\" y=\"113.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"223.0\" y1=\"113.0\" x2=\"223.0\" y2=\"157.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><line x1=\"201.0\" y1=\"135.0\" x2=\"245.0\" y2=\"135.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"6\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"25.0\" y=\"201.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"69.0\" y1=\"201.0\" x2=\"25.0\" y2=\"245.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"94\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"113.0\" y=\"201.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"113.0\" y1=\"201.0\" x2=\"157.0\" y2=\"245.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"182\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"223\" y=\"233\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"26.0\" x2=\"26.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"26.0\" y1=\"26.0\" x2=\"70.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"26.0\" y1=\"26.0\" x2=\"70.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"26.0\" x2=\"26.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"26.0\" y=\"26.0\" width=\"44\" height=\"44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"48.0\" y1=\"26.0\" x2=\"48.0\" y2=\"70.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/><line x1=\"26.0\" y1=\"48.0\" x2=\"70.0\" y2=\"48.0\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Kolom 3 adalah gabungan garis dari kolom 1 dan kolom 2: garis diagonal `/` dan `\\` digabung membentuk silang `X`."
+      },
+      {
+        "id": "CPNS_TIU_01785",
+        "teks": "<svg viewBox=\"0 0 270 270\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(0 47.0 47.0)\"><polyline points=\"32.0,54.0 47.0,42.0 62.0,54.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"94\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(0 135.0 47.0)\"><polyline points=\"120.0,48.5 135.0,36.5 150.0,48.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"120.0,59.5 135.0,47.5 150.0,59.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"182\" y=\"6\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(0 223.0 47.0)\"><polyline points=\"208.0,43.0 223.0,31.0 238.0,43.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"208.0,54.0 223.0,42.0 238.0,54.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"208.0,65.0 223.0,53.0 238.0,65.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"6\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 47.0 135.0)\"><polyline points=\"32.0,142.0 47.0,130.0 62.0,142.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"94\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 135.0 135.0)\"><polyline points=\"120.0,136.5 135.0,124.5 150.0,136.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"120.0,147.5 135.0,135.5 150.0,147.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"182\" y=\"94\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 223.0 135.0)\"><polyline points=\"208.0,131.0 223.0,119.0 238.0,131.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"208.0,142.0 223.0,130.0 238.0,142.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"208.0,153.0 223.0,141.0 238.0,153.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"6\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(180 47.0 223.0)\"><polyline points=\"32.0,230.0 47.0,218.0 62.0,230.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"94\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(180 135.0 223.0)\"><polyline points=\"120.0,224.5 135.0,212.5 150.0,224.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"120.0,235.5 135.0,223.5 150.0,235.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"182\" y=\"182\" width=\"82\" height=\"82\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"223\" y=\"233\" text-anchor=\"middle\" font-size=\"28\" font-weight=\"700\" fill=\"currentColor\">?</text></svg>",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(180 48.0 48.0)\"><polyline points=\"33.0,44.0 48.0,32.0 63.0,44.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,55.0 48.0,43.0 63.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,66.0 48.0,54.0 63.0,66.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(180 48.0 48.0)\"><polyline points=\"33.0,55.0 48.0,43.0 63.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(90 48.0 48.0)\"><polyline points=\"33.0,44.0 48.0,32.0 63.0,44.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,55.0 48.0,43.0 63.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,66.0 48.0,54.0 63.0,66.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(180 48.0 48.0)\"><polyline points=\"33.0,49.5 48.0,37.5 63.0,49.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,60.5 48.0,48.5 63.0,60.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+          "<svg viewBox=\"0 0 96 96\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"6\" width=\"84\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><g transform=\"rotate(0 48.0 48.0)\"><polyline points=\"33.0,44.0 48.0,32.0 63.0,44.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,55.0 48.0,43.0 63.0,55.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"33.0,66.0 48.0,54.0 63.0,66.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Baris menentukan arah chevron (atas $0^\\circ$, kanan $90^\\circ$, bawah $180^\\circ$) dan kolom menentukan jumlahnya ($1, 2, 3$). Baris 3 kolom 3 berisi $3$ chevron mengarah ke bawah."
+      },
+      {
+        "id": "CPNS_TIU_01786",
+        "teks": "Nilai dari $29{,}8^2 \\times 10{,}1^2$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "10.300",
+          "30.000",
+          "90.100",
+          "64.000",
+          "90.000"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Bulatkan ke angka terdekat: $29{,}8 \\approx 30$ dan $10{,}1 \\approx 10$. Maka $30^2 \\times 10^2 = 900 \\times 100 = 90.000$ (nilai sebenarnya $\\approx 90.586$)."
+      },
+      {
+        "id": "CPNS_TIU_01787",
+        "teks": "Hasil dari $49{,}7^2 \\times 4{,}1^2$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "40.500",
+          "18.000",
+          "50.400",
+          "40.000",
+          "25.000"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Pendekatan: $49{,}7 \\approx 50$ dan $4{,}1 \\approx 4$. Maka $50^2 \\times 4^2 = 2.500 \\times 16 = 40.000$ (nilai sebenarnya $\\approx 41.522$)."
+      },
+      {
+        "id": "CPNS_TIU_01788",
+        "teks": "Nilai dari $19{,}9^2 \\times 5{,}02^2$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "16.500",
+          "10.200",
+          "10.000",
+          "20.500",
+          "5.200"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Bulatkan: $19{,}9 \\approx 20$ dan $5{,}02 \\approx 5$. Maka $20^2 \\times 5^2 = 400 \\times 25 = 10.000$ (nilai sebenarnya $\\approx 9.980$)."
+      },
+      {
+        "id": "CPNS_TIU_01789",
+        "teks": "Hasil dari $39{,}8 \\times 24{,}9$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "1.024",
+          "1.000",
+          "760",
+          "925",
+          "1.400"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Pendekatan: $39{,}8 \\approx 40$ dan $24{,}9 \\approx 25$. Maka $40 \\times 25 = 1.000$ (nilai sebenarnya $= 991{,}02$)."
+      },
+      {
+        "id": "CPNS_TIU_01790",
+        "teks": "Nilai dari $\\frac{59{,}9^2}{19{,}8}$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "180",
+          "196",
+          "159",
+          "245",
+          "120"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Pendekatan: $59{,}9 \\approx 60$ dan $19{,}8 \\approx 20$. Maka $\\frac{60^2}{20} = \\frac{3.600}{20} = 180$ (nilai sebenarnya $\\approx 181{,}21$)."
+      },
+      {
+        "id": "CPNS_TIU_01791",
+        "teks": "Hasil dari $\\sqrt{6.390} + \\sqrt[3]{26.950}$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "145",
+          "106",
+          "126",
+          "90",
+          "110"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Pendekatan: $\\sqrt{6.390} \\approx \\sqrt{6.400} = 80$ dan $\\sqrt[3]{26.950} \\approx \\sqrt[3]{27.000} = 30$. Jumlah $\\approx 80 + 30 = 110$."
+      },
+      {
+        "id": "CPNS_TIU_01792",
+        "teks": "Nilai dari $79{,}8\\% \\times 251$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "179",
+          "164",
+          "200",
+          "225",
+          "250"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Pendekatan: $79{,}8\\% \\approx 80\\% = \\frac{4}{5}$ dan $251 \\approx 250$. Maka $\\frac{4}{5} \\times 250 = 200$ (nilai sebenarnya $= 200{,}298$)."
+      },
+      {
+        "id": "CPNS_TIU_01793",
+        "teks": "Nilai dari $\\frac{40{,}2^2 \\times 9{,}9}{4{,}01}$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "4.040",
+          "4.900",
+          "2.850",
+          "4.000",
+          "1.640"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Pendekatan: $40{,}2 \\approx 40$, $9{,}9 \\approx 10$, dan $4{,}01 \\approx 4$. Maka $\\frac{1.600 \\times 10}{4} = 4.000$ (nilai sebenarnya $\\approx 3.989{,}7$)."
+      },
+      {
+        "id": "CPNS_TIU_01794",
+        "teks": "Hasil dari $14{,}8^2 \\times 2{,}02^2$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "915",
+          "900",
+          "1.520",
+          "222",
+          "680"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Pendekatan: $14{,}8 \\approx 15$ dan $2{,}02 \\approx 2$. Maka $15^2 \\times 2^2 = 225 \\times 4 = 900$ (nilai sebenarnya $\\approx 893{,}7$)."
+      },
+      {
+        "id": "CPNS_TIU_01795",
+        "teks": "Nilai dari $99{,}6 \\times 12{,}48$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "1.250",
+          "1.480",
+          "1.099",
+          "1.299",
+          "1.125"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Pendekatan: $99{,}6 \\approx 100$ dan $12{,}48 \\approx 12{,}5$. Maka $100 \\times 12{,}5 = 1.250$ (nilai sebenarnya $= 1.243{,}008$)."
+      },
+      {
+        "id": "CPNS_TIU_01796",
+        "teks": "Hasil dari $30{,}1^2 - 19{,}9^2$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "301",
+          "519",
+          "500",
+          "430",
+          "620"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Pendekatan selisih kuadrat: $30^2 - 20^2 = 900 - 400 = 500$ (nilai sebenarnya $= 510$)."
+      },
+      {
+        "id": "CPNS_TIU_01797",
+        "teks": "Nilai dari $124{,}7 \\times 7{,}98$ paling mendekati ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "760",
+          "980",
+          "1.000",
+          "1.248",
+          "1.125"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Pendekatan: $124{,}7 \\approx 125$ dan $7{,}98 \\approx 8$. Maka $125 \\times 8 = 1.000$ (nilai sebenarnya $= 995{,}106$)."
+      },
+      {
+        "id": "CPNS_TIU_01798",
+        "teks": "Lima cabang layanan yang membuka loket khusus lansia pada pukul 08.00–10.00 semuanya mencatat penurunan keluhan kelelahan tunggu hingga lebih dari 50%. Kesimpulan induktif yang paling didukung adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Warga berusia muda tidak lagi diperbolehkan datang pada pagi hari",
+          "Lama antrean dipengaruhi semata oleh luas lahan parkir kantor",
+          "Layanan khusus pagi hari cenderung membantu menurunkan keluhan kelelahan warga lansia",
+          "Seluruh keluhan layanan pada semua cabang akan hilang total jika loket dibuka pukul 07.00",
+          "Lima cabang tersebut tidak memerlukan kursi tunggu tambahan lagi"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Pola konsisten pada lima lokasi mendukung kecenderungan umum yang proporsional tanpa klaim mutlak."
+      },
+      {
+        "id": "CPNS_TIU_01799",
+        "teks": "Pada empat kuartal terakhir, setiap kali unit arsip melakukan pemindaian mingguan, waktu pencarian dokumen turun dari 18 menit menjadi sekitar 4 menit. Simpulan induktif yang paling tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Pencarian dokumen selalu memakan waktu nol detik di seluruh instansi",
+          "Dokumen fisik seluruhnya harus segera dimusnahkan setelah rapat selesai",
+          "Pemindaian arsip berkala berkaitan erat dengan percepatan waktu pencarian dokumen",
+          "Jumlah pegawai arsip berkurang otomatis setelah pemindaian mingguan",
+          "Hanya unit arsip yang boleh memakai komputer untuk mencari berkas"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Pengamatan berulang selama empat kuartal menguatkan hubungan positif antara pemindaian rutin dan kecepatan temu kembali."
+      },
+      {
+        "id": "CPNS_TIU_01800",
+        "teks": "Tiga kali uji coba pengiriman pemberitahuan jadwal lewat pesan resmi dua hari sebelum layanan meningkatkan kehadiran tepat waktu dari 68% menjadi 89%, 91%, dan 90%. Simpulan yang paling wajar adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Pengingat jadwal dua hari sebelumnya berpotensi meningkatkan ketepatan kehadiran",
+          "Seluruh pemohon pasti hadir seratus persen tanpa ada yang berhalangan",
+          "Pesan pengingat menggantikan fungsi tanda terima dokumen resmi",
+          "Pemberitahuan dua hari sebelumnya membuat warga tidak perlu antre",
+          "Keterlambatan selama ini tidak pernah dipengaruhi kondisi lalu lintas"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Konsistensi lonjakan di atas 89% pada tiga uji coba memberikan dasar induktif yang kuat."
+      },
+      {
+        "id": "CPNS_TIU_01801",
+        "teks": "Setiap kali suhu ruang kerja diatur stabil pada kisaran sejuk dan pencahayaan alami masuk cukup, survei kenyamanan pegawai dalam tiga bulan berturut-turut meningkat di atas skor 4,3 dari 5. Pola yang tampak adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Skor kepuasan kerja selalu bernilai 5 penuh saat musim hujan tiba",
+          "Seluruh pegawai dipastikan tidak pernah merasa lelah jika lampu terang",
+          "Produktivitas pegawai hanya ditentukan oleh jendela kaca di ruangan",
+          "Kondisi pencahayaan dan suhu ruang yang nyaman cenderung mendorong kepuasan kerja",
+          "Pengaturan suhu ruangan dapat menggantikan pelatihan kompetensi pegawai"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Pola stabil tiga bulan berturut-turut mendukung hubungan antara kenyamanan lingkungan fisik dan skor kepuasan."
+      },
+      {
+        "id": "CPNS_TIU_01802",
+        "teks": "Dua angkatan pelatihan yang memakai studi kasus lokal memperoleh tingkat kelulusan uji praktik 92% dan 94%, sedangkan dua angkatan sebelumnya yang hanya memakai contoh teori umum memperoleh 74% dan 76%. Rekomendasi induktif paling logis adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Mewajibkan peserta mengulang pelatihan sampai nilai tepat seratus",
+          "Menghapus seluruh konsep dasar nasional dari modul pelatihan pegawai",
+          "Mengurangi durasi pelatihan menjadi satu jam saja per angkatan",
+          "Membatasi pendaftaran pelatihan hanya bagi pegawai dari satu kota",
+          "Memperbanyak contoh studi kasus lokal dalam kurikulum pelatihan mendatang"
+        ],
+        "jawaban": 4,
+        "pembahasan": "Perbedaan skor yang konsisten antara dua kelompok metode menjadi bukti kuat manfaat studi kasus lokal."
+      },
+      {
+        "id": "CPNS_TIU_01803",
+        "teks": "Dalam enam rapat tim yang membagikan bahan bacaan sehari sebelumnya, rata-rata waktu diskusi selesai 25 menit lebih cepat dibanding rapat yang membagikan bahan saat rapat baru dibuka. Kesimpulan induktif yang tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Pengiriman bahan lebih awal cenderung membuat pembahasan rapat lebih efisien",
+          "Durasi rapat tidak pernah dipengaruhi oleh banyaknya peserta hadir",
+          "Diskusi yang lebih cepat selalu menghasilkan anggaran lebih kecil",
+          "Rapat tanpa bahan awal selalu dibatalkan oleh pimpinan unit",
+          "Peserta yang membaca lebih awal pasti setuju pada semua usulan"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Observasi berulang enam rapat menguatkan kaitan antara kesiapan bahan dan efisiensi waktu diskusi."
+      },
+      {
+        "id": "CPNS_TIU_01804",
+        "teks": "Pengamatan selama tiga semester menunjukkan bahwa kelompok belajar kecil beranggotakan 4–5 orang menghasilkan nilai rata-rata tugas lebih stabil dibandingkan kelompok besar di atas 10 orang. Pola paling didukung data tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Kelompok beranggotakan satu orang selalu meraih nilai sempurna",
+          "Tugas kelompok sebaiknya ditiadakan selamanya pada semua pelatihan",
+          "Semua anggota dalam kelompok besar tidak pernah berkontribusi aktif",
+          "Ukuran kelompok yang lebih kecil cenderung menjaga kestabilan capaian tugas",
+          "Jumlah anggota tidak pernah memengaruhi pembagian jadwal kerja"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Konsistensi data selama tiga semester menunjukkan kecenderungan positif kelompok kecil terhadap stabilitas nilai."
+      },
+      {
+        "id": "CPNS_TIU_01805",
+        "teks": "Empat unit daerah yang rutin mempublikasikan ringkasan realisasi anggaran secara visual tiap triwulan mencatat peningkatan skor kepercayaan warga sebesar 10% hingga 16%. Simpulan induktif yang wajar adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Unit lain yang belum membuat infografik pasti mengalami korupsi berat",
+          "Laporan keuangan terperinci tidak perlu diaudit lagi bila sudah visual",
+          "Transparansi visual berkala berpotensi memperkuat kepercayaan masyarakat",
+          "Masyarakat hanya menilai pemerintah dari warna grafik laporan",
+          "Kepercayaan warga pasti selalu mencapai 100% dalam satu tahun"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Tren positif pada empat unit mendukung hipotesis manfaat transparansi visual terhadap persepsi publik."
+      },
+      {
+        "id": "CPNS_TIU_01806",
+        "teks": "Pada lima proyek konstruksi skala kecil yang melakukan pengecekan mingguan bersama pengawas, jumlah pekerjaan ulang selalu kurang dari 3%. Pada dua proyek tanpa pengecekan mingguan, pekerjaan ulang mencapai 12% dan 15%. Kesimpulan paling tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Dua proyek tanpa pengecekan pasti gagal selesai pada tahun berjalan",
+          "Biaya proyek selalu turun setengah setiap kali pengawas berkunjung",
+          "Pekerjaan ulang tidak mungkin terjadi pada proyek skala besar",
+          "Pengecekan mingguan berkaitan dengan penurunan tingkat pekerjaan ulang",
+          "Pengawas lapangan dapat menggantikan seluruh tugas tukang di lokasi"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Perbandingan jelas kedua kelompok mendukung peran pengawasan rutin dalam menekan kesalahan kerja."
+      },
+      {
+        "id": "CPNS_TIU_01807",
+        "teks": "Dalam empat periode libur panjang terakhir, penambahan satu loket bantuan daring berhasil menjaga tingkat penyelesaian aduan di atas 95% dalam waktu 24 jam. Simpulan induktif yang paling masuk akal adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Waktu penyelesaian seluruh aduan pasti tepat satu menit saja",
+          "Jumlah aduan masyarakat selalu berkurang drastis saat libur panjang",
+          "Penambahan loket daring saat puncak permintaan cenderung menjaga kecepatan layanan",
+          "Loket bantuan daring menghilangkan kebutuhan jadwal piket pegawai",
+          "Loket fisik tidak boleh dibuka kembali setelah masa libur usai"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Pola konsisten empat periode mendukung kebijakan penambahan kapasitas daring di masa lonjakan."
+      },
+      {
+        "id": "CPNS_TIU_01808",
+        "teks": "Selama dua tahun berturut-turut, desa-desa yang memiliki jadwal gotong royong bulanan selalu mencatat lebih sedikit titik genangan air saat awal musim hujan. Pola yang paling didukung fakta tersebut adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Gotong royong bulanan menggantikan seluruh fungsi saluran drainase kota",
+          "Curah hujan tahunan tidak lagi memengaruhi tinggi muka air sungai",
+          "Desa yang tidak pernah gotong royong pasti selalu terendam penuh",
+          "Kegiatan gotong royong rutin berpotensi membantu mengurangi risiko genangan air",
+          "Semua warga desa wajib bekerja membersihkan jalan setiap hari"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Hubungan berulang selama dua tahun mendukung manfaat pencegahan lingkungan melalui gotong royong rutin."
+      },
+      {
+        "id": "CPNS_TIU_01809",
+        "teks": "Tiga kali survei pengguna situs layanan menunjukkan jumlah panggilan bantuan turun tajam setelah ditambahkan panduan bergambar langkah demi langkah di halaman utama. Kesimpulan induktif yang tepat adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Tampilan teks panjang selalu dilarang pada situs pemerintahan resmi",
+          "Panduan bergambar memudahkan pengguna memahami alur layanan secara mandiri",
+          "Panggilan bantuan hanya berasal dari pengguna yang belum membaca judul",
+          "Seluruh pengguna situs pasti sudah memiliki koneksi internet sangat cepat",
+          "Nomor telepon bantuan tidak diperlukan lagi pada seluruh situs instansi"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Penurunan berulang panggilan bantuan setelah perubahan antarmuka mendukung efektivitas panduan visual."
+      },
+      {
+        "id": "CPNS_TIU_01810",
+        "teks": "Dalam lima pengujian berturut-turut, perangkat yang diperbarui sistem keamanannya secara rutin tidak mengalami gangguan akses, sedangkan dua perangkat yang menunda pembaruan sempat melambat akibat ancaman perangkat lunak asing. Simpulan paling logis adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Perangkat yang diperbarui mustahil rusak akibat usia pemakaian lama",
+          "Pembaruan keamanan rutin cenderung menjaga stabilitas dan keamanan perangkat",
+          "Koneksi internet kantor menjadi dua kali lebih cepat setelah pembaruan",
+          "Pembaruan keamanan menggantikan seluruh kebutuhan pencadangan data",
+          "Dua perangkat lama tersebut harus langsung dibuang tanpa pemeriksaan"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Perbandingan berulang membuktikan kaitan kuat antara disiplin pembaruan keamanan dan ketahanan perangkat."
+      },
+      {
+        "id": "CPNS_TIU_01811",
+        "teks": "Perhatikan tabel jumlah layanan empat bulan berikut.\n\n| Bulan | Pengunjung Loket | Layanan Daring | Total |\n| :---: | :---: | :---: | :---: |\n| Januari | 420 | 180 | 600 |\n| Februari | 360 | 240 | 600 |\n| Maret | 300 | 350 | 650 |\n| April | 240 | 460 | 700 |\n\nPersentase layanan daring pada bulan April adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "64,0%",
+          "68,0%",
+          "65,7%",
+          "60,0%",
+          "62,5%"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Bulan April: $\\frac{460}{700} \\times 100\\% = 65{,}71\\% \\approx 65{,}7\\%$."
+      },
+      {
+        "id": "CPNS_TIU_01812",
+        "teks": "Amati tabel layanan empat bulan berikut.\n\n| Bulan | Pengunjung Loket | Layanan Daring | Total |\n| :---: | :---: | :---: | :---: |\n| Januari | 420 | 180 | 600 |\n| Februari | 360 | 240 | 600 |\n| Maret | 300 | 350 | 650 |\n| April | 240 | 460 | 700 |\n\nSelisih antara kenaikan layanan daring dan penurunan pengunjung loket dari Januari ke April adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "110 layanan",
+          "100 layanan",
+          "120 layanan",
+          "80 layanan",
+          "90 layanan"
+        ],
+        "jawaban": 1,
+        "pembahasan": "Kenaikan daring $= 460 - 180 = 280$. Penurunan loket $= 420 - 240 = 180$. Selisih $= 280 - 180 = 100$ layanan."
+      },
+      {
+        "id": "CPNS_TIU_01813",
+        "teks": "Berdasarkan tabel layanan berikut.\n\n| Bulan | Pengunjung Loket | Layanan Daring | Total |\n| :---: | :---: | :---: | :---: |\n| Januari | 420 | 180 | 600 |\n| Februari | 360 | 240 | 600 |\n| Maret | 300 | 350 | 650 |\n| April | 240 | 460 | 700 |\n\nRata-rata total layanan per bulan selama Januari hingga April adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "637,5 layanan",
+          "630 layanan",
+          "640 layanan",
+          "645 layanan",
+          "625 layanan"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Total empat bulan $= 600 + 600 + 650 + 700 = 2.550$. Rata-rata $= \\frac{2.550}{4} = 637{,}5$ layanan."
+      },
+      {
+        "id": "CPNS_TIU_01814",
+        "teks": "Cermati tabel layanan berikut.\n\n| Bulan | Pengunjung Loket | Layanan Daring | Total |\n| :---: | :---: | :---: | :---: |\n| Januari | 420 | 180 | 600 |\n| Februari | 360 | 240 | 600 |\n| Maret | 300 | 350 | 650 |\n| April | 240 | 460 | 700 |\n\nPernyataan berikut yang tidak sesuai dengan isi tabel adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Layanan daring melampaui pengunjung loket mulai bulan Maret",
+          "Selisih total layanan April dan Februari adalah 100",
+          "Total layanan mencapai puncak tertinggi pada bulan April",
+          "Proporsi pengunjung loket meningkat setiap bulan sejak Januari",
+          "Bulan Januari memiliki proporsi daring sebesar 30%"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Pengunjung loket justru menurun setiap bulan ($420 \\to 360 \\to 300 \\to 240$), bukan meningkat."
+      },
+      {
+        "id": "CPNS_TIU_01815",
+        "teks": "Tabel berikut menunjukkan data produksi padi empat wilayah.\n\n| Wilayah | Produksi Padi (ton) | Luas Lahan (ha) | Biaya/ha (juta Rp) |\n| :---: | :---: | :---: | :---: |\n| Timur | 240 | 40 | 8 |\n| Barat | 210 | 30 | 10 |\n| Tengah | 320 | 40 | 9 |\n| Utara | 150 | 25 | 7 |\n\nWilayah manakah yang mencatat produktivitas tertinggi (ton per hektare)?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Tengah (8,0 ton/ha)",
+          "Timur (6,0 ton/ha)",
+          "Utara (6,0 ton/ha)",
+          "Barat (7,0 ton/ha)",
+          "Barat dan Tengah sama"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Produktivitas: Timur $= 240/40=6$, Barat $= 210/30=7$, Tengah $= 320/40=8$, Utara $= 150/25=6$. Tertinggi adalah Tengah."
+      },
+      {
+        "id": "CPNS_TIU_01816",
+        "teks": "Perhatikan tabel produksi padi berikut.\n\n| Wilayah | Produksi Padi (ton) | Luas Lahan (ha) | Biaya/ha (juta Rp) |\n| :---: | :---: | :---: | :---: |\n| Timur | 240 | 40 | 8 |\n| Barat | 210 | 30 | 10 |\n| Tengah | 320 | 40 | 9 |\n| Utara | 150 | 25 | 7 |\n\nBerapakah total biaya pengolahan seluruh wilayah dalam jutaan rupiah?",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "1.155 juta rupiah",
+          "1.180 juta rupiah",
+          "1.200 juta rupiah",
+          "1.095 juta rupiah",
+          "1.125 juta rupiah"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Timur $= 40\\times 8=320$; Barat $= 30\\times 10=300$; Tengah $= 40\\times 9=360$; Utara $= 25\\times 7=175$. Total $= 1.155$ juta rupiah."
+      },
+      {
+        "id": "CPNS_TIU_01817",
+        "teks": "Amati tabel produksi padi berikut.\n\n| Wilayah | Produksi Padi (ton) | Luas Lahan (ha) | Biaya/ha (juta Rp) |\n| :---: | :---: | :---: | :---: |\n| Timur | 240 | 40 | 8 |\n| Barat | 210 | 30 | 10 |\n| Tengah | 320 | 40 | 9 |\n| Utara | 150 | 25 | 7 |\n\nRasio total produksi Wilayah Tengah terhadap Wilayah Utara adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "8 : 5",
+          "2 : 1",
+          "4 : 3",
+          "32 : 15",
+          "16 : 9"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Rasio $= 320 : 150 = 32 : 15$ (FPB $= 10$)."
+      },
+      {
+        "id": "CPNS_TIU_01818",
+        "teks": "Tabel berikut menampilkan konsumsi listrik tiga gedung kantor.\n\n| Kategori | 2023 (MWh) | 2024 (MWh) | 2025 (MWh) |\n| :---: | :---: | :---: | :---: |\n| Gedung A | 120 | 114 | 108 |\n| Gedung B | 80 | 90 | 100 |\n| Gedung C | 100 | 100 | 95 |\n\nPersentase penurunan konsumsi listrik Gedung A dari tahun 2023 ke 2025 adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "12%",
+          "11%",
+          "10%",
+          "9%",
+          "8%"
+        ],
+        "jawaban": 2,
+        "pembahasan": "Penurunan $= \\frac{120 - 108}{120} \\times 100\\% = \\frac{12}{120} \\times 100\\% = 10\\%$."
+      },
+      {
+        "id": "CPNS_TIU_01819",
+        "teks": "Perhatikan tabel konsumsi listrik berikut.\n\n| Kategori | 2023 (MWh) | 2024 (MWh) | 2025 (MWh) |\n| :---: | :---: | :---: | :---: |\n| Gedung A | 120 | 114 | 108 |\n| Gedung B | 80 | 90 | 100 |\n| Gedung C | 100 | 100 | 95 |\n\nTotal konsumsi listrik ketiga gedung pada tahun 2025 dibandingkan tahun 2023 mengalami ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "Kenaikan sebesar 3 MWh",
+          "Kenaikan sebesar 5 MWh",
+          "Tidak mengalami perubahan",
+          "Penurunan sebesar 3 MWh",
+          "Penurunan sebesar 5 MWh"
+        ],
+        "jawaban": 0,
+        "pembahasan": "Total 2023 $= 120 + 80 + 100 = 300$ MWh. Total 2025 $= 108 + 100 + 95 = 303$ MWh (naik $3$ MWh)."
+      },
+      {
+        "id": "CPNS_TIU_01820",
+        "teks": "Berdasarkan tabel konsumsi listrik berikut.\n\n| Kategori | 2023 (MWh) | 2024 (MWh) | 2025 (MWh) |\n| :---: | :---: | :---: | :---: |\n| Gedung A | 120 | 114 | 108 |\n| Gedung B | 80 | 90 | 100 |\n| Gedung C | 100 | 100 | 95 |\n\nJika pola efisiensi Gedung A berlanjut tetap setiap tahun, perkiraan konsumsinya pada tahun 2026 adalah ....",
+        "urlGambar": "",
+        "adaGambar": false,
+        "opsi": [
+          "104 MWh",
+          "98 MWh",
+          "100 MWh",
+          "102 MWh",
+          "105 MWh"
+        ],
+        "jawaban": 3,
+        "pembahasan": "Gedung A turun konstan $6$ MWh tiap tahun ($120, 114, 108 \\to 102$)."
       }
     ]
   }
